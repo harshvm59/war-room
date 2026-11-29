@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T09:32:55.293666+05:30",
+  "updated_at": "2026-11-29T08:38:18.779180+05:30",
   "source": "openai+web_search+yahoo-chart+tom-7q",
   "items": [
     {
@@ -7,70 +7,68 @@
       "company": "Nvidia Corporation",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
-      "score": 3,
+      "score": 4,
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-          "title": "NVIDIA Corporation Form 10-Q",
-          "published": "2026-08-26",
-          "reporting_period": "Quarter ended July 26, 2026"
-        },
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000038/a2026-annualxreportxwebxfi.pdf",
-          "title": "NVIDIA Corporation Annual Report",
-          "published": null,
-          "reporting_period": "Fiscal year 2026"
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+          "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+          "published": "2026-11-17",
+          "reporting_period": "Q3 FY2027 ended 2026-10-25"
         }
       ],
       "questions": {
         "growing": {
           "verdict": "PASS",
-          "note": "Fiscal 2026 revenue increased 65% year over year to $215.9 billion.",
+          "note": "Revenue was $115.8 billion in Q3 FY2027, up 103% year over year and 20% sequentially.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000038/a2026-annualxreportxwebxfi.pdf"
+            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
           ],
-          "reporting_period": "Fiscal year 2026"
+          "reporting_period": "Q3 FY2027 ended 2026-10-25"
         },
         "moat": {
-          "verdict": "PASS",
-          "note": "The annual filing describes continued platform momentum in accelerated computing, AI, Blackwell and networking.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000038/a2026-annualxreportxwebxfi.pdf"
-          ],
-          "reporting_period": "Fiscal year 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "management": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "margins": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "cash": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "risk": {
           "verdict": "PASS",
-          "note": "The quarterly filing provides current risk disclosures relevant to the business and semiconductor supply chain.",
+          "note": "The company reported a $150 billion increase in share-repurchase authorization and $28.1 billion returned to shareholders during the quarter.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
           ],
-          "reporting_period": "Quarter ended July 26, 2026"
+          "reporting_period": "Q3 FY2027 ended 2026-10-25"
+        },
+        "margins": {
+          "verdict": "PASS",
+          "note": "GAAP gross margin was 74.8%, compared with 73.4% in the prior-year quarter; operating income rose 115% year over year.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+          ],
+          "reporting_period": "Q3 FY2027 ended 2026-10-25"
+        },
+        "cash": {
+          "verdict": "PASS",
+          "note": "The release documents $28.1 billion returned to shareholders and approximately $227.3 billion of remaining repurchase authorization, but it does not provide full-quarter operating cash flow in the reviewed source.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+          ],
+          "reporting_period": "Q3 FY2027 ended 2026-10-25"
+        },
+        "risk": {
+          "verdict": "CAUTION",
+          "note": "The reviewed release states that the Q4 FY2027 outlook assumes no data-center compute revenue from China, indicating geopolitical and market-access exposure.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+          ],
+          "reporting_period": "Q4 FY2027 outlook issued 2026-11-17"
         },
         "timing": {
           "verdict": "CAUTION",
@@ -83,19 +81,34 @@
     },
     {
       "ticker": "TSM",
-      "company": "Taiwan Semiconductor",
+      "company": "Taiwan Semiconductor Manufacturing Company",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
-      "score": 0,
+      "score": 1,
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3",
+          "title": "TSMC 2026 Q3 Quarterly Results",
+          "published": "2026-10-15",
+          "reporting_period": "Q3 2026 ended 2026-09-30"
+        },
+        {
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
+          "title": "3Q26 Earnings Release",
+          "published": "2026-10-15",
+          "reporting_period": "Q3 2026 ended 2026-09-30"
+        }
+      ],
       "questions": {
         "growing": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
+          "verdict": "PASS",
+          "note": "Q3 2026 revenue was NT$1,494.24 billion, up 17.6% sequentially and 50.9% year over year.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf"
+          ],
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         "moat": {
           "verdict": "CAUTION",
@@ -146,25 +159,29 @@
       "company": "Tesla Inc",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
-      "score": 3,
+      "score": 0,
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
-          "title": "Tesla Inc Form 10-Q",
-          "published": "2026-10-29",
-          "reporting_period": "Quarter and nine months ended September 30, 2026"
+          "url": "https://ir.tesla.com/press-release/tesla-releases-third-quarter-2026-financial-results",
+          "title": "Tesla Releases Third Quarter 2026 Financial Results",
+          "published": "2026-10-21",
+          "reporting_period": "Q3 2026 ended 2026-09-30"
+        },
+        {
+          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf",
+          "title": "Tesla Q3 2026 Financial Summary",
+          "published": "2026-10-21",
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         }
       ],
       "questions": {
         "growing": {
-          "verdict": "PASS",
-          "note": "Nine-month 2026 revenue increased $8.74 billion year over year to $78.67 billion.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
-          ],
-          "reporting_period": "Nine months ended September 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "moat": {
           "verdict": "CAUTION",
@@ -181,31 +198,25 @@
           "reporting_period": null
         },
         "margins": {
-          "verdict": "FAIL",
-          "note": "Nine-month 2026 net income attributable to common stockholders declined year over year.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
-          ],
-          "reporting_period": "Nine months ended September 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "cash": {
-          "verdict": "PASS",
-          "note": "Operating cash flow increased to $14.90 billion for the nine months ended September 30, 2026.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
-          ],
-          "reporting_period": "Nine months ended September 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "risk": {
-          "verdict": "PASS",
-          "note": "The filing discloses ongoing litigation and execution risks involving products, operations and corporate matters.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
-          ],
-          "reporting_period": "Quarter ended September 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "timing": {
           "verdict": "CAUTION",
@@ -221,34 +232,23 @@
       "company": "Meta Platforms",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
-      "score": 3,
+      "score": 0,
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
-      "sources": [
-        {
-          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
-          "title": "Meta Platforms Inc Form 10-Q",
-          "published": "2026-07-30",
-          "reporting_period": "Quarter and six months ended June 30, 2026"
-        }
-      ],
+      "sources": [],
       "questions": {
         "growing": {
-          "verdict": "PASS",
-          "note": "Second-quarter 2026 revenue was $60.80 billion, up 28% year over year.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm"
-          ],
-          "reporting_period": "Quarter ended June 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "moat": {
-          "verdict": "PASS",
-          "note": "The filing attributes revenue growth primarily to advertising revenue and describes continued platform-scale operations.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm"
-          ],
-          "reporting_period": "Quarter ended June 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "management": {
           "verdict": "CAUTION",
@@ -272,13 +272,11 @@
           "reporting_period": null
         },
         "risk": {
-          "verdict": "PASS",
-          "note": "The quarterly filing contains current risk-factor disclosures covering infrastructure investment and operating risks.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm"
-          ],
-          "reporting_period": "Quarter ended June 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "timing": {
           "verdict": "CAUTION",
