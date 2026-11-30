@@ -1,37 +1,123 @@
 {
-  "updated_at": "2026-11-29T17:54:12.567794+05:30",
+  "updated_at": "2026-11-30T19:44:36.259983+05:30",
   "source": "openai+web_search+30-leader-monitor",
   "items": [
+    {
+      "name": "Ara Kharazian",
+      "role": "Lead economist",
+      "org": "Ramp",
+      "cat": "AI economics/investment returns",
+      "date": "2026-11-30",
+      "published": "2026-11-30T12:28:44Z",
+      "themes": [
+        "AI spending efficiency",
+        "return on investment",
+        "AI market volatility"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Kharazian said organizations may not need to spend as much on AI as before to achieve comparable returns on investment.",
+          "k": true
+        }
+      ],
+      "src": "https://www.axios.com/2026/11/30/ai-prices-tokens-markets",
+      "signal_type": "source-linked signal"
+    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
-      "date": "2026-11-29",
-      "published": "Sat, 28 Nov 2026 21:07:00 GMT",
-      "source_name": "Spectrum News",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 12:10:02 GMT",
+      "source_name": "The Motley Fool",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia CEO Jensen Huang to testify before Congress over affair with alleged Chinese spy - Spectrum News",
+          "t": "Headline signal (not a direct quote): Why Nvidia's Stock Is Still Struggling Even After Jensen Huang's Return - The Motley Fool",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZEE1a2dsMmNrQW1vS3FaLXhWY2tVVFFQMF9IcThDLXVZM1JSTVR3WkVjeGtUb1djWS15eUZTUE5RU3VBR2l0dEVPMjExZ01YYVVobmJWM2JYbFotN2tjSUtkbTlkdlZzRnpnYk9IdEkwdm8tNWY0X2lEXzhSc3NqN3FQVVUxQzBGRF9LYzNSYkpOVTJuczJnQnp1YVowNlM2VDB1OA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFh3aVNRcW0xbXgwMXNxTmlsS0QtczVrVFUzY25sd0hKY3hzNnBrTldLTzlmOTR5VmVnUklOTzlPUGVhM2p0cWhaS2N0WkNXUDBOVjg3Q0ZRcTZUenktMDJhZTRmYWxrMzRBdG5GVklhTXdnd3VFTEZxYmhjSmRRZEIyLTQ0R3pBWlMzdEhPUUZTdnBSeTB4XzM2Y1NONWUtM2tBdGhwYlNib2k1YWp6eFNfVGw?oc=5"
     },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 07:37:05 GMT",
+      "source_name": "Tech Times",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): AWS re:Invent 2026 Starts Monday: Sam Altman Joins CEO Keynote as OpenAI Holds 2 GW AWS Chip Deal - Tech Times",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdk9WSk5QQmdQV2ZIeTA2cWRWemJEbXNEQTQ4MUVLdUNkQ3laMGNUWEJFRjN3YVRMNTVlMGtlRUVTbWVRQ2RFVTkwdzZCeUJndGk3WGl5MzQyMW12dDZVMUNNSmo3SHRSMW1EbkNHczZoUnVpVnl6Y1BKTjRWVVYxZmRQdlR4Z3pCUjJXOXZ3QUprNjh0UmtCdVMzc3Q0OHNsaHQzaDFDRlBncVIwR19IWEVUa1RkWmVaRTIxeTU2eW82WlJpMDFDcm1TalphU2lSNDh6NTMtSTkzSTVZaE1Teg?oc=5"
+    },
+    {
+      "name": "Dan Ives",
+      "role": "Senior Analyst",
+      "org": "Wedbush",
+      "cat": "Analyst",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 06:09:00 GMT",
+      "source_name": "AOL.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): ‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks - AOL.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwd2JLejVnWnJvanRDTVZpUUJJY2ZsM2JjcXNfS0M5VG1mUjhjOXpfS3VzOGxuSjNoR25iejFNcE5QRHQ5UzVZS1pkbHNmcnNaMXE3NmlPTzQxd0V4aGdsaURyd0hxR1hUcHdJSlN1UmlpMGhoZFhWNkpaVTNUdw?oc=5"
+    },
+    {
+      "name": "Satya Nadella",
+      "role": "CEO",
+      "org": "Microsoft",
+      "cat": "CEO",
       "date": "2026-11-29",
-      "published": "Sat, 28 Nov 2026 20:55:21 GMT",
-      "source_name": "IMDb",
+      "published": "Sun, 29 Nov 2026 16:57:36 GMT",
+      "source_name": "Yahoo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 13,
+      "themes": [
+        "#AI",
+        "#MSFT"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’ - Yahoo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSlltSkFOZ3pWSUVha0RiYTRQYXhUNkhUd0JVcE5BMVN4bnZRVjhnWlNmeWdOQU15QUs1d0F3bUVqWHFZbFBPVWRpMDl5M1lhckY0bkRiVzBJa0NXekxpSkZvcWJMZDJVMVBzcENOQVYtbmJfMEUwbGJhSmxYMlhuYkU5b1UwbzJuM2dudS12cHRNaDJqXzVBZQ?oc=5"
+    },
+    {
+      "name": "Chamath Palihapitiya",
+      "role": "Investor",
+      "org": "Social Capital",
+      "cat": "Investor",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 02:55:00 GMT",
+      "source_name": "www.tokenpost.com",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
       "themes": [
@@ -39,19 +125,192 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): New ‘Artificial’ Trailer Pits Yura Borisov’s Ilya Sutskever Against Andrew Garfield’s Sam Altman - IMDb",
+          "t": "Headline signal (not a direct quote): Chamath Palihapitiya Says AI Could Test Bitcoin’s Cryptography - www.tokenpost.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sbkRLWHZkTFQxclh2dEJIOVpXVDV2ZGIxYkRGTko1YUtaQzZTRzNLT2tfd29mY0JKNjZDeUxVZFh4ZDFlRzNOdTFBQmhhUQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUV1UyRk9nT3lHVHRiMlZGZ0lCcjFwNEVkZGpFY1p0NXpHRDVTemlXSGtTbU03d1NTOXl2dWxGVDRGQVpHcDRjZzlIVXJVZGQ3WS1EeTE4RWZqZ0k?oc=5"
     },
     {
-      "name": "Dan Ives",
-      "role": "Senior Analyst",
-      "org": "Wedbush",
-      "cat": "Analyst",
+      "name": "Alex Karp",
+      "role": "CEO",
+      "org": "Palantir",
+      "cat": "CEO",
+      "date": "2026-11-30",
+      "published": "Sun, 29 Nov 2026 23:33:27 GMT",
+      "source_name": "Billionaires.Africa",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#PLTR"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Billionaire Alex Karp's Palantir wins $300m Poland army deal - Billionaires.Africa",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFdwal9OMHQzaUh1dUpwWU9UZGxzbXdmT3pCWnp2MTBNNmhCU2RSNjlkZHhQUnlGb0ZQb2dBUlJrdU42SDJXT1d3Q09LWU8zcnpsQkp5dmJRSHhIaFhvNW1PTEVTNC1tRXNoYzVrUUUxaGdzbkRFVnFLMUJVTkJTVUhabWxNX3R2clBUeWxrMU5Od0lOMXdnVW1rZ3pNb3g5QWtfcEQ5NGExeTlEcHNFaFZUU2ppRnRlNHRqeE1DY3lnMUZONkNv?oc=5"
+    },
+    {
+      "name": "Elon Musk",
+      "role": "CEO",
+      "org": "Tesla / xAI / SpaceX",
+      "cat": "CEO",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 00:35:00 GMT",
+      "source_name": "BigGo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 10,
+      "themes": [
+        "#AI",
+        "#TSLA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): The $3.4 Trillion Mega-Merger Emerges: SpaceX and Tesla Near All-Stock Combination, With Musk Barred From the Negotiating Table - BigGo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGcVJPZldKMml2RXJzZmU1NF9XSjRpcmNlZXRqdVlDcE1EM3BSWFZqX010aDJGcXM0cTBUaGhZNWtYdzNuU2NTdVo3WnJjUlU2ZFpGLWVoUEpUWE5uTGE0R1ZNQWVJU0tOclBCOThYZW1TcjA3V2c?oc=5"
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "role": "CEO",
+      "org": "Meta",
+      "cat": "CEO",
       "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 10:20:02 GMT",
+      "published": "Sun, 29 Nov 2026 15:52:00 GMT",
+      "source_name": "The Times of India",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI",
+        "#META"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): What if Meta CEO Mark Zuckerberg fought Bruce Lee; former UFC fighter says: If he would just simply not t - The Times of India",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVC1xd2xPTHliLU9VWjBBazQ4RkRiTzA4ZDJXSktKbDk5cXJkVGFLRFEzRVdFLUdBNnFvLUFyS21iZXJoTndWV19LenNfZEgyZlgwUHNTd1Vxa1V1TDFqSm81b01QVm0xYmJUY0JrelRfSWl5WFBuakk5TjNuWGk5WW9sdkJHLUpFYnNuWTd6c0wzakEwT1M5VnJKWWMxZkVnc01mcUViQXE5MTBnMnRWMHN0UlROdGVWZ21lc0pnODltS19XQnRHdkhNcjNVZ0c2OGUzM05PVm00YkZJZGh5WFpNbEp2N1ltZG9lcl9PSGJka3hMY2ZFUVY4dC1oSFZ4ajlodXVYWEQxZnN5RWpYRUVwVVhLUUY1ajBJdE1WeUNRRUhZUFF1MEFFeXBhMzZxZU12clJuY0wtbm1mSUU1dHdKMVZCUdIBywJBVV95cUxQakJfVzh2U080V0RhZHVobHNZaEhsc3FiMGtrLTlXZnhTS0psUlNXbnBfOTd4SlBSR3JKeEVrbTBXYlpXM1Z0eG1MdlpiTGVnYjd5czBxMWZWN3FWeXJHaWZUbFlKZGhXWEZ2Ukp2WWhSSndnaEozdDNYeHFrQzJEUUsxZkZEc2Y0VEt3ZnpGUjlCVWFKNWZnZXkyY0pfODNzZDFlb0liNFhHbUJqY1QtS3BkanRySEVQVW1uT0VKNzdhSDAyLVpBa2FmbXhDMnc1NXY5SEVFOXZlNXlhOUVYOFlMOThqOXRWSFNNRTRwa2dLX3R4UEt1TkZSa3Nleko5dERueE5VZ0VRX0xlRnQwREJWOWV5dHZ4Ukg1R09xdFZYay1kbTNtQUFWRnNKbHpnUHlUR1ZycWxCZUI4eThtNHFGNzJoVm54LXpJ?oc=5"
+    },
+    {
+      "name": "Sundar Pichai",
+      "role": "CEO",
+      "org": "Alphabet",
+      "cat": "CEO",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 12:33:46 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#GOOGL"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Sundar Pichai: Gemini Neon Set a “Day-1 Usage Record” on Paid APIs. That’s Great News for Alphabet’s Cloud - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWjVWc19LX3JGUDZiaS1nLXYzU2Vsc3RxNVUxZndMc1AtOU1TQTEwS1U3X2dtVUk5RE9qX2pEM1p0YXpkZGJ5V0RvUnJWanZDc1J0UXpqR2ZCakRwamR3SEFWT1o4YmtPbDBwSENWM2JOQUg4NF9EVVFqZFpkTnBZOXBrbFllUjRILWNIWU90SmdBcHpJWmZPeUdHUXZLWnNhNXhPcmpRSGl4WURqUlo5MUItWkVINnBZRWxBWG5QMnNqaXpVVkdwRlVMaXRMOUdZZTZadmJTRFUxdmhxei10RW9qUm53TXNFeVU3YVJhVkszR0pSR3lCejdnTQ?oc=5"
+    },
+    {
+      "name": "Andy Jassy",
+      "role": "CEO",
+      "org": "Amazon",
+      "cat": "CEO",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 09:29:00 GMT",
+      "source_name": "The Times of India",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#AMZN"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Amazon’s earnings call had CEO Andy Jassy share details about the business that Jeff Bezos said will like - The Times of India",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOamhKaWpwTFdqWE55cDllTnlhMFZtamdhZnBHZVYtc3B4LU9TUWVtM1VWNTVIdjZDbUVMZkRmZ2dfSUlwTU1PTVdITWp4RGZaZ3FNQjlzTmd4WU0zaUJMMEFpY2RqWVhVS2FDaG9vS0hSVUx0M2V0ejY1NXRqSXlBYVhtOEM2dFQ3VHJzMGRZX3ZGRVlRMzBMMUZLa2FQTk1kQ3ktbWZYU2dWWHMxQ0Z6NEgzZ0pkRGxmcmJWUU9CakdMQjhWYXVZXzNhZDBCTUxwWlZUZEJXU2dSSFgzZF9jdVRJVURwenlFWS1Ya3QyR0lJU3BhNG9qSGRpNnoyODZoYTc0cjBYM1E5U1VrMWtVZlZrVFMtVFd6cFFSd2ZvenlISERCSERFVzVvaU9zclJ4SVhUemRMbGR5RURjMngwRm5WVV9qSzdDQjFhTmJZdmg3Z2VNWnI3eTRCS2FnR2FrT3VEcTdXLVFCaU3SAfACQVVfeXFMTXhTQWZTQ1ZMbG91NWZtYkNNSTdkdXFrZklrQV9Bb0JpNEdJZWgwUFFTSWVYVTRTT1BockpRMTVFcFdiaUF1d0ZUOUVVcGpBZVhSc00wSExxWm1zSkJ4UFJKRzRla1RTZV9TZEJBdlZvYWVUTm43cEJWdDFoUmlOdWxJajl2a0FfQXQ1T0VNdU4yUUJ6eVR0Qm4tcktfRkZZR08wVV9oYS1vNWpVVVN6aVNPeExidjJMVGx1TV9feXZ3X25fZ0tMbFNEZFlrTUhkLWNVbEktUFdJdWxrdXM1SzFIRXdnQXNOMzFEeU83U3FuOElUS3JfeENyZTlNaWpBaTBia25jYnl3SjR0cFZuWFdxeVFuSnRHLXpnRWtPYUVScmg5WkVoZTF3MGZlandld0h6LWQ4T0JBeFpxVk9PRXg4OGJMeEE1eGVBX0c2NldSX0tFSGJlWFhrV3FJZ1pBWU9DSThUbURCWTBXTlFmR0w?oc=5"
+    },
+    {
+      "name": "Arvind Krishna",
+      "role": "CEO",
+      "org": "IBM",
+      "cat": "CEO",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 00:11:31 GMT",
+      "source_name": "INDIA New England News",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): IBM CEO Arvind Krishna Says Trump Remains Positive About Long-Term US-India Relations - INDIA New England News",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdFN2SUs3WE5mX3VpTmw2WlQzUGJJYnNNQ0YzTkFIYnRDU1NILXRCSDZTSFpSUmZfWEp3ZWYxMndpUm1tSzBuMElTQ1R5ejBjc1A5dXBDbzVFc3RrS1Z6UkxIa05XdnpaOHJqRkZNdGRsSFVwNkpMY1cxNW9DWjNRUlBkRTI2Nm9qQ0JKSF9RdmpkeTdhSm1RbkZBM28wekVGTmpWSVdJOHh3OWMxMVdzWXZiclo?oc=5"
+    },
+    {
+      "name": "Larry Ellison",
+      "role": "Chairman and CTO",
+      "org": "Oracle",
+      "cat": "CEO",
+      "date": "2026-11-30",
+      "published": "Sun, 29 Nov 2026 21:30:08 GMT",
+      "source_name": "Benzinga",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): From World's Richest to a Shrinking Fortune: Oracle Stock Weakness Weighs on Larry Ellison - Oracle (NYSE - Benzinga",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBoZng0cHY0M0hXMnQ3aWhoLW1BS19uOEtoTlFxZ0VzNTlfZTV2b2FuQjJjU1ZUTUEyVWFVNHlQa1F6SW5JRlBHWnBONHBKMzRHNW9qcUR2dUVMTWt0UlhEVmlEc1JnRkJxd0M5UnJ6eUVoeXJCMkZGd2hRdWVqRlV0YzhJVVR4M1F2dmpLWFR6T0FOeHhIcVplakZhTUhHZmhiMjdpRWl5UXdqWHU1LWFBOU40emIyZG8zYXk3dzR3SU5wMXY3S1c2dGhFUQ?oc=5"
+    },
+    {
+      "name": "Cathie Wood",
+      "role": "CEO and CIO",
+      "org": "ARK Invest",
+      "cat": "Investor",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 12:20:40 GMT",
+      "source_name": "Seeking Alpha",
+      "signal_type": "source-linked headline",
+      "relevance_score": 10,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Cathie Wood's Ark weekly update: opens Anthropic positions, sells $50M of Illumina - Seeking Alpha",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGVfZEZmRUl0UWxFdDZwMk95TVRoWmh3bjdTTk5YYm9vM2s0cU5QUXV4dWMteGJHR0l1UUhzc21lQWJDWkpOaXBnQ0xScFFBRTRpU05TUmFWQjVPck9EdU93WUNTMU1vc1NjSEg3MjR0MkIxSXR3ZUUyR0RVWVRUV1pUaWRlMno0Qld3R0xMamNqbGsxRkNHVHBPOEFDdVU2eDJveDFzOFZDdWpIMWZoQU5MYTZvUzA?oc=5"
+    },
+    {
+      "name": "Jim Cramer",
+      "role": "Host",
+      "org": "CNBC",
+      "cat": "Analyst",
+      "date": "2026-11-30",
+      "published": "Mon, 30 Nov 2026 11:45:06 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -61,273 +320,38 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth This Much if He's Right. - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Jim Cramer Says Anthropic Must Rally ‘Or Else There Will Be No OpenAI’ — and Calls It Key to Stabilizing ‘the World That Jensen Built’ - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEFqVWdKdlBQclB3OVBVRXh4SUVOSzlWUlozQ0NlRnpzWFM0S25qWUtGcVRsRHZZdFJfTDZoaThTSmxVZ3NGUmNsa1NDbEViMjZqR1J0OHBMemVuME53TWxFWFVhcE9zYjdfQ2p4QWRid1BONkQxLVo2RXUzYTVrLVQ0SU9COWx4ZVdKNHA4dmIwT1JMV2c?oc=5"
-    },
-    {
-      "name": "Satya Nadella",
-      "role": "CEO",
-      "org": "Microsoft",
-      "cat": "CEO",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 06:31:01 GMT",
-      "source_name": "Storyboard18",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#MSFT"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Microsoft employees question Satya Nadella's AI strategy amid buyout offer to 60,000 staff - Storyboard18",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMi1yUEM2aVVoYXg1bDByOUlvT0JNMHQwSjRXRTAwZUNOWnpUZkw3UkpzbXE2cVJka2I4dFNYbVJRdnJ1YzRYUzdldzlSMVVEdE4zNHF4RmJ0QXBwT2ZQOUJKWWlET0JzejhxVkdCS2g0elc2RHhLYXloNHRmQWE1U19JWmlQTlRNWVQxVnFHcnprYlpoSnNXY2RwUjhhaW91X0VIV29OOUhHcjRhaWtiTjZPSlFRZzhybDZtbkg3SFR2eTl4T3IwVC1UUURpOTM3bjBJRFlGZFI0WmlB0gHiAUFVX3lxTFBCS2hyOGNhRDQ2d05ITTlXUzJMeTdYZjZjQS1ERzhwVHBsdXVyakV6elEyTWNKS0N6S3pWVzJPbmJWeFRmNWpLZS1Ub2lSR1Z4cWhiQ1dUeFZ6T0diMzNIdWwwRVlUcTEzRWYyOEdqeGNIVlI1SW1WQ1Fza2g3T0JpWHRWdzQ1S1pDMElMN0lNd3kzQjJWQ2pIWGNiR0FVcGhfNzNrNm4zMVNkb19CRnlfNmo0aUhVWjVZby1SamQwMlllQ01aZXR5aGNNWnp6YnRJNUNEOHh1ZndadDY5eXJSeEE?oc=5"
-    },
-    {
-      "name": "Lisa Su",
-      "role": "CEO",
-      "org": "AMD",
-      "cat": "CEO",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 09:18:10 GMT",
-      "source_name": "finance.biggo.com",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Lisa Su AI brief - finance.biggo.com",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBTlk0aDk2MkNta2M0SlhKZUZWOWlXd0lDd2toS21LSnNOdkVOQmNXRW8xeTZHcnctVDJLNHEzNDd2Z01GblRhakw2OW9XcmcwV050RUNpbWU5UUl2MU5rOE5n?oc=5"
-    },
-    {
-      "name": "Chamath Palihapitiya",
-      "role": "Investor",
-      "org": "Social Capital",
-      "cat": "Investor",
-      "date": "2026-11-28",
-      "published": "Sat, 28 Nov 2026 15:47:43 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWVQZ2JxOGVVblBJWmx4NFNQMWZwZzROX0Zyb0VFdzhaZmxTR29Dd0tESlJXNm4yT0lhTnFPLXlmbGphdjlnM2ItcUc2bWY4cDd3a0RwQ1VrZUtTdlZBMzdPTGE0VDAyZ09KWkVMMng0cTBralFXUXMtc0xYT1FYWWxuWkFlbzFmWVM1TEZIS2NiR3FfWG5EMlFiSGNMYUttVXg3ZXVVMA?oc=5"
-    },
-    {
-      "name": "Alex Karp",
-      "role": "CEO",
-      "org": "Palantir",
-      "cat": "CEO",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 07:08:34 GMT",
-      "source_name": "Dealroom",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI",
-        "#PLTR"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Europe has no alternative to Palantir, says Alex Karp after Poland's $300M Maven deal - Dealroom",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUldqekJCaXJ2TncySzNKZG8wUURTLTYzT1JVOFF2dGN2ZTlQbUxpVml2c1pPazBxSUhSRFJZR2dwRkJzQzBsXzd2dEJNYmM2Uldubm1JSVA1dkhPRXJiSXRneGYweWV0ckJwcnAzYUxCQWRPVGVPVmtqZ1hEYnR6eEtrTzZqZWZkVW90LVhUV3h0TnhHM1NJa1ZMeFdsV0s4cnhzZmkyVk5nWFEybE1qeGZVTjZCaVB2?oc=5"
-    },
-    {
-      "name": "Mark Zuckerberg",
-      "role": "CEO",
-      "org": "Meta",
-      "cat": "CEO",
-      "date": "2026-11-29",
-      "published": "Sat, 28 Nov 2026 20:00:00 GMT",
-      "source_name": "MMA Mania",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#META"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Mark Zuckerberg over Bruce Lee? Chael Sonnen claims Meta CEO ‘would not be an easy fight’ - MMA Mania",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbDNRaTNPVzRRNENsX2JMQ0ZENFFrYWoyc05TdHdSSXkwZEh0dnBoVUs1R0RLNm5FbzU1NTE4eE43dlkxdDVYQXplQmlwYi12ekY4bXlnQWhiZlNLQjJhZTVacnpxaVRXUE0xaU5MN0NXV0RLTVFPbzE5TTFNMzhVTFVLZGRFVndmcEtqOWFObTFyS0dVR3hpOS00V3Q3cXF2d2d5YXgxd3VnR0pzZ1pMeWZKcEwzdkpsaWJYNWFxU0JpT1FMdXVUcXdKMzVoLXg4VTd4MWZaVVI1QQ?oc=5"
-    },
-    {
-      "name": "Sundar Pichai",
-      "role": "CEO",
-      "org": "Alphabet",
-      "cat": "CEO",
-      "date": "2026-11-28",
-      "published": "Sat, 28 Nov 2026 17:54:59 GMT",
-      "source_name": "INDIA New England News",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Sundar Pichai Surpasses Satya Nadella to Lead HSBC Hurun Global Indians List 2026 - INDIA New England News",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1BuSFBla2RRY3VKQ1VLejNkUFlpUzdoZ1g2cW5nZ3JqamQ2b1A2OElTc3UwYlZaRERSdkxCeWdxUTRBOFFLeUdhc1MwdVFGYVpuQUFrN0pCMVdhTmlPWVlnejBVeFFuWHZncUZrc2lmcFZ3Y0x4WUdaczFkeWdJaHVYZGRCbmtjX0QzTDk0YS0xbzJsXzU4dndRY2dTUUs4b05PTmR1ejBIdWFNaFVn?oc=5"
-    },
-    {
-      "name": "Lip-Bu Tan",
-      "role": "CEO",
-      "org": "Intel",
-      "cat": "CEO",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 10:05:00 GMT",
-      "source_name": "CTech",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Lip-Bu Tan says one of his 40 semiconductor investments has placed a large order for Intel technology - CTech",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNEFlUTJFSTZ6MllfNWFETXYya2liT0U1RUtTMzFLWGFaeG03SGhBV0t3Vm84d2VKRFUyWFExN0lKbEtzWUlCMTY5cE96aWg3ekFnMXNXSTVuVklKSnZndzk1dmpPa3c?oc=5"
-    },
-    {
-      "name": "Larry Ellison",
-      "role": "Chairman and CTO",
-      "org": "Oracle",
-      "cat": "CEO",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 08:37:00 GMT",
-      "source_name": "CTech",
-      "signal_type": "source-linked headline",
-      "relevance_score": 8,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Oracle approves $884 million executive pay package, with Larry Ellison’s 38% stake tipping the balance - CTech",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GdjV3YVBwY0ZZc3huanN0dl9nSk1rdVI4M2FzWEtRRGpSdjRacTZsSWg5TEJSZVdBckhpLThEamoteWVrdTY2akRWLWdYT05DbmZvbHdwN1BxVndTUFN1ZENoa3BOTW8?oc=5"
-    },
-    {
-      "name": "Cathie Wood",
-      "role": "CEO and CIO",
-      "org": "ARK Invest",
-      "cat": "Investor",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 11:32:25 GMT",
-      "source_name": "TIKR.com",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): George Soros, Cathie Wood and 2 Other Famous Investors Own CoreWeave. Here’s Who Bought and Sold Recently - TIKR.com",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOFgyNUxlNktxdmZTOXp0U3o2WWhGajdoRVBibzZGMEQ0WERsZEphc1RZdkZxLXBHd0ZHbGtBSHdUZmFKb2k2Ym90Z0NLVHR3cHJjaTNoUEFqbXhBVF9JNUdTTHp4d1QxNUxSblM3QTh0LTBCS1FHYWxRanZoVWs0TVBxZndONWhCcmR2S2J1VWhob1l2QVpPVjU1U252cFBoYW9DcGhWWk5WaEVsbXdfQkVjNFdfWTdGNG5oV1RleUZpTUVNSUxqOG1xNFlXaDdfRndlYUhLQk9meTROME9CdmlwenNtdm1IMFhwdkl2bFJaOUN2bUJuLS1pRFloZw?oc=5"
-    },
-    {
-      "name": "Jim Cramer",
-      "role": "Host",
-      "org": "CNBC",
-      "cat": "Analyst",
-      "date": "2026-11-28",
-      "published": "Sat, 28 Nov 2026 16:33:00 GMT",
-      "source_name": "TheStreet",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Jim Cramer tells investors a 224-year-old industrial stock \"is a buy right here\" - TheStreet",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdV9XRnF3VmlqQ3lNTV9XQ3hjOEZ5V1pwMGtLRHplYUpmMWIyeGFtckxETTJObm91UzZaRUtLRHRrWndGTUkzbWx2V3dvUU5qRzYwd0REMk0ycmVNN1AxOFZ5SHh4Tk0zX3RkM1JrZFJWbzVRa0w0ZkprMlBNdWxoX01WTXhqSWxPS3llQXF6TUU3M2FQMGZ1VUNVS1Zhdi1jSXZxbjZqbmFnY3lMeGxVcEo2amRzQ2h5U0owUkdkeGxkdXl0YzI1LVlCY3dtVEs3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnJZUDBMZlZpXzFwc2haQUVJdUhDNFFzcjJCY1VobWJvdDBfeGJza0k1bl9lRlRDY1poQnZJQXZuM0V1b21zUFFJRlNaTUM3NWNMcTJwODh5aF9NNHljWXQzWmltcWx3U1FiSTY2WXEwOVhNaHZFd2l3aGpZblZTWU1zbnk4QWlHdnhzbVluM1JOSk1UaUc0dzNn?oc=5"
     },
     {
       "name": "Gene Munster",
       "role": "Managing Partner",
       "org": "Deepwater Asset Management",
       "cat": "Investor",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 03:50:00 GMT",
-      "source_name": "www.tokenpost.com",
+      "date": "2026-11-30",
+      "published": "Sun, 29 Nov 2026 22:17:16 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 14,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#BE"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): NVIDIA Rebound Tests Gene Munster’s View That the AI Rally Lives On - www.tokenpost.com",
+          "t": "Headline signal (not a direct quote): Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now” - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zVEN1U2NVSlZuRUtsMTdNeHZGaTZ0c0Rubk1wcjNOVXZXM0V4SjRyaERKUUhiRnFqNTJOZHJJTnM0SDV4WkI2QjZpVTNLWWJnTnFfSGJB?oc=5"
-    },
-    {
-      "name": "Beth Kindig",
-      "role": "Lead Technology Analyst",
-      "org": "I/O Fund",
-      "cat": "Analyst",
-      "date": "2026-11-29",
-      "published": "Sun, 29 Nov 2026 07:33:00 GMT",
-      "source_name": "TradingView",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown - TradingView",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNM2V4X0Z5cEhXMVRpcW1OZG5RVUZxNXRfc3lYcnotb1R2ZDlfYTI1LUR4d2poU2xyTGN4TGlveU1HSXFzYkExQWFjUzhRYzVYdmZEcFRVMEx2V18zTlJ0OGJiaHpNZS0xZXYxNmR6YW02YU1XNUpUQ0xLZk5HWVQ1UWZsM3IwMUMtV1kzc01LU0dmQXhELXEybUZDMVJSSkhPaVRjNDhvSWxSRWVQNlM0dE1VZkVLV05qTWFmbWNNQXM0V3o3NHhNTUlCNHpIdUxYUjByQ0pLRnVJVjNjU0pyOVhENFk2NnUwdGJUQUNPQ1h5eVpjQW05RVViSkN3OEdqUnBWWEQzVHZXd0d2RWpJRTlfcXcyd2ZBQkdBWF9kNA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jNkhIY3VPaTVEdWtPTkZ2ZXZIMkRRUERJOExEV0t6UkFmYTBURDh0OUNmU2d2dEEzMWYzaFhlVEJIWFUyZ2dzRzl3WnI5bWY4Sm9OWFB2Y29rRlFIYmJzMGw0WDlBSFVjbDFBVWd5elVnQ2liMUJWLU5RU0M?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 16,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
   "provider_error": null
 }
