@@ -1,28 +1,7 @@
 {
-  "updated_at": "2026-12-01T09:38:01.523914+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-01T13:22:56.141403+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Jake Dollarhide",
-      "role": "Chief Executive Officer",
-      "org": "Longbow Asset Management",
-      "cat": "market outlook",
-      "date": "2026-12-01",
-      "published": "2026-12-01T05:35:00+08:00",
-      "themes": [
-        "AI-stock rebound",
-        "market volatility",
-        "potential Santa Claus rally"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Dollarhide viewed the AI-led market rebound as potentially sustainable and said it could extend into a Santa Claus rally.",
-          "k": true
-        }
-      ],
-      "src": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
@@ -51,8 +30,8 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2026-12-01",
-      "published": "Mon, 30 Nov 2026 20:42:46 GMT",
-      "source_name": "Benzinga",
+      "published": "Tue, 01 Dec 2026 06:04:32 GMT",
+      "source_name": "The Economic Times",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -60,11 +39,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Sam Altman Says OpenAI Won’t Sacrifice Human Control in Race to Build Superintelligent AI - Benzinga",
+          "t": "Headline signal (not a direct quote): OpenAI chief Sam Altman calls for curbs on superintelligence after Anthropic’s Dario Amodei seeks regulation - The Economic Times",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaFNzeUlaWks4WHJjc1oxS195TmVvZGNiUEN4RUQxS1QtTjlIcFFaWmNIaVVzZVk3Zm9ZQ2hWMXNuak5CNUc3WjNlNDdtc1NlV2ZpXzVJSkVHdVhVZTdmZGFzWXZwVEFaaTduZEd6MWZhd0RNZ2p6QVFxSnd6MkZCVU5meGllY3pFLXJxZUdSc21MWVJ4cjRhdThIY3hiNE5ucFgzbHRFdlhCcm9ndUxRU3NEbXhfeEpkdF9nbmFXMVIxWndFOE4yalg3czlSb0xJNk5icjB2S1FLRV9VamdydXdENTk3UVE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNYzUwT2JHOXVlWlBONUNJNVh3WGhvS05sc05lRDdHNWF2MHNIS3J6OE5lbmE2ZnZZU0lNV0d6Q1phSXZwYzJXZE9qLTNSSzVQSGR3TzFKVV9YV2VMakdaSHlfOHlDUUN2cjZFX2dicGNzTVNfaXktTnhWcWc0NE1ld2t4Z3NkMXhuQUZvODhUSmVmVjE2YXBOb3ZXMnV3N2xydG5oVmFYc0tKVFMxMHlSeDR4RjlsSDZWa3RGZUx3N1A0SEVhQm5ZMnpsaEdCWHg0UG1qUmh3anJmenN4TEREYjhGd2tDbTZKOV9jZWxkY3ZxeHk4aGxZY0ttOHhrN3J1eDhFRHBOUHRvMzAzOTdjNkswVmVTaVpoZ2hUNUhLOEtFNWFaMnc?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -155,26 +134,48 @@
       "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnlqTXdaU3NBcEtpRDRWamp1LXpBN2d1QmZTY3N4eU9Gb1lDR1pMUjNld3otdGZVcGZhNTdsN2Z0V0NzS013bzdzTUkxTzJFdkZkQVpfTnB2NjRMNWptTEdpMEdUeFZMd1lkUUVrTng4cDVXMUFIWkxYQXM5ME5HTmUwNTVpSm42MFIyc2dGOA?oc=5"
     },
     {
+      "name": "Elon Musk",
+      "role": "CEO",
+      "org": "Tesla / xAI / SpaceX",
+      "cat": "CEO",
+      "date": "2026-12-01",
+      "published": "Tue, 01 Dec 2026 01:18:48 GMT",
+      "source_name": "Breitbart",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI",
+        "#TSLA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): WSJ: Elon Musk Hopes to Complete SpaceX-Tesla Merger by End of Year - Breitbart",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORW14aFBXZ1FzeEdPRlRtMGUxR2tuN1VwcU1YT2I4b1phZ2FtMTB6aTVaTUdGbURfUl9EbWxOUDc5d2NmaEJCSDl2M2tNM2g2bTdtZnBFU0dsT1BVR0hOOFVRajhIUk0zYVp3dEpJMmtXOWtkYjl0ektjaW5HYmpfS1NLSlJjTmd1dWctM2hyZVhORzhqaEpBY0NPV0lSTkcwYm5GdU5QRk1FM1hMRmc?oc=5"
+    },
+    {
       "name": "Mark Zuckerberg",
       "role": "CEO",
       "org": "Meta",
       "cat": "CEO",
       "date": "2026-12-01",
-      "published": "Mon, 30 Nov 2026 18:47:21 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Tue, 01 Dec 2026 07:42:36 GMT",
+      "source_name": "VnExpress International",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Shareholders Sue Over Zuckerberg’s Plan to Protect His Control. Meta’s Muse Faces a Privacy Scare. What It Means for META Stock. - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Google's Sergey Brin overtakes Meta's Mark Zuckerberg as world's fourth-richest billionaire - VnExpress International",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVm1WNnVZMUJQWFBsUF9kS2RLT0xKaVhlVFRWcUF6RktxWDRLSWYtZlFtS0wzN1o3d1UxQUkwbUxLTkpySGhlWi1DVWJPVzNBak91aGdGX3JyMG0yMDJuOTd2QzF2S2xDbjB0bmJsb0g1aGE0ZWNTWWFzaGlfQ0pqclF6b0FtcXBzR3BHR2hNTVpMb1EzODJhWlJxVFhTTGhtM290RA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbUg0N2NuSjFka3Rkb0ZMRDFxaEY1dlEwdGNaS1RjekJXWXR0YjhCV1ljZVpObU8zWS04ZEFGQWJQR3FtNDVnV3JHa1QxMWFLRGZFOG0tLXB4YTFPQk5va2czRFdvX3BweWs0aU9sQV90WXU2YWZjTUlTV2RHUVRlTWI5NF9rVW1PRUM4VnVFOE5USzM5WUhVSkxjMXZ3SHc4R3l1RGlFcFN3dU0xaEJpeEpLYUJNTGliUURNYkRiQlhPVGhGeGJZYUN1NHA3V2RrZ09xenphODVqcFVGTVpQcEpn?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -219,27 +220,6 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZ1BpMjZmOFUya1AxVDhfWnpuSjh2OXU2SGxxdVpELW5XYTY4dHMtOUs3WXdmMkVDMGI3X1R1LThycE5YbzhaSEpvdW1KRGhueU1zRmthTXZzNUtnNllUYWhld01yV3hnSE0zNU5MYkZoZ1g4ZmZYbERua1EySlhJeTQ5eVBfN0JxWHBsN3ZHMjFEWVJUXy1Obkh3RGc5YkExc3ZwaHo2RTZmQ3NZLXJQR1FVUjhTbjlfU2JGUnE4TEtqQWQ0ZS1FdmRGRTlzdjJtVGF6NVVjWFZZNFpSSkhYZGlUNGk3cUlsYVRxQWl6N3pXVmNqcDdwUExYLXBaM0c2LXF4Sm9UMjNIWjVoeW1SaWdfbGdRLUVJcXF6R21BaEc2VlEtUmxPT2VxeERWaHdhbG81QllYNk5fa0lpN1ZyYm9R?oc=5"
-    },
-    {
-      "name": "Larry Ellison",
-      "role": "Chairman and CTO",
-      "org": "Oracle",
-      "cat": "CEO",
-      "date": "2026-11-30",
-      "published": "Mon, 30 Nov 2026 04:42:00 GMT",
-      "source_name": "The Times of India",
-      "signal_type": "source-linked headline",
-      "relevance_score": 8,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Oracle approves $884 million executive pay package, Larry Ellison and co-CEO's compensation gets passed d - The Times of India",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOdUZ1aGt3V04tWnJUdHVPbzdUdGg0R1lXUE9FOHVaVXRvd1JLejJQaUd1ZkRfWlRuS2pqaGtqcEoyMDRNb1R2WmNVRWdhWmN5R0tXVklIVkd6U0RoUnQ0SW5XNkkzNjBtVmJiQVk4YTZETW5lMUpXRVBXNkZNcGxabmx1VE5VMFc2dGRMSHpOWjVlX3pqTHFFdmxZV24tTTdhVnZMemxIa1pmS1JZYmxVdjBHWm1BdVlvMXJkTFJlbzZCejI0U2xZX0VUYWV2R0o1R2V4Sm9pdFVGYW9TQ3Uta3gxdzdPZHl2ald3cGJJNkZRUWRBS1ZjTGVsSmVzM09aci1vMWxGaXI0d0pIWDNOcm1mMmVFTFo3ckVVWVN0cmw2SllzYjQ5ZVB6aGdtRWg1SENSUHBfTjduUkNyYm1YeGFmbTFtR1JzU1Zad0VWT0RYODVYQjlsUG00Znp6NmYxcWFWSWxQNi00akZ3ZW5rdEF6NExGSzjSAfwCQVVfeXFMT3phVWVHOGV6ZHY2RUg4enp4X21aZEtCVlg5QXk1cS0tVVdSeUV4SEZ5blVjQVUtQkFjaEZQWTFaNHVON2VoMGtYdkFNbXJ0MmxvM0JFOEpzb1dGVFFSOUIwZ3UxNVpZRTUzd2xMUnZWTmtoeVppaFJvN0stdmtaeXdrQ2hYTzNLRzN1OXE3WTRzNklwRkVqZWhmM3h5bGJXeXJVdXE0cFZXMThWUEZRNHR0b2R1SVFhb3ItTUFKV2N0WjRPZy0wQ0ZNSVhwQzl0b0I0OXYtT3c1VmRPcVVMN1l5M0hNOHRYQnJPdTBOVWxUbHBock5BenJfa1NjNEdXRFRHSUVrb3ByOXhFWUlfSl9tWlBfUGl0NjJta2NlbGFWbVZUTzVXaVFsQjZJVkpBNHotY3NNWWFrRmtLblpsb1JjSk5wclBUSTU0R3RuTWFoOVFwdGRLWWtSYVpQYVR6XzVtZVE5MHpja1c1RjdOYm5sbHdTRGFFUERLTV8?oc=5"
     },
     {
       "name": "Cathie Wood",
@@ -330,7 +310,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
