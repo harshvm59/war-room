@@ -1,11 +1,11 @@
 {
   "feed": "news",
   "status": "degraded",
-  "last_attempt_at": "2026-12-01T13:22:53.939089+05:30",
-  "last_success_at": "2026-12-01T13:22:56.141019+05:30",
+  "last_attempt_at": "2026-12-02T03:20:08.855512+05:30",
+  "last_success_at": "2026-12-02T03:20:20.286808+05:30",
   "error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+    "code": "provider_unavailable",
+    "message": "OpenAI research failed; no automatic paid retry will occur today."
   },
   "source": "google-news-rss-fallback; google-news-rss-fallback+30-leader-monitor",
   "outputs": [
@@ -13,5 +13,5 @@
     "youtube.json",
     "voices.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/46602008529"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/46753207178"
 }
