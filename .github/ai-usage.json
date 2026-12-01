@@ -4102,13 +4102,14 @@
           }
         },
         "2026-12-02:news": {
-          "billing_status": "provisional_estimate",
-          "error_code": null,
+          "billing_status": "unknown_charge_provisional_hold",
+          "error_code": "provider_unavailable",
           "estimated_usd": 0.25,
+          "finished_at": "2026-12-02T03:20:16.980470+05:30",
           "id": "fcab48055beb4dc2be95d418e001cbc5",
           "model": "gpt-5.6-luna",
           "reserved_at": "2026-12-02T03:20:09.022915+05:30",
-          "status": "reserved",
+          "status": "uncertain",
           "usage": null
         }
       },
