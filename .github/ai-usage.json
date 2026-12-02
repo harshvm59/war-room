@@ -4101,6 +4101,16 @@
             "web_search_calls": 2
           }
         },
+        "2026-12-02:framework": {
+          "billing_status": "provisional_estimate",
+          "error_code": null,
+          "estimated_usd": 0.25,
+          "id": "ccd211d5b54f438cb993a20da7b868a0",
+          "model": "gpt-5.6-luna",
+          "reserved_at": "2026-12-02T23:09:55.465438+05:30",
+          "status": "reserved",
+          "usage": null
+        },
         "2026-12-02:news": {
           "billing_status": "unknown_charge_provisional_hold",
           "error_code": "provider_unavailable",
@@ -4129,8 +4139,8 @@
           }
         }
       },
-      "estimated_usd": 0.3393878,
-      "unreconciled_attempts": 1,
+      "estimated_usd": 0.5893878,
+      "unreconciled_attempts": 2,
       "usage_totals": {
         "cached_input_tokens": 0,
         "input_tokens": 69028,
