@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-03T21:31:59.164218+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-04T00:31:52.395367+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
+    {
+      "name": "Jensen Huang",
+      "role": "CEO",
+      "org": "Nvidia",
+      "cat": "AI chips/export controls",
+      "date": "2026-12-03",
+      "published": "2026-12-03T17:00:00Z",
+      "themes": [
+        "China chip diversion",
+        "U.S. export controls",
+        "Nvidia governance"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Huang told lawmakers that Nvidia did not intentionally divert advanced AI-chip technology and said he was not aware of chip diversion at the time described.",
+          "k": true
+        }
+      ],
+      "src": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/",
+      "signal_type": "source-linked signal"
+    },
+    {
+      "name": "Matthew Prince",
+      "role": "CEO",
+      "org": "Cloudflare",
+      "cat": "Quantum security/cybersecurity",
+      "date": "2026-12-03",
+      "published": "2026-12-03T05:25:36Z",
+      "themes": [
+        "AI-enabled cryptography threat",
+        "quantum computing",
+        "cybersecurity spending"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Prince said Cloudflare had been briefed on the issue, characterized it as significant, and urged people not to underestimate it.",
+          "k": true
+        }
+      ],
+      "src": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de",
+      "signal_type": "source-linked signal"
+    },
     {
       "name": "Sam Altman",
       "role": "CEO",
@@ -29,21 +71,22 @@
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 17:00:50 GMT",
-      "source_name": "Yahoo Finance Australia",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 07:02:10 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
-        "#AI"
+        "#AI",
+        "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): IVEA interactive stock chart | Dan IVES Wedbush AI Autocallabl stock - Yahoo Finance Australia",
+          "t": "Headline signal (not a direct quote): Nvidia’s China Sales Controversy Could Cost 20% of Revenue: Why Dan Ives Says Jensen Huang Faces a ‘Momen - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56TDhFS3RGTGlpT1Y3aTV5NnBnZFp3dzZBT05tV2RHdjlBd2RZSmVON25hUDBnUXlhbW1oZDhSSFJDa3dCZnBEYzNaZzBiWmtl?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRGRnQmxxVXM0VkNoVWxwdmlrc3d0Z3pVdUFkRXd4Y1FwNFNnQUxITXNaazBrZmRPYmtNckJSaERfY2M2aWdxU1pXUmRQZVd4RTFKZzdkcWs4bTBlak5VMTNMcWtmbG1XczJ6RVB2VFJUbGNTSnJ0NXRrSEtJU0lXdmhnYlJmUld4QnljLXM4cU15VTRKWVJRb2JOckRqYXJwS2M4X2JxcTNRZFZwamFkMkd2NWF3SkRrM1J1NWJHT0ZsejJrWmlZYTNlcnctWTh1ZE15ZnZzdkJIRUFpaVJnTnA3b3NrSWI1Z1UzcG54dzhKb1g2RlA3Q0l3Q0o?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -67,56 +110,33 @@
       "src": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRWMweGpDTUdWWHJiYjNoV1FQNy05a2U0MGI4N1dvN0o5TDB4VTlweFpENnM2SjJNQTE3TUV1RzlDRFBvWHBKVC1EcjBkTXo4aXBKbzYxLWFKckxuM1EzYldwLXREc3Nwd0NWWGhFbXRheGF0OGhoWTdoNm9RUlZJRGRIVGVJemNYWHNZRE9Dc0ZtdnM2YUVHTkxvdU5EamRyRnU2dS1PUUFWRDQwTXluMy1GZjlYSFc2V1J6Z1ZNdWhZQXB0eThBWnJKSVRpcVNFZHhFVVBHMno0RVY1dm9SMGRDSDBzMHRPckF6Ym1vdDlpV292YW10Rmx6TWJGb1VtUmJrMmd6SGtQbm1WeUEtLVdrb1o5WmZSSWFhSkt0RFE4WE85Nm9tV1R3YnRyT0JXTjd4UUFDQmFTeVlUS2c?oc=5"
     },
     {
-      "name": "Lisa Su",
+      "name": "Mark Zuckerberg",
       "role": "CEO",
-      "org": "AMD",
+      "org": "Meta",
       "cat": "CEO",
       "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 11:27:39 GMT",
-      "source_name": "Digg",
+      "published": "Thu, 03 Dec 2026 07:03:04 GMT",
+      "source_name": "DD News",
       "signal_type": "source-linked headline",
-      "relevance_score": 11,
+      "relevance_score": 9,
       "themes": [
-        "#AI",
-        "#AMD"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Lisa Su welcomes Fei-Fei Li and the World Labs team to AMD, with rocket emojis but few specifics - Digg",
+          "t": "Headline signal (not a direct quote): “Key to building positive future is maintaining balance of power”: Mark Zuckerberg calls for responsible AI development - DD News",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE56ZDR0UnJNVmRiek9VOXdIUnBiazFTSWVDRzN3cFRoTzQtZ3ljQXNPWW01RzRoTkFrVlZvbUdndFpYZw?oc=5"
-    },
-    {
-      "name": "Alex Karp",
-      "role": "CEO",
-      "org": "Palantir",
-      "cat": "CEO",
-      "date": "2026-12-03",
-      "published": "Wed, 02 Dec 2026 23:03:46 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 13,
-      "themes": [
-        "#AI",
-        "#PLTR"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Palantir CEO Alex Karp’s property deal puts tiny nation’s tax breaks under scrutiny - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWRaNjk0NDRTZ3dWTG9pMTN4VUFkY0kwWmROUVVPVjRVRWtEZndVZEJOSlprRV95aEhJOXdqYXZFU3ZwMzIxNUl4SE8tNEkzV3FfRWNjRklmWXJyWjlFVnNEaFpyRmxJUE4yOUp4WWlJTGdMN3hQd09lUHlRQkEwNzgyVjk?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQXZUTGJIek9Db2NJZUFTc0c2T3V2YWJ6TlZnTVJ5TDVpOU5QNW01aER3M2lkb1RlZnFCcWI4VmR1SXlqRDh5Vkx5dVJUejVXdklrUGNWTXRhVDlFVVdYYlJvdkVGbUhmWXFUQ1VRQWJyVWtyX2szM3hkSHVHZUV5aVg1U3NYYWVUWHVYUy1JblVzTUF5dGMwSlgybHcyaEQxN3BtNDBiSVFNODlLN29pWjY1THE3WDZfaV9UeUZGc0RsM01rZERZMUl4cFBES0ptYWc5YUNRTjJwZw?oc=5"
     },
     {
       "name": "Sundar Pichai",
       "role": "CEO",
       "org": "Alphabet",
       "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 17:31:36 GMT",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 17:31:50 GMT",
       "source_name": "Traders Union",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
@@ -126,33 +146,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Sundar Pichai announcement on Google AI cannot lift Alphabet as shares slide 2.27% - Traders Union",
+          "t": "Headline signal (not a direct quote): Technical pressure persists on Alphabet despite Sundar Pichai AI news - Traders Union",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmx0WlF0NWNxOUVIRHo2LTlzX3dNT2FCaDVHazBYRzQwd2V5XzNzSEJnRWZqQ1MtcmRaRnprWTI5TnV5d0cyaHJXNjRoSlZUZkdIaUNjQXZ6UjlMUFdUTVdpaExES0RPajR6WlFtVUxHNVBEWXB3cE95T3BTTFk1dnQ1TEZXMDRQOHNOV1Z0aw?oc=5"
-    },
-    {
-      "name": "Andy Jassy",
-      "role": "CEO",
-      "org": "Amazon",
-      "cat": "CEO",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 10:54:02 GMT",
-      "source_name": "TIKR.com",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI",
-        "#AMZN"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Andy Jassy Puts Amazon’s Open Ergo Model “in the Ballpark of the Leading Closed Ones.” That’s a Problem for Anthropic - TIKR.com",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTktpQ3Bmbk5ZUXB0OTdVS1Nsd1Q4ZWZWWDV2OUROekNSOUhNVWNOd3dDeC1kODZSNG44RldncnJwY0lqZVN0Y3ZweXV5bWdkcUN1aWZjcFoyeXl6WDNfMWdwTmU2U3BJdHM4bm83N09SV2pjX3l6OFZGUDFET2FBZHoxUVJUZ3k2c3pUb2tLUEhObC1JOXc2R0lITTVzLWZ2Tl96a29MOW9wak02SEtrVXNPdE92YlFPcGc4dGhLV1RMTUFrNDBPUmZhWVpQaEFKRkV5bkh3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaElrYWFVdDh4Y2Zsb094eWNwMHRUM0hQM0RoeWgwN3hkWE55T0J4Z250ZUJOZlMxVkN1M0dZVGF3eUFna3Zpa204T0NvTG9IZVloLVpmbkEwd2ZINy1nLTY5ZF83Y2xRUFZROEV5UmlPOWtVVElVUGFUaUUyLTVGNzZ2ZmdPdTV3THpsRWln?oc=5"
     },
     {
       "name": "Lip-Bu Tan",
@@ -197,28 +195,6 @@
       "src": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeDhPaXZQanI0ejFaTTFpMjhQNG1Bd2s0ejQzX2FGV3ppUi1MV0U2NzdrMmx2RmYtYUVsdXV2eXotLVZ6bHJ3djktLWRRdW8zaHM3ZTAzNVFJbkZPWHlUWEh3TGt1RExzNXAwdHhrT0JxNnM4bUxJaGl0b0wtLVlIQ1d3T0pjN3JXOWZGSmdrUkZlMUdGZXhxdmhEejhySGtTdzdfdE5MYm9MeEpNZXJVcExHbkFuTTNyaXJBQnYza2Y3N0dhQmZQUVhZcUpHRWJwNVd3ak5aam9JY3AxM3BCQjM5QS1GVlhVWDhiU1dzYUJxblVsUFRWcnAwNFlTci16TDViVTdOUkJwOW5OVGEwRFd4ODhkX2VwdXE5YjZiYWd5VXRzWlRUTmM2ZFphdGFCZVBsOW9QSEVzUXg0djlIRzB0THR3ZkFvd2RQeC1HenFIQjMzVjVwSdIB3gJBVV95cUxPMEZpM1pMSkZRMGVLMmdCeWF5UXM1SThuWk5FT21HS3JvbTlWbE41am8zS2Zvd3pzYk9Lckw0d214emVEbkRBaS10TFp3aXRCSk9oVVcxTzM1S2c0VFZidmhrNDh6Unp6bVVYdTFSQXd2bkJ1LVh6bmZrQmlmN2ZVSUxEYlZ4ZFBCVmljUzZ0X3hHUVh4M293R0RScjNnRVhheHVjSElINUh6XzB0RGd6OHZVSXdSYndqZkFoeElCak04SDFkbXRZUThMdG9CdjlIcDVyR1dEeDRpQXFBaDZzdTdWZ29YaC1SbXlVY3JuQlFkTk9JYzdGQTVicGx2SUN6VFk1cUhob2pOTEZzYzZ0UzJXbkFESlhMX1FrMS1iWnRISVBCb0duSWh1bG1Md015UmE4LVBoYjZDTnVvMGNRRzFhWHI2MlZOQUpDR2xZMGdTbUpKZ3pCWGYwTTJLdw?oc=5"
     },
     {
-      "name": "Cathie Wood",
-      "role": "CEO and CIO",
-      "org": "ARK Invest",
-      "cat": "Investor",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 08:36:00 GMT",
-      "source_name": "BigGo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Cathie Wood's ARK Offloads $6.2 Million in Tech Shares, Cuts Nvidia, Palantir, CrowdStrike Stakes - BigGo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVld2Q0dSZEl4ZmEwU2tqYkl4R2FIeHNVdGl2RjNBMmlteEVzZVpiYVdnaTB1UDNDanZHZ1hNWkVPU09FRm10QURlVXN4aWd6SXBYamdVOWdPZV9nSndvQWlySUQzX3l0Xy1YZ3lYbDhzLVFvS3c?oc=5"
-    },
-    {
       "name": "Jim Cramer",
       "role": "Host",
       "org": "CNBC",
@@ -239,6 +215,28 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN01VQURZcmFCVFlHWnAtbWFmaEFSb1dGWFppVTJPcnFWNDNHYkZta3R2NjJSQUV6bDM3U2pXUmY0dXdTQTRaby02angtRXkxQ3g1V2VKVkNyZzhHckhmZE1pdlp4WGpCajVyTTRzSFFtNXFnbnl4a0pIeHNJcElfTEVXYVBiMTI2Qm9iRFFzeWp5THFPRHBn?oc=5"
+    },
+    {
+      "name": "Stacy Rasgon",
+      "role": "Senior Analyst",
+      "org": "Bernstein",
+      "cat": "Analyst",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 11:45:04 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#BE"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Opinion: “75%” of Broadcom’s AI Revenue Will be Tied to Frontier Labs by 2028, per Stacy Rasgon. That’s a Huge, Concentrated Risk Tied to Anthropic - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOTXhNc0lzeEJSQUZ0WjBXSk1wdmo3SGl5N0UxcnhrYmgwMWtDSDU4UlJaWHNkR3J0aG05dU15Qlplelp4MkREM1hsWDF5LUtkT25EdFV2U3dEc0JfQ2xNV0x3bjZjWlFJeTh5eE5OLXo5UEVGWVRWUjZJOW0wNXZ1TnNFcEhyZncwYjlNWlh0bUdfSVVQQTdkTGxkRHhEX0hlSjVCNzBjbEtiODdMLUJQN25ZR29XNWhWN2EzVmNhV3JhNWlpU0hXeS0wMktRUk5lZG0xZlBEaUUxR1JoWnlGWFdQTU5BcjRPMV94QWFNWkYtTHJkLW9Ya2FaZWFoVkZrdWw1eGNSMjNJVmF2a0JyTkNFc3FnN1RkRzRNZFl1ejlZa3k5NFdqYjM1b1JjQQ?oc=5"
     },
     {
       "name": "Dylan Patel",
@@ -266,8 +264,5 @@
   "fresh_window_hours": 24,
   "fresh_signal_count": 12,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
