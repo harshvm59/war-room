@@ -1,71 +1,28 @@
 {
-  "updated_at": "2026-12-03T08:26:55.276747+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-03T21:31:59.164218+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Mustafa Suleyman",
-      "role": "CEO, Microsoft AI",
-      "org": "Microsoft",
-      "cat": "AI governance and investment risk",
-      "date": "2026-12-02",
-      "published": "2026-12-02T10:00:11Z",
-      "themes": [
-        "AI regulation",
-        "AI controllability",
-        "Nvidia"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Suleyman discussed Nvidia, AI regulation, and the principle that humanity should come before superintelligence.",
-          "k": true
-        }
-      ],
-      "src": "https://www.axios.com/2026/12/02/watch-microsoft-ai-ceo-mustafa-suleyman-extended-interview-axios-show",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Jensen Huang",
-      "role": "CEO",
-      "org": "Nvidia",
-      "cat": "CEO",
-      "date": "2026-12-03",
-      "published": "Wed, 02 Dec 2026 20:43:41 GMT",
-      "source_name": "PBS",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair - PBS",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQnlwaWlvcEc3VFF3Zjg2bzZ6VmctYUpJeHIzNmRWejQ2bDRJOG4wTTJjTjRxNnhJR2xxOGE0RXNheTdCVm9mMTdGTXJQVGR2UWpEemM5b09PX080VzF6WXVCMUF3LUpOT2Z6aHZkNi1ubnpXMUQwQ2NFT2N5S2U5elBRVlNzS1FxM1lkYnZvYmlTY1F2TUNpTGNRdU1MYXBZS19LR01ZZmNNcWNWdmRYbURwQ0UzazRzS24ySGFSSXJPM0REdnN6c3doc2HSAdIBQVVfeXFMTVFnY3NRUHZwLTZBSVFkU3ZPYVA1NnR1a3VJSmtkY05tc0g0cWp1RWNneFQ3SFBidDBvN0N2eGVRNWdjX0J5X3dFYkYtTWwxWmRTenpfT1BianJlSlNMSTREMVhIVUlRV3h2WmFaYnJaWjVfdGhiQ0kzTzRqV0JObmw0SU9WU2hkVDVWbGhjMXNDWUR0Z1EzUGhqT2xVT0c0bWI1RFd1V0poT2VKMUlORGJoNEpNcFFvVXEzZGRzaVgzb1ZQb25iTFpJZk9pUkFZRW1R?oc=5"
-    },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 17:04:52 GMT",
-      "source_name": "Facebook",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 13:35:00 GMT",
+      "source_name": "The Times of India",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
         "#AI",
-        "#BE"
+        "#AMZN"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): ‘Artificial’ Director Luca Guadagnino And His Cast Discuss AI, The Rise Of Silicon Valley Tech & An American \"Crisis\"\n\nMere months after signing a $5 billion deal with OpenAI earlier this year, Amazon MGM Studios sensationally washed its hands of the latest film by Luca Guadagnino, which stars Andrew Garfield as the A.I. company’s founder Sam Altman. The studio claimed that releasing it would be a conflict of interest, but it now seems more likely that execs had balked at the film’s portrayal of the toxic tech-bro Silicon Valley scene. Deadline’s Damon Wise speaks to Guadagnino and Garfield, cast members Yura Borisov, Cooper Hoffman, Monica Barbaro, Ike Barinholtz — who plays Elon Musk — and CEO Tom Quinn of NEON, who subsequently snapped it up in time for awards season.\n\nRead Here: https://deadline.com/2026/12/artificial-oscars-luca-guadagnino-yura-borisov-andrew-garfield-1237233518/\n\nCredits:\nVideo Director: Benjamin Bloom\nCreative Direction: Lenne Chai\nSenior Video Producer: Jade Co - Facebook",
+          "t": "Headline signal (not a direct quote): On stage at Amazon event, Sam Altman recalls OpenAI engineers thinking AWS was broken; gets reply from AW - The Times of India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFJWSWVVRlJlVU1Ka1dtOFJwVDBWbFpoS1RpNVhPSVV3OGtBVk9SZnF5Sm5XQzlvTU5oekRZUjBOOEd5alRyWXJlejJVNzNLMEk2d1FtSnpfdDF2anVhWTVVZUhncWI1ajhxR2huZmJybHE0akt2SlpVcE0wZjloZC00c3pmWXJtN3NLaWFHdnljcDJ0RmE4MGVScUJFdzFDSWZkLXJRLVJ2eFdyTVkydVpvUktxMWVBT0ZvRGJFRUtDYWc2R01nU2Zab3lhVlRRWTZUSA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMijANBVV95cUxNelAzM0pSTWRHcnA0TmRaUVA4SjFTaU80Z2wyU2pVNnZ2bGJpWTlRUUtKT2Fwem5iMkdsa21ma1Z2aVNjdWllTFNHSDdQcjVCZXJHS2paeWNZOEVYU25xSEQ4R213cWNIVWs1dUpQMVl4Yk5lN3psX1NaQjNzTFdEV3dqbzlHdU1ubzcyS2F1NEZWMFpfZzFqRXp5YVU5d3FTcEhuMUcyMFpmZlpRNWx3dGR6d0ViakhUOG5fRnlja2xwc3pCUTNoR25GNE9SQWNKTDVlQ05vN1NPWGJXUFItYUp3ZmlUbDZPeGJ0UzZUdi1Vdml0VGhPQk1FRldCU0dpelUzb2tSaGs1ZmVSNjJjUnV3eGJiT0dUWEtFVHFGdGFZcGhpZVdBT1RndkNrZ0hGcXo2MWFzcVQyT3pnMkVKMHlHa3JQaW9fWkxKWGszTlZVYU9KV0Y3d3p4Wk1SWW91ZkVZWGRYb3NhR0YyZFFCTUdKX00taWtkMnFJajduUTBiTG9VajlnQWx1R1nSAZIDQVVfeXFMTmdLdG40Y29CZ2R4NUNhNHZ3NnFTQjVMd0RjRWE3dkNxZ1ppN2NvMi1WT1QxVXQ1czlVQ3k5VHBjUlEtbnlKaGJHMDVXTVlvSFpyOWRROGh2eFhocXQzd0RsbWQtQlhWYmVESWxzTDd5X09DaWtaZVBURmZUVWFXa3N3dnNrakRFR08wajExWUxaUE4tMGpGeGhyUGNISXY3MERCV1NJcFVsM0RjY0xxb3duQURfWTZlakdkS2FMSUk4NlB0NlliZUE3ZHd6S0Zfbk1LWmMxSklsVTU0djlUTTlGQkU5VFNKU3RpWmpWNmJ6WGJzTmlnQi05dFc0aktodGs5eTN0dDhoTW11RVdQLUxPZGVSV2JadFFJTkU5MDBpZlVyM2VlZ2ZJTzZCMzZyR1RFc0VWekk5cGVuaTlVdVZSbjQ1cWh2XzBTdUQ4RmRQc0VXV2tjLUliaW1VUWRnLTN4NmJKVGdXRktrbm1hNlVyLTVfckNkTGNBRXpkRDZGai1vWnd6WHpLRFAwTkRINm1n?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -73,8 +30,8 @@
       "org": "Wedbush",
       "cat": "Analyst",
       "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 10:01:52 GMT",
-      "source_name": "Yahoo Finance UK",
+      "published": "Wed, 02 Dec 2026 17:00:50 GMT",
+      "source_name": "Yahoo Finance Australia",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
       "themes": [
@@ -82,33 +39,32 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Wedbush AI Autocallable Income ETF (IVEA) stock price, news, quote and history - Yahoo Finance UK",
+          "t": "Headline signal (not a direct quote): IVEA interactive stock chart | Dan IVES Wedbush AI Autocallabl stock - Yahoo Finance Australia",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FVGxFWk1TNjJJOHJVMWRMck1HSF83WFp6Y0FTbWR6SEFTdDBCSFJITG1pSHczZy1KeHJQQzhlSkNlVlkyamhaZnY0czc1QjNJSG0zM1d4ZmxjNm9fazJTSg?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56TDhFS3RGTGlpT1Y3aTV5NnBnZFp3dzZBT05tV2RHdjlBd2RZSmVON25hUDBnUXlhbW1oZDhSSFJDa3dCZnBEYzNaZzBiWmtl?oc=5"
     },
     {
       "name": "Satya Nadella",
       "role": "CEO",
       "org": "Microsoft",
       "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 09:55:00 GMT",
-      "source_name": "The Times of India",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 08:01:03 GMT",
+      "source_name": "Windows Latest",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 9,
       "themes": [
-        "#AI",
-        "#MSFT"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Billionaire investor and philanthropist Warren Buffett dies at 96: Microsoft’s Satya Nadella, Airbnb’s Br - The Times of India",
+          "t": "Headline signal (not a direct quote): \"Up to now we've not had the models that were good enough\": Satya Nadella admits Copilot couldn't do complex Excel work as businesses paid $30 a month, and now it can even use Claude - Windows Latest",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNSjNYN09OLVNQMHMwY3lnczF1blZSMXJvS1owZmtaMngzZlpwUzV6TFlJLTJRRVRnZlpmejlyY05nWG5Xd3VvUWJCVjUwZzVhRElGNWdxR1lKVm9NSzY1WkdETDNZci1BRVNkSVAxTlVFYnFBejFNV0hjSWlJSjd4NEEyUFNEZkJmRXdoSGl5OTdCaFlFUzdVNG05MVNqMDRuX2dvRU9iQ0luVkUyUkwzS2d6WUl1MjhXdUJWdjhMNVdpTlpQTmgyZUFWNmZSMVRHdERmQnBFanQ1NU9hblYtdmw0RmNqM3pMaEVKam9ZZFJFZXRxU2ppSHdXdm9GNjQ4SDlQbkhKek01MmRFNUI3aFQyRmxBMmVHX1A1SXF1S0RIbHBPZllYQjFva1JQVHR4SUZEQWJiNTdoOUpvVUNPR1d1MUlqWEwzX1JUeUtB0gHTAkFVX3lxTE01d0ltRnE5TlRqYk1Sc2xYOWdTQVRwSFNsR2tGejg5QldNQktUZ1kzUWtGTDVma2QzZUlwX1EzOGFTOXdfVjV6Y0lGYUtlbVFrajROT2pVLVVsMGhyd25ELVQ4QnZ4Yk0tY2E4VW9sc28zeFU2YzJCZUt2RFZKVW16bjA2S3pfRW5KaVIwRm1kVVFQb0praER0TmJKUGVrVFJtZ3N3cTRfOVBGTHZTTndlNVo4VWVBOVhxVmdhU1pRR09IbS1jbjRvRWhkZjRlUHNxdmlSQWRxd3BWYkl2NVRpVFpfVjVtUHJEc0JEaVBUSm5LV0pNVlhMc0kySTNodWp4UzFCMTYwT3hZMGgxMFdoT3hEQkYtMllJZXpwaDhnRjZRejRpUkZCVU1GSnhqTzk0cmY1ZU9JemNqZnJqU3lCZGd4YVFsUHZ6MTRfTzFPOVJrSQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRWMweGpDTUdWWHJiYjNoV1FQNy05a2U0MGI4N1dvN0o5TDB4VTlweFpENnM2SjJNQTE3TUV1RzlDRFBvWHBKVC1EcjBkTXo4aXBKbzYxLWFKckxuM1EzYldwLXREc3Nwd0NWWGhFbXRheGF0OGhoWTdoNm9RUlZJRGRIVGVJemNYWHNZRE9Dc0ZtdnM2YUVHTkxvdU5EamRyRnU2dS1PUUFWRDQwTXluMy1GZjlYSFc2V1J6Z1ZNdWhZQXB0eThBWnJKSVRpcVNFZHhFVVBHMno0RVY1dm9SMGRDSDBzMHRPckF6Ym1vdDlpV292YW10Rmx6TWJGb1VtUmJrMmd6SGtQbm1WeUEtLVdrb1o5WmZSSWFhSkt0RFE4WE85Nm9tV1R3YnRyT0JXTjd4UUFDQmFTeVlUS2c?oc=5"
     },
     {
       "name": "Lisa Su",
@@ -116,7 +72,7 @@
       "org": "AMD",
       "cat": "CEO",
       "date": "2026-12-03",
-      "published": "Wed, 02 Dec 2026 23:21:08 GMT",
+      "published": "Thu, 03 Dec 2026 11:27:39 GMT",
       "source_name": "Digg",
       "signal_type": "source-linked headline",
       "relevance_score": 11,
@@ -137,66 +93,22 @@
       "role": "CEO",
       "org": "Palantir",
       "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 05:03:33 GMT",
-      "source_name": "Бабель",
+      "date": "2026-12-03",
+      "published": "Wed, 02 Dec 2026 23:03:46 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 13,
       "themes": [
         "#AI",
         "#PLTR"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): “You have absolutely no choice.” The “Palantir” CEO insults European officials and explains why Europe canʼt yet give up his companyʼs technology — a summary of Alex Karpʼs interview - Бабель",
+          "t": "Headline signal (not a direct quote): Palantir CEO Alex Karp’s property deal puts tiny nation’s tax breaks under scrutiny - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVFZ5ZWtrZWJsVDBJOXd6RFZrUUl6MzJ6QVFvN3NnaFFJVUpfM25Db3I0bFhXWV80WEJFUDNDNUdqZUo3aEpNdnI4TzgzYk55VDZrNE5PdkpsOFIzMG1ncXVhX0RnNUdRNjNsR0lQd3JlNEZZZGwxNTR6X25HQldDSzVhd2ZhbVhGcWZfY2xHR1RkZGkwQTQ3ZnlMejV3ZS1rV0lvS0ZYTjlDR0VvcWUyMW1KNFhrVVZhNlJGVV95THBObUFsQzdwQkFDRE9iMjgybV9uXzdnTnJ4YW00UGM2dWZnX3Y0M28ySlpybUt6RDIzM3dIMm4xQVVhUHo0VWhfU3l0WTZ4OHFrQTIxRXhScF9lRmlSd0hNdGtyYXd2TlhEWkFYVkF0YjkzeHNvRDhKOEE?oc=5"
-    },
-    {
-      "name": "Elon Musk",
-      "role": "CEO",
-      "org": "Tesla / xAI / SpaceX",
-      "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 09:35:00 GMT",
-      "source_name": "BigGo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#TSLA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Musk Livestreams 3 Hours of Diablo 4 Played by 'Grok-timus,' an AI Using Tesla's Self-Driving Tech - BigGo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtSExwSjcyZUxlRWxqZGRIaVpkbGctbFJ3SFR5RlJSOUc1MHFoRE93VHJZRXh1U2UxOTlsRHREUmZqTEE3TnN6NmFlT05JdkpWRXp2VWVSNS0xbXhfdFNOZjlrRWJ4akE3QUV1YjRpd21QRjlnQnc?oc=5"
-    },
-    {
-      "name": "Mark Zuckerberg",
-      "role": "CEO",
-      "org": "Meta",
-      "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 16:10:48 GMT",
-      "source_name": "Cryptonews",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#META"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Mark Zuckerberg’s Meta AI Predicts a Monster Cardano ADA Rally: Could It Hit $2.20? - Cryptonews",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrdFJWdkRyem93MFgzaTBsOUk1ZFpZcGgzYU9NVFU5S3o2Z0RiQ0RFSm9HNXE4STItY0F5cEVqczVCXzdBNW1VYnNtTFB1TTJkalB5UktfUHI0c19iR1ZIXzRYc0VQMmE0R2g5UTN4ejgtcXVKYlpZV1k0MA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWRaNjk0NDRTZ3dWTG9pMTN4VUFkY0kwWmROUVVPVjRVRWtEZndVZEJOSlprRV95aEhJOXdqYXZFU3ZwMzIxNUl4SE8tNEkzV3FfRWNjRklmWXJyWjlFVnNEaFpyRmxJUE4yOUp4WWlJTGdMN3hQd09lUHlRQkEwNzgyVjk?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -221,25 +133,47 @@
       "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmx0WlF0NWNxOUVIRHo2LTlzX3dNT2FCaDVHazBYRzQwd2V5XzNzSEJnRWZqQ1MtcmRaRnprWTI5TnV5d0cyaHJXNjRoSlZUZkdIaUNjQXZ6UjlMUFdUTVdpaExES0RPajR6WlFtVUxHNVBEWXB3cE95T3BTTFk1dnQ1TEZXMDRQOHNOV1Z0aw?oc=5"
     },
     {
+      "name": "Andy Jassy",
+      "role": "CEO",
+      "org": "Amazon",
+      "cat": "CEO",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 10:54:02 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI",
+        "#AMZN"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Andy Jassy Puts Amazon’s Open Ergo Model “in the Ballpark of the Leading Closed Ones.” That’s a Problem for Anthropic - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTktpQ3Bmbk5ZUXB0OTdVS1Nsd1Q4ZWZWWDV2OUROekNSOUhNVWNOd3dDeC1kODZSNG44RldncnJwY0lqZVN0Y3ZweXV5bWdkcUN1aWZjcFoyeXl6WDNfMWdwTmU2U3BJdHM4bm83N09SV2pjX3l6OFZGUDFET2FBZHoxUVJUZ3k2c3pUb2tLUEhObC1JOXc2R0lITTVzLWZ2Tl96a29MOW9wak02SEtrVXNPdE92YlFPcGc4dGhLV1RMTUFrNDBPUmZhWVpQaEFKRkV5bkh3?oc=5"
+    },
+    {
       "name": "Lip-Bu Tan",
       "role": "CEO",
       "org": "Intel",
       "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 05:12:00 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 04:06:00 GMT",
+      "source_name": "The Times of India",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 8,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Intel CEO Lip-Bu Tan wants the company to move beyond CPUs and GPUs, says: Hope to spend next 10 to 15 y - The Times of India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3czX0NqNFhhbVpiVTI3ZzdFbjVUVklVSWp3dFdOZUVMMGY4S2FSVXRiUHlSUl9UX2xfamdwVkZNSTgyT0hNeHpZSGhuaVMwbU14Tm9ZdURKcVBYNm5RM3RLLTV1dEloOFR6ZGJzYVpvRENnazFKaGkxQUhYczBWdlpfZjdQbjc4QTFtM08wQks?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdTlIVl9taXdmcDBfbDBXUnFkc242QUhRZmo1RHEwaW12cXhxOXQtbl9wbjhmaG53MW9CeGNNWkxCaHNUSmJKTF9zTmpCUllUNEZmNTkzZTBVTzZNSGhCTmxXeDlLZTBXbzY3ODhzQlFjNEZJMHhWOHNfeHNXSEhlUE1BRms1cWhHZ2NNa2EzN2h5MzlEaGFWdEczM3JnQUdxS3FUV1AtaTFLYnVJOTZmcWp1U2xwcHVPTUYtZWZrbXBHSjNqVENUN0h1OVNiRDZ2QlpOaU1kMTZQUHdsQm9GOFBtcjFTcy1YTXR1VzB3ZFF5dXo5amtlMGVFNkxtVVJ5Y1pNM2JKYXBBTDFwZ1Biak1RTF_SAZoCQVVfeXFMTXRtREY0Zmo4QmJCOXlBa1VsSHd5SUd6WF9Ba1k5Rl9DcmJhWTNyZFB5Zi1jOFY4MzNhUDZGQUJFdzJLTFg3UzdBSXdWZkR1OHJBYmZHcXY2U3NBUHlLODVreDEtZHVMOWxmUndYQ0NOTjU3dzRaQk02QVplY3M5bnpJWlFqbGxSNGZwdE51U3NzSmNFa1p3Q3N2N1FhdGxJZVM2Ulh5SUNWalQ3Z1BjOVQwei1BSzhsUVZXNzd0OEFsanJqTnhJdnRSajFZZUJ5VDR5eUk4bXNxaE5mX0lhQy10RzQ4dWhNSmdYeEQzVjV2OXRsTDJfeGxOdG1YcElBZkdCYktNUkFRejFmOGE3VjZiUTlvNy1yRnJ3?oc=5"
     },
     {
       "name": "Larry Ellison",
@@ -247,20 +181,20 @@
       "org": "Oracle",
       "cat": "CEO",
       "date": "2026-12-03",
-      "published": "Wed, 02 Dec 2026 22:28:48 GMT",
-      "source_name": "Seeking Alpha",
+      "published": "Thu, 03 Dec 2026 04:54:00 GMT",
+      "source_name": "The Times of India",
       "signal_type": "source-linked headline",
-      "relevance_score": 10,
+      "relevance_score": 12,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Oracle: Larry Ellison’s Great Pivot - A Value Equation Look (NYSE:ORCL) - Seeking Alpha",
+          "t": "Headline signal (not a direct quote): Larry Ellison has pledged hundreds of millions of Oracle shares to raise cash; strategy that wealth plann - The Times of India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1NQUFdEbkE0QUIydUtHRC1mNXc1alN0NnBPX0tZZ3dvZXh0WGY5djlpRUExU09GX19qZjlEVUNzRXhaeG1oUDBoU2liV3pxRG1PM20xSExERjdyRHFnT2dxS3V1NXh5cV9sSHZWT0FQc2tOS0sycWVadXloRDIxM2lwUndVZ21fSWpBeDF0UlYxX0FNNkVBUlRLRQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeDhPaXZQanI0ejFaTTFpMjhQNG1Bd2s0ejQzX2FGV3ppUi1MV0U2NzdrMmx2RmYtYUVsdXV2eXotLVZ6bHJ3djktLWRRdW8zaHM3ZTAzNVFJbkZPWHlUWEh3TGt1RExzNXAwdHhrT0JxNnM4bUxJaGl0b0wtLVlIQ1d3T0pjN3JXOWZGSmdrUkZlMUdGZXhxdmhEejhySGtTdzdfdE5MYm9MeEpNZXJVcExHbkFuTTNyaXJBQnYza2Y3N0dhQmZQUVhZcUpHRWJwNVd3ak5aam9JY3AxM3BCQjM5QS1GVlhVWDhiU1dzYUJxblVsUFRWcnAwNFlTci16TDViVTdOUkJwOW5OVGEwRFd4ODhkX2VwdXE5YjZiYWd5VXRzWlRUTmM2ZFphdGFCZVBsOW9QSEVzUXg0djlIRzB0THR3ZkFvd2RQeC1HenFIQjMzVjVwSdIB3gJBVV95cUxPMEZpM1pMSkZRMGVLMmdCeWF5UXM1SThuWk5FT21HS3JvbTlWbE41am8zS2Zvd3pzYk9Lckw0d214emVEbkRBaS10TFp3aXRCSk9oVVcxTzM1S2c0VFZidmhrNDh6Unp6bVVYdTFSQXd2bkJ1LVh6bmZrQmlmN2ZVSUxEYlZ4ZFBCVmljUzZ0X3hHUVh4M293R0RScjNnRVhheHVjSElINUh6XzB0RGd6OHZVSXdSYndqZkFoeElCak04SDFkbXRZUThMdG9CdjlIcDVyR1dEeDRpQXFBaDZzdTdWZ29YaC1SbXlVY3JuQlFkTk9JYzdGQTVicGx2SUN6VFk1cUhob2pOTEZzYzZ0UzJXbkFESlhMX1FrMS1iWnRISVBCb0duSWh1bG1Md015UmE4LVBoYjZDTnVvMGNRRzFhWHI2MlZOQUpDR2xZMGdTbUpKZ3pCWGYwTTJLdw?oc=5"
     },
     {
       "name": "Cathie Wood",
@@ -268,50 +202,7 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 02:02:26 GMT",
-      "source_name": "Benzinga",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Cathie Wood Trims Nvidia as Chip-Smuggling Probe Draws Subpoenas: Ark Also Dumps Palantir, CrowdStrike Shares - Benzinga",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc18tenlsQ0JfN2czRkI2REE1NjZqb1hsbjJvd1hUWlNfY3B2d1NGOGFQVVJlcUhvQ0F3TUJDcERvUHoxTXRKZFNZLU0xWGoyRnpJRGRDazVNRVpZZGhjSElmRkRQdV9oUm9YYmd5d1B1THh2NUN3QklFTHhmNFhJVjJQcE9tN3V3N2lveDFaMXR0SzdFQS1jeXpOcURPbHljaU02eFpreU5oSThqdzFEeWtIcjBWQlBON0w1ZVI0b0poRE5mczBfTF9fS1ZuZXdEOFJz?oc=5"
-    },
-    {
-      "name": "Jim Cramer",
-      "role": "Host",
-      "org": "CNBC",
-      "cat": "Analyst",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 00:54:14 GMT",
-      "source_name": "CNBC",
-      "signal_type": "source-linked headline",
-      "relevance_score": 14,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Jim Cramer shares his thoughts on zero-day options - CNBC",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0g5M2EwcFByNmJFTHBBSFFGN2xsUUMzOVFtMnZ4SkhockF0S0dac3F1VGFwc2dwYTRxMGNnT29NbVZTeHd6VFRrRjhFNWp1MVlSbFVmY0ZCdG5OZHVFcU5lOGZJZGVaRUlpVHdHOTg2a3pTa2xFNzk0M2ctSEZhcVVmTWhzcVVIaGRwcXZpczBLNE52X19XNXpPM3FNOHVHVURobUtick5IWDA?oc=5"
-    },
-    {
-      "name": "Beth Kindig",
-      "role": "Lead Technology Analyst",
-      "org": "I/O Fund",
-      "cat": "Analyst",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 11:25:00 GMT",
+      "published": "Thu, 03 Dec 2026 08:36:00 GMT",
       "source_name": "BigGo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
@@ -321,16 +212,62 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): I/O Fund's Beth Kindig Sees Nvidia Hitting $20 Trillion by 2030, Implying Roughly $830 a Share - BigGo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood's ARK Offloads $6.2 Million in Tech Shares, Cuts Nvidia, Palantir, CrowdStrike Stakes - BigGo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbzZVU2J1dkszanFMb3R0dmJ4M0dVSU5DNk9CSUE2WWhCUXpvNjFKeS1ZSTJhNzhJTnVrZzM0ZXBVbnBrSWZCVGdvcXZmUmtHUGQ1cEozRUpVTVRUa0pHRUJ1LWxVTTc4Q2x0bTNjbnFhQ1J1MVE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVld2Q0dSZEl4ZmEwU2tqYkl4R2FIeHNVdGl2RjNBMmlteEVzZVpiYVdnaTB1UDNDanZHZ1hNWkVPU09FRm10QURlVXN4aWd6SXBYamdVOWdPZV9nSndvQWlySUQzX3l0Xy1YZ3lYbDhzLVFvS3c?oc=5"
+    },
+    {
+      "name": "Jim Cramer",
+      "role": "Host",
+      "org": "CNBC",
+      "cat": "Analyst",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 05:03:00 GMT",
+      "source_name": "Yahoo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 14,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Jim Cramer flags a 'very tough call' for Nvidia stock investors - Yahoo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN01VQURZcmFCVFlHWnAtbWFmaEFSb1dGWFppVTJPcnFWNDNHYkZta3R2NjJSQUV6bDM3U2pXUmY0dXdTQTRaby02angtRXkxQ3g1V2VKVkNyZzhHckhmZE1pdlp4WGpCajVyTTRzSFFtNXFnbnl4a0pIeHNJcElfTEVXYVBiMTI2Qm9iRFFzeWp5THFPRHBn?oc=5"
+    },
+    {
+      "name": "Dylan Patel",
+      "role": "Chief Analyst",
+      "org": "SemiAnalysis",
+      "cat": "Analyst",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 06:17:00 GMT",
+      "source_name": "Yahoo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): CoreWeave And Nebius Have ‘Struck Gold’ While Other Neoclouds Have Already Failed, Says Dylan Patel - Yahoo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFV4b2tRRGhBR3ZCV2I4Ym11UkZsUmtUX0hYVmZ5cTJ4SjUwMHY3WExUMkVmaDBWWUE1RVg0bm84b29SS05td2F1UHIxc3hQbzU4U3BENDY2VjlTTkxzcHYtMzlncVc1bTMybXNfWGo5bHlzVTZGdld5VUZIUER0Z19QZHM2QzdEVl9mSmN3WDRZV0kxSGhBWXk4RWJpTEU?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 12,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
