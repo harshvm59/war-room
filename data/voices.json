@@ -1,28 +1,49 @@
 {
-  "updated_at": "2026-12-02T20:04:57.110540+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-03T08:26:55.276747+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
+    {
+      "name": "Mustafa Suleyman",
+      "role": "CEO, Microsoft AI",
+      "org": "Microsoft",
+      "cat": "AI governance and investment risk",
+      "date": "2026-12-02",
+      "published": "2026-12-02T10:00:11Z",
+      "themes": [
+        "AI regulation",
+        "AI controllability",
+        "Nvidia"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Suleyman discussed Nvidia, AI regulation, and the principle that humanity should come before superintelligence.",
+          "k": true
+        }
+      ],
+      "src": "https://www.axios.com/2026/12/02/watch-microsoft-ai-ceo-mustafa-suleyman-extended-interview-axios-show",
+      "signal_type": "source-linked signal"
+    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 10:11:12 GMT",
-      "source_name": "CNBC",
+      "date": "2026-12-03",
+      "published": "Wed, 02 Dec 2026 20:43:41 GMT",
+      "source_name": "PBS",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC",
+          "t": "Headline signal (not a direct quote): WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair - PBS",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJjVjdwODdlVWN0MHMxMlg2dGJpbGVkYWhZZzF6anVlRnRvVVpGanBZUHU5eVYtQ3djb0RBVkJjWTNHb0k5dGdEVVJMcmtsZWgyYTdWY21CLVpmUTdfM19TaUhhZEU5QUZtQ0Z0V29EdE1Bc3Bvd0ZwUHJJT21QaE5oX3bSAYoBQVVfeXFMT0hTbE9oMGNKLV9qUzdUeXZlRTREWjRSTVZ6ckJXeExJS28wRWdXckdLN3RhQXVVenNLaHBzdE1sWjJWbkFHY0hkR1JxUE1VQnNNUEtmb084cDdpOG9uY1dZRW5pclZJTHhSUTBwWU5NSnVMT1J6WVc1ZTc1NmdVWm5Qd043YlFVYUxB?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQnlwaWlvcEc3VFF3Zjg2bzZ6VmctYUpJeHIzNmRWejQ2bDRJOG4wTTJjTjRxNnhJR2xxOGE0RXNheTdCVm9mMTdGTXJQVGR2UWpEemM5b09PX080VzF6WXVCMUF3LUpOT2Z6aHZkNi1ubnpXMUQwQ2NFT2N5S2U5elBRVlNzS1FxM1lkYnZvYmlTY1F2TUNpTGNRdU1MYXBZS19LR01ZZmNNcWNWdmRYbURwQ0UzazRzS24ySGFSSXJPM0REdnN6c3doc2HSAdIBQVVfeXFMTVFnY3NRUHZwLTZBSVFkU3ZPYVA1NnR1a3VJSmtkY05tc0g0cWp1RWNneFQ3SFBidDBvN0N2eGVRNWdjX0J5X3dFYkYtTWwxWmRTenpfT1BianJlSlNMSTREMVhIVUlRV3h2WmFaYnJaWjVfdGhiQ0kzTzRqV0JObmw0SU9WU2hkVDVWbGhjMXNDWUR0Z1EzUGhqT2xVT0c0bWI1RFd1V0poT2VKMUlORGJoNEpNcFFvVXEzZGRzaVgzb1ZQb25iTFpJZk9pUkFZRW1R?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -30,21 +51,21 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2026-12-02",
-      "published": "Tue, 01 Dec 2026 21:03:35 GMT",
-      "source_name": "GeekWire",
+      "published": "Wed, 02 Dec 2026 17:04:52 GMT",
+      "source_name": "Facebook",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
         "#AI",
-        "#AMZN"
+        "#BE"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Sam Altman makes AWS cameo as Amazon and OpenAI expand cybersecurity partnership - GeekWire",
+          "t": "Headline signal (not a direct quote): ‘Artificial’ Director Luca Guadagnino And His Cast Discuss AI, The Rise Of Silicon Valley Tech & An American \"Crisis\"\n\nMere months after signing a $5 billion deal with OpenAI earlier this year, Amazon MGM Studios sensationally washed its hands of the latest film by Luca Guadagnino, which stars Andrew Garfield as the A.I. company’s founder Sam Altman. The studio claimed that releasing it would be a conflict of interest, but it now seems more likely that execs had balked at the film’s portrayal of the toxic tech-bro Silicon Valley scene. Deadline’s Damon Wise speaks to Guadagnino and Garfield, cast members Yura Borisov, Cooper Hoffman, Monica Barbaro, Ike Barinholtz — who plays Elon Musk — and CEO Tom Quinn of NEON, who subsequently snapped it up in time for awards season.\n\nRead Here: https://deadline.com/2026/12/artificial-oscars-luca-guadagnino-yura-borisov-andrew-garfield-1237233518/\n\nCredits:\nVideo Director: Benjamin Bloom\nCreative Direction: Lenne Chai\nSenior Video Producer: Jade Co - Facebook",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmR6SmRnSXQ4WEloVGozMHNMWEFSX214LXNsSTVwRHJBRkYzS2JvaTYxc0cyNnNRLVNjLXBsUU5NSWc0NVY4YUtkUXFTNzFFc0xaNDhEUUN2T3pxZmx1NUdCVWcyNVdFRld3WFVaaUlVZTJSZzFuOW85eW1HbkJCTExLbkpFVldEb0J6M1dTX2pmeDFRWmtZWk44cC00MUtROHozLTBQQXFud2pyemJvTw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFJWSWVVRlJlVU1Ka1dtOFJwVDBWbFpoS1RpNVhPSVV3OGtBVk9SZnF5Sm5XQzlvTU5oekRZUjBOOEd5alRyWXJlejJVNzNLMEk2d1FtSnpfdDF2anVhWTVVZUhncWI1ajhxR2huZmJybHE0akt2SlpVcE0wZjloZC00c3pmWXJtN3NLaWFHdnljcDJ0RmE4MGVScUJFdzFDSWZkLXJRLVJ2eFdyTVkydVpvUktxMWVBT0ZvRGJFRUtDYWc2R01nU2Zab3lhVlRRWTZUSA?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -52,21 +73,20 @@
       "org": "Wedbush",
       "cat": "Analyst",
       "date": "2026-12-02",
-      "published": "Tue, 01 Dec 2026 19:00:07 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Wed, 02 Dec 2026 10:01:52 GMT",
+      "source_name": "Yahoo Finance UK",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): ‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Dan Ives Wedbush AI Autocallable Income ETF (IVEA) stock price, news, quote and history - Yahoo Finance UK",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjJmU1MwZldTVXB0ejVzd09yTGIwSWt6NjRKSUFEdURwZFgtZnhiRlpzd0dCWWdEendqbEZ5M3VYS2RXYU5FdzVsN21RUXZEQV96WVEzanpqWnlBVWZaVEhyM0QtUkd0Zmd5eTQyV1Q0aXp6LVdyeFBoVDhtVHBLSTVpRXBISEptbmUzckNnVkFfbi1w?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FVGxFWk1TNjJJOHJVMWRMck1HSF83WFp6Y0FTbWR6SEFTdDBCSFJITG1pSHczZy1KeHJQQzhlSkNlVlkyamhaZnY0czc1QjNJSG0zM1d4ZmxjNm9fazJTSg?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -95,8 +115,8 @@
       "role": "CEO",
       "org": "AMD",
       "cat": "CEO",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 10:56:30 GMT",
+      "date": "2026-12-03",
+      "published": "Wed, 02 Dec 2026 23:21:08 GMT",
       "source_name": "Digg",
       "signal_type": "source-linked headline",
       "relevance_score": 11,
@@ -118,8 +138,8 @@
       "org": "Palantir",
       "cat": "CEO",
       "date": "2026-12-02",
-      "published": "Tue, 01 Dec 2026 21:33:53 GMT",
-      "source_name": "UNITED24 Media",
+      "published": "Wed, 02 Dec 2026 05:03:33 GMT",
+      "source_name": "Бабель",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -128,11 +148,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Palantir CEO Alex Karp Travels With 18 Bodyguards Citing Russian Threats Over Company’s Role in Ukraine - UNITED24 Media",
+          "t": "Headline signal (not a direct quote): “You have absolutely no choice.” The “Palantir” CEO insults European officials and explains why Europe canʼt yet give up his companyʼs technology — a summary of Alex Karpʼs interview - Бабель",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1lXTEk1QlljNHNXVzFTcHFRWWNZRFA4ZDNMdEp2N290dW9UYk9Nb1hlTUE5WjBrQ0VXbHYwXzBta2pmWHNITU5YcGtyTm5UcGU3SjRvTFlFQjVzOUpHd1lSREFKZUNRUnNtMjR6ZlhRdUF4UWwyTVU0aUpNdHg5Y0pJcXNyaUJKN2JpaU90dWgxOERXTFJDc004UVBYUnVjZ0h6V0JKRHo4UDdmcEQyQ3dmaU0xU2k1NDNxYUtqMUZVaWtTS1Bndk9lOGpGQlBQOVBVbzRaNA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVFZ5ZWtrZWJsVDBJOXd6RFZrUUl6MzJ6QVFvN3NnaFFJVUpfM25Db3I0bFhXWV80WEJFUDNDNUdqZUo3aEpNdnI4TzgzYk55VDZrNE5PdkpsOFIzMG1ncXVhX0RnNUdRNjNsR0lQd3JlNEZZZGwxNTR6X25HQldDSzVhd2ZhbVhGcWZfY2xHR1RkZGkwQTQ3ZnlMejV3ZS1rV0lvS0ZYTjlDR0VvcWUyMW1KNFhrVVZhNlJGVV95THBObUFsQzdwQkFDRE9iMjgybV9uXzdnTnJ4YW00UGM2dWZnX3Y0M28ySlpybUt6RDIzM3dIMm4xQVVhUHo0VWhfU3l0WTZ4OHFrQTIxRXhScF9lRmlSd0hNdGtyYXd2TlhEWkFYVkF0YjkzeHNvRDhKOEE?oc=5"
     },
     {
       "name": "Elon Musk",
@@ -161,22 +181,22 @@
       "role": "CEO",
       "org": "Meta",
       "cat": "CEO",
-      "date": "2026-12-01",
-      "published": "Tue, 01 Dec 2026 17:45:23 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-02",
+      "published": "Wed, 02 Dec 2026 16:10:48 GMT",
+      "source_name": "Cryptonews",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 15,
       "themes": [
         "#AI",
-        "#AMD"
+        "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg’s Meta AI Predicts a Monster Cardano ADA Rally: Could It Hit $2.20? - Cryptonews",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0RIS1pyWHU4b2pDX0Y1Z3dnTmZKQlBfMDRuMHRldlg1OV9XSmdSajNQeW5uQk9Zd1JaeHFqaDJXeHlEdWx4aTZwNWtwNGU5LThxXy1RQUpyRmVCckVzNWo0TC0tS21BN1lFUDFDUWdyMnczZkIzM25iMFUyMkJSWTBCLWo5MnI3WHVGUkE1dkxSNGRKVE1YRFlBSXFrQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrdFJWdkRyem93MFgzaTBsOUk1ZFpZcGgzYU9NVFU5S3o2Z0RiQ0RFSm9HNXE4STItY0F5cEVqczVCXzdBNW1VYnNtTFB1TTJkalB5UktfUHI0c19iR1ZIXzRYc0VQMmE0R2g5UTN4ejgtcXVKYlpZV1k0MA?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -184,43 +204,21 @@
       "org": "Alphabet",
       "cat": "CEO",
       "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 08:49:47 GMT",
-      "source_name": "DD News",
+      "published": "Wed, 02 Dec 2026 17:31:36 GMT",
+      "source_name": "Traders Union",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#GOOGL"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Google CEO Sundar Pichai outlines tech giant’s AI efforts across health, weather and learning - DD News",
+          "t": "Headline signal (not a direct quote): Sundar Pichai announcement on Google AI cannot lift Alphabet as shares slide 2.27% - Traders Union",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3lhcTBHWWQ5a1VXVDhBbVlaN1hIU1dtNzNBc090RWNtZVlXUHFnWmdnYTVTc1dEWWg3N1VCS05xWVpESVllMUtGQXBGbjAxWTBPcjVqSUhWYUhqRk9ueGNwcEt4bGJwb1QxRW1yNVpZY21lVmpBTXhXLUl5OFV3TmR5RDVnQUo3elc5MFJJYVlVaTNSUXFhdXpFcUxhOEszUG81YmlIaUdpeE1XbnphRlRxMWZXRzBt?oc=5"
-    },
-    {
-      "name": "Andy Jassy",
-      "role": "CEO",
-      "org": "Amazon",
-      "cat": "CEO",
-      "date": "2026-12-01",
-      "published": "Tue, 01 Dec 2026 15:02:23 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 17,
-      "themes": [
-        "#AI",
-        "#AMZN"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Andy Jassy Thinks Amazon Can “Double the Size of Amazon’s Retail Business” by 2032. Robots Are the Bet - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2VoU0NRMFJVSHp3dURHME9lY0JPb1JpcjRoUUNla01neU9aMWdQdlMwRzY1elZMczFJWTJDdTNrVzBTeUVKYUVGZkowZTdqSjhyLU5uZVk1SHFJNkRReWhwdVAzd1pyaE1KSm9RV0o4TU92N1EtbHJnZE9ZUFJWVU8yTkpBd01uLXhjcDBhNXJkZ0NxUUpLS2dTX3E?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmx0WlF0NWNxOUVIRHo2LTlzX3dNT2FCaDVHazBYRzQwd2V5XzNzSEJnRWZqQ1MtcmRaRnprWTI5TnV5d0cyaHJXNjRoSlZUZkdIaUNjQXZ6UjlMUFdUTVdpaExES0RPajR6WlFtVUxHNVBEWXB3cE95T3BTTFk1dnQ1TEZXMDRQOHNOV1Z0aw?oc=5"
     },
     {
       "name": "Lip-Bu Tan",
@@ -229,49 +227,49 @@
       "cat": "CEO",
       "date": "2026-12-02",
       "published": "Wed, 02 Dec 2026 05:12:00 GMT",
-      "source_name": "TradingView",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 14,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs - TradingView",
+          "t": "Headline signal (not a direct quote): Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPYjBXOXBHQ1VtWlJBNUV4c3JoOEc4WWx2WGR4ZVZnUDFTWkg3RFRMQjN4S1dQaTE2TnlVWGotMHlEWFU0bmZ3WFFVZFdpc3hyVm1nTThFc1AyVlA4NzZRN0p5TmVaS0duUHdEbHhTZXQ5RDZRSFVtTE5QTzZCTi1tT1FqejZxRDR4YTlVQmZXN2VRZFhHVXlSUGZwZzZoM3oxQUYybnlwNmtZblBTVWNIUDZaUFdSOGQ0WXR6MFlCV2ZWbGdSVzRfdDhZd0lTaGtKdmxQRkpLb0U4Y1Vub3BCcHdLWUtQcXBjRlUzdXE1MTZ0RFROcF96SldiVWtaWjJxYnhFWWV6MGxsekc4UjdlYQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3czX0NqNFhhbVpiVTI3ZzdFbjVUVklVSWp3dFdOZUVMMGY4S2FSVXRiUHlSUl9UX2xfamdwVkZNSTgyT0hNeHpZSGhuaVMwbU14Tm9ZdURKcVBYNm5RM3RLLTV1dEloOFR6ZGJzYVpvRENnazFKaGkxQUhYczBWdlpfZjdQbjc4QTFtM08wQks?oc=5"
     },
     {
       "name": "Larry Ellison",
       "role": "Chairman and CTO",
       "org": "Oracle",
       "cat": "CEO",
-      "date": "2026-12-01",
-      "published": "Tue, 01 Dec 2026 15:47:17 GMT",
-      "source_name": "Crypto Briefing",
+      "date": "2026-12-03",
+      "published": "Wed, 02 Dec 2026 22:28:48 GMT",
+      "source_name": "Seeking Alpha",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 10,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Larry Ellison pledges about $45 billion in Oracle shares as loan collateral - Crypto Briefing",
+          "t": "Headline signal (not a direct quote): Oracle: Larry Ellison’s Great Pivot - A Value Equation Look (NYSE:ORCL) - Seeking Alpha",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZ3l6YmFaZmRHVEpXUFhJZ29OeExnTFUyR1dGclRsYnB2VG9EMmI1LW1iWEhHcWNIZlUwWU11ZndJemFPUkVydzJQQ3hydnBwbWJNUmZhQTJyRV9PWURZSjBBeEw5aTV6NkRMVVFzTllvZDhQek9YdUkzN0x0T3M?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1NQUFdEbkE0QUIydUtHRC1mNXc1alN0NnBPX0tZZ3dvZXh0WGY5djlpRUExU09GX19qZjlEVUNzRXhaeG1oUDBoU2liV3pxRG1PM20xSExERjdyRHFnT2dxS3V1NXh5cV9sSHZWT0FQc2tOS0sycWVadXloRDIxM2lwUndVZ21fSWpBeDF0UlYxX0FNNkVBUlRLRQ?oc=5"
     },
     {
       "name": "Cathie Wood",
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 00:15:58 GMT",
-      "source_name": "FinanceBuzz",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 02:02:26 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -280,19 +278,19 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood Dumped Nvidia Days Before Its 30% Jump - What Retirement Investors Can Learn - FinanceBuzz",
+          "t": "Headline signal (not a direct quote): Cathie Wood Trims Nvidia as Chip-Smuggling Probe Draws Subpoenas: Ark Also Dumps Palantir, CrowdStrike Shares - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94dER4UFhDbmo5bmRjNFRXb1AyaUh5UnZKYlVmUE5Db2Z2YzdLSDdSV3ltZUJoQTZ6bzB5bHpDbzczS2xLTGxocHFSRWlkYU1ka1pycFRaUGVFVkN1R0pRLVlGOXpINS05YnVBS1p3dDY?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc18tenlsQ0JfN2czRkI2REE1NjZqb1hsbjJvd1hUWlNfY3B2d1NGOGFQVVJlcUhvQ0F3TUJDcERvUHoxTXRKZFNZLU0xWGoyRnpJRGRDazVNRVpZZGhjSElmRkRQdV9oUm9YYmd5d1B1THh2NUN3QklFTHhmNFhJVjJQcE9tN3V3N2lveDFaMXR0SzdFQS1jeXpOcURPbHljaU02eFpreU5oSThqdzFEeWtIcjBWQlBON0w1ZVI0b0poRE5mczBfTF9fS1ZuZXdEOFJz?oc=5"
     },
     {
       "name": "Jim Cramer",
       "role": "Host",
       "org": "CNBC",
       "cat": "Analyst",
-      "date": "2026-12-02",
-      "published": "Wed, 02 Dec 2026 13:30:34 GMT",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 00:54:14 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -301,11 +299,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer's top 10 things to watch in the stock market Wednesday - CNBC",
+          "t": "Headline signal (not a direct quote): Jim Cramer shares his thoughts on zero-day options - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkRzOW9OaWpMbmRza2RuRXB2WjRaQm56cHUxb1FQM3FSZkcyeW5WT0FuNHg5THFzRzhjQUFITlphRG0zSjRhTEJPcGVsVzFtdjBNd2RfQmhJWXB6NHNuaGNVam9WcDBSa1FiZzFtbEJGREx1cDkwMjlnVUNER0I4VzRRcUZDbTllcWtfN1ZZVDkwSHFaMDB6N2pZYjd0YTB0aGZZUmhad1diQzFITlZGVTcxekFCZw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0g5M2EwcFByNmJFTHBBSFFGN2xsUUMzOVFtMnZ4SkhockF0S0dac3F1VGFwc2dwYTRxMGNnT29NbVZTeHd6VFRrRjhFNWp1MVlSbFVmY0ZCdG5OZHVFcU5lOGZJZGVaRUlpVHdHOTg2a3pTa2xFNzk0M2ctSEZhcVVmTWhzcVVIaGRwcXZpczBLNE52X19XNXpPM3FNOHVHVURobUtick5IWDA?oc=5"
     },
     {
       "name": "Beth Kindig",
@@ -328,36 +326,11 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbzZVU2J1dkszanFMb3R0dmJ4M0dVSU5DNk9CSUE2WWhCUXpvNjFKeS1ZSTJhNzhJTnVrZzM0ZXBVbnBrSWZCVGdvcXZmUmtHUGQ1cEozRUpVTVRUa0pHRUJ1LWxVTTc4Q2x0bTNjbnFhQ1J1MVE?oc=5"
-    },
-    {
-      "name": "Stacy Rasgon",
-      "role": "Senior Analyst",
-      "org": "Bernstein",
-      "cat": "Analyst",
-      "date": "2026-12-01",
-      "published": "Tue, 01 Dec 2026 17:46:18 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI",
-        "#AVGO"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap” - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGpiaG81eG9pQlVENDQydXIzaHpuZzVpWGxCTUVBaU1mbkhfck9TZnJnYmwtd3l0OTJ3eUhCa0IzOWNjT25seWtoS1MtZ0p5TmRwTkdhS0pRQ0dVSUgxZnZZWi1ocXlYcUVhbzAwWmdtZXZOeGJlN3d3dmEzRXlBMkp3cTNJREcwUDhtQWdsVG9GaUU3MmQwZQ?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 16,
+  "fresh_signal_count": 15,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
