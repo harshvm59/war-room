@@ -1,48 +1,28 @@
 {
-  "updated_at": "2026-12-04T00:31:52.395367+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-04T10:12:26.934564+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
-      "cat": "AI chips/export controls",
-      "date": "2026-12-03",
-      "published": "2026-12-03T17:00:00Z",
+      "cat": "CEO",
+      "date": "2026-12-04",
+      "published": "Thu, 03 Dec 2026 22:41:23 GMT",
+      "source_name": "The New York Times",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
       "themes": [
-        "China chip diversion",
-        "U.S. export controls",
-        "Nvidia governance"
+        "#AI",
+        "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Source-linked summary (not a direct quote): Huang told lawmakers that Nvidia did not intentionally divert advanced AI-chip technology and said he was not aware of chip diversion at the time described.",
+          "t": "Headline signal (not a direct quote): Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits - The New York Times",
           "k": true
         }
       ],
-      "src": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Matthew Prince",
-      "role": "CEO",
-      "org": "Cloudflare",
-      "cat": "Quantum security/cybersecurity",
-      "date": "2026-12-03",
-      "published": "2026-12-03T05:25:36Z",
-      "themes": [
-        "AI-enabled cryptography threat",
-        "quantum computing",
-        "cybersecurity spending"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Prince said Cloudflare had been briefed on the issue, characterized it as significant, and urged people not to underestimate it.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de",
-      "signal_type": "source-linked signal"
+      "src": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -50,43 +30,41 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 13:35:00 GMT",
-      "source_name": "The Times of India",
+      "published": "Thu, 03 Dec 2026 12:43:09 GMT",
+      "source_name": "KATU",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 12,
       "themes": [
-        "#AI",
-        "#AMZN"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): On stage at Amazon event, Sam Altman recalls OpenAI engineers thinking AWS was broken; gets reply from AW - The Times of India",
+          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman meets with lawmakers as Trump weighs AI controls - KATU",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMijANBVV95cUxNelAzM0pSTWRHcnA0TmRaUVA4SjFTaU80Z2wyU2pVNnZ2bGJpWTlRUUtKT2Fwem5iMkdsa21ma1Z2aVNjdWllTFNHSDdQcjVCZXJHS2paeWNZOEVYU25xSEQ4R213cWNIVWs1dUpQMVl4Yk5lN3psX1NaQjNzTFdEV3dqbzlHdU1ubzcyS2F1NEZWMFpfZzFqRXp5YVU5d3FTcEhuMUcyMFpmZlpRNWx3dGR6d0ViakhUOG5fRnlja2xwc3pCUTNoR25GNE9SQWNKTDVlQ05vN1NPWGJXUFItYUp3ZmlUbDZPeGJ0UzZUdi1Vdml0VGhPQk1FRldCU0dpelUzb2tSaGs1ZmVSNjJjUnV3eGJiT0dUWEtFVHFGdGFZcGhpZVdBT1RndkNrZ0hGcXo2MWFzcVQyT3pnMkVKMHlHa3JQaW9fWkxKWGszTlZVYU9KV0Y3d3p4Wk1SWW91ZkVZWGRYb3NhR0YyZFFCTUdKX00taWtkMnFJajduUTBiTG9VajlnQWx1R1nSAZIDQVVfeXFMTmdLdG40Y29CZ2R4NUNhNHZ3NnFTQjVMd0RjRWE3dkNxZ1ppN2NvMi1WT1QxVXQ1czlVQ3k5VHBjUlEtbnlKaGJHMDVXTVlvSFpyOWRROGh2eFhocXQzd0RsbWQtQlhWYmVESWxzTDd5X09DaWtaZVBURmZUVWFXa3N3dnNrakRFR08wajExWUxaUE4tMGpGeGhyUGNISXY3MERCV1NJcFVsM0RjY0xxb3duQURfWTZlakdkS2FMSUk4NlB0NlliZUE3ZHd6S0Zfbk1LWmMxSklsVTU0djlUTTlGQkU5VFNKU3RpWmpWNmJ6WGJzTmlnQi05dFc0aktodGs5eTN0dDhoTW11RVdQLUxPZGVSV2JadFFJTkU5MDBpZlVyM2VlZ2ZJTzZCMzZyR1RFc0VWekk5cGVuaTlVdVZSbjQ1cWh2XzBTdUQ4RmRQc0VXV2tjLUliaW1VUWRnLTN4NmJKVGdXRktrbm1hNlVyLTVfckNkTGNBRXpkRDZGai1vWnd6WHpLRFAwTkRINm1n?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV0xWRE1yUDR3SUJlUVNWZXUwc2thRlAtaHJNandtcnAyc3FDNXRsckozZUxrNjhqMjBfQXdBNDJQdHg2MHVzVkk4Tzk1UTZjTnd5N1J4M0FoaXh5aHhQY19zajBoT2s0S1l0azRadGp6TUFKVFVsQXR3eGduRkFZOXc3a044SlJ3V3FFYUk0SkxmeGJ5U3V1M0VadV9tM3VXaUhrWUZMelpNMWxvZk5MNDEzRVJnZU9aaWpQMEJrMkNFVWw3SnVHRWJLWDFJa3J5MjN2dFVqeGJRZUZKZ2JqTmhyRkZwektxeEduRGVpVFd4aWwx?oc=5"
     },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 07:02:10 GMT",
-      "source_name": "Benzinga",
+      "date": "2026-12-04",
+      "published": "Thu, 03 Dec 2026 21:13:16 GMT",
+      "source_name": "Yahoo Finance UK",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 14,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia’s China Sales Controversy Could Cost 20% of Revenue: Why Dan Ives Says Jensen Huang Faces a ‘Momen - Benzinga",
+          "t": "Headline signal (not a direct quote): Dan IVES Wedbush AI Revolution UCITS ETF USD Acc (IVES.MI) performance history - Yahoo Finance UK",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRGRnQmxxVXM0VkNoVWxwdmlrc3d0Z3pVdUFkRXd4Y1FwNFNnQUxITXNaazBrZmRPYmtNckJSaERfY2M2aWdxU1pXUmRQZVd4RTFKZzdkcWs4bTBlak5VMTNMcWtmbG1XczJ6RVB2VFJUbGNTSnJ0NXRrSEtJU0lXdmhnYlJmUld4QnljLXM4cU15VTRKWVJRb2JOckRqYXJwS2M4X2JxcTNRZFZwamFkMkd2NWF3SkRrM1J1NWJHT0ZsejJrWmlZYTNlcnctWTh1ZE15ZnZzdkJIRUFpaVJnTnA3b3NrSWI1Z1UzcG54dzhKb1g2RlA3Q0l3Q0o?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QX3RodVV0OHlfQnJDQ3p2M0hnVGZ3dEt4aG00SWRpdHNuTFNyOHpaWEVXV2tpeUJPRzBoS0hfbk5oWGtUc2M2bDQybUI1WTkwQi1iMnRyQXpseVJibEhocjZ6QUpFdw?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -110,25 +88,70 @@
       "src": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRWMweGpDTUdWWHJiYjNoV1FQNy05a2U0MGI4N1dvN0o5TDB4VTlweFpENnM2SjJNQTE3TUV1RzlDRFBvWHBKVC1EcjBkTXo4aXBKbzYxLWFKckxuM1EzYldwLXREc3Nwd0NWWGhFbXRheGF0OGhoWTdoNm9RUlZJRGRIVGVJemNYWHNZRE9Dc0ZtdnM2YUVHTkxvdU5EamRyRnU2dS1PUUFWRDQwTXluMy1GZjlYSFc2V1J6Z1ZNdWhZQXB0eThBWnJKSVRpcVNFZHhFVVBHMno0RVY1dm9SMGRDSDBzMHRPckF6Ym1vdDlpV292YW10Rmx6TWJGb1VtUmJrMmd6SGtQbm1WeUEtLVdrb1o5WmZSSWFhSkt0RFE4WE85Nm9tV1R3YnRyT0JXTjd4UUFDQmFTeVlUS2c?oc=5"
     },
     {
+      "name": "Lisa Su",
+      "role": "CEO",
+      "org": "AMD",
+      "cat": "CEO",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 17:55:00 GMT",
+      "source_name": "Digg",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI",
+        "#AMD"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Lisa Su welcomes Fei-Fei Li and the World Labs team to AMD, with rocket emojis but few specifics - Digg",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE56ZDR0UnJNVmRiek9VOXdIUnBiazFTSWVDRzN3cFRoTzQtZ3ljQXNPWW01RzRoTkFrVlZvbUdndFpYZw?oc=5"
+    },
+    {
+      "name": "Elon Musk",
+      "role": "CEO",
+      "org": "Tesla / xAI / SpaceX",
+      "cat": "CEO",
+      "date": "2026-12-04",
+      "published": "Fri, 04 Dec 2026 00:00:11 GMT",
+      "source_name": "BigGo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 10,
+      "themes": [
+        "#AI",
+        "#TSLA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Musk Defends Bitcoin at Tesla Shareholder Meeting: \"Brilliant Scarcity Design, Bright Long-Term Outlook\" - BigGo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpZktsbjlyeHNKSTV2dEI4QnZBZXdWQ19Ud2dkWTFqbUF1U3VSZ0twREpxZmFmR29Wd21uUHRHY0tKS1IwRlNSYUtaWG4tcjdQSVlER2thcTItaXpGZEQtdHZuT0lxeXJNZ2JHdGFOVi1yQy1Ob1E?oc=5"
+    },
+    {
       "name": "Mark Zuckerberg",
       "role": "CEO",
       "org": "Meta",
       "cat": "CEO",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 07:03:04 GMT",
-      "source_name": "DD News",
+      "date": "2026-12-04",
+      "published": "Fri, 04 Dec 2026 04:01:44 GMT",
+      "source_name": "India Today",
       "signal_type": "source-linked headline",
-      "relevance_score": 9,
+      "relevance_score": 15,
       "themes": [
-        "#AI"
+        "#AI",
+        "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): “Key to building positive future is maintaining balance of power”: Mark Zuckerberg calls for responsible AI development - DD News",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg may launch a Meta smartphone, CTO teases constellation of Muse AI devices - India Today",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQXZUTGJIek9Db2NJZUFTc0c2T3V2YWJ6TlZnTVJ5TDVpOU5QNW01aER3M2lkb1RlZnFCcWI4VmR1SXlqRDh5Vkx5dVJUejVXdklrUGNWTXRhVDlFVVdYYlJvdkVGbUhmWXFUQ1VRQWJyVWtyX2szM3hkSHVHZUV5aVg1U3NYYWVUWHVYUy1JblVzTUF5dGMwSlgybHcyaEQxN3BtNDBiSVFNODlLN29pWjY1THE3WDZfaV9UeUZGc0RsM01rZERZMUl4cFBES0ptYWc5YUNRTjJwZw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUI1WG9IaGdEcXFJa2FPMjZrMWFIVDVmUnotM3BBM2lYanRwMkkxUjZqdFRyYU5Sb2JjVmEyQWdTd293eFdzY0UwSmdPLUc3MGhSWFRUXzcxdUJkMFFPZ3Z1LXU3Rzk1NldQcFlRMTE4NFFpYkppcFJQanphWmVBcDh5TlV3d1J5RG5yWVJLVnRqR01tZmFwazItUVVvWTFrTzNEakI2NFFrUmFHcmtpOXJBdjhuWmdIcExMMlFJc3dSVDBvMW1UYnFzLXhVTTV6MV9VWEVuY0pLLUtoQV82M25ONGVkaEw0Y0hR0gHwAUFVX3lxTE02UGtyZEdycnBaaE5SbnJ2a3pRRGg4bVpCcEE0dkplVVBhSGF3Y1hOOEtOMVBMaElLc0N4YmZoM2dKUjVHWUEwLUk3ZXpuSnpTSS01Z0hLSi0zcnhhWGNqdlp1SEtsSDJZVmV3bHdyQ3pJcHRBNkhoOWU3LUI0b0hpWlg0c0R2b01Ea2trTGRCY2VpUGdRS2x3d3hKaTViaDVfX3BOTmlPd0laa25mWWNpZTBKVzFJcnJUZmdaTjltU25NYklfRnh0VjRVbTItdTNfckRNSThIR2xZOUpFc1BadlhMYmx1OTVFTk1EaWE1Yg?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -153,25 +176,26 @@
       "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaElrYWFVdDh4Y2Zsb094eWNwMHRUM0hQM0RoeWgwN3hkWE55T0J4Z250ZUJOZlMxVkN1M0dZVGF3eUFna3Zpa204T0NvTG9IZVloLVpmbkEwd2ZINy1nLTY5ZF83Y2xRUFZROEV5UmlPOWtVVElVUGFUaUUyLTVGNzZ2ZmdPdTV3THpsRWln?oc=5"
     },
     {
-      "name": "Lip-Bu Tan",
+      "name": "Andy Jassy",
       "role": "CEO",
-      "org": "Intel",
+      "org": "Amazon",
       "cat": "CEO",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 04:06:00 GMT",
-      "source_name": "The Times of India",
+      "date": "2026-12-04",
+      "published": "Thu, 03 Dec 2026 23:52:49 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 8,
+      "relevance_score": 11,
       "themes": [
-        "#AI"
+        "#AI",
+        "#AMZN"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Intel CEO Lip-Bu Tan wants the company to move beyond CPUs and GPUs, says: Hope to spend next 10 to 15 y - The Times of India",
+          "t": "Headline signal (not a direct quote): Andy Jassy Puts Amazon’s Open Ergo Model “in the Ballpark of the Leading Closed Ones.” That’s a Problem for Anthropic - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdTlIVl9taXdmcDBfbDBXUnFkc242QUhRZmo1RHEwaW12cXhxOXQtbl9wbjhmaG53MW9CeGNNWkxCaHNUSmJKTF9zTmpCUllUNEZmNTkzZTBVTzZNSGhCTmxXeDlLZTBXbzY3ODhzQlFjNEZJMHhWOHNfeHNXSEhlUE1BRms1cWhHZ2NNa2EzN2h5MzlEaGFWdEczM3JnQUdxS3FUV1AtaTFLYnVJOTZmcWp1U2xwcHVPTUYtZWZrbXBHSjNqVENUN0h1OVNiRDZ2QlpOaU1kMTZQUHdsQm9GOFBtcjFTcy1YTXR1VzB3ZFF5dXo5amtlMGVFNkxtVVJ5Y1pNM2JKYXBBTDFwZ1Biak1RTF_SAZoCQVVfeXFMTXRtREY0Zmo4QmJCOXlBa1VsSHd5SUd6WF9Ba1k5Rl9DcmJhWTNyZFB5Zi1jOFY4MzNhUDZGQUJFdzJLTFg3UzdBSXdWZkR1OHJBYmZHcXY2U3NBUHlLODVreDEtZHVMOWxmUndYQ0NOTjU3dzRaQk02QVplY3M5bnpJWlFqbGxSNGZwdE51U3NzSmNFa1p3Q3N2N1FhdGxJZVM2Ulh5SUNWalQ3Z1BjOVQwei1BSzhsUVZXNzd0OEFsanJqTnhJdnRSajFZZUJ5VDR5eUk4bXNxaE5mX0lhQy10RzQ4dWhNSmdYeEQzVjV2OXRsTDJfeGxOdG1YcElBZkdCYktNUkFRejFmOGE3VjZiUTlvNy1yRnJ3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQVBtTmVjRE13Ykw2YktnQlM4UlQwSU5MRnc3Yk9yU1ltamlObGZrcVd0dFRkVnV6MnpwNmFiSDNMUndUZHMxSWJZaWkxVWtyUXFsMTk3RkFKbEhXQ2FqMV80Q2s2VzdCeU96WHdQMnlSc29kWk1RdktjTW41ZUZWLV91b2dhcm9XdVFTSkY0OFE3WnVZYU1lc3REVm5pdXNvSXZGU0JSOGEtQlBuV2FsWGtGbjE0V25NZXhNazY1SmZHWjR3Q0F4U25CczB6VVdPVFpSdg?oc=5"
     },
     {
       "name": "Larry Ellison",
@@ -195,34 +219,56 @@
       "src": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeDhPaXZQanI0ejFaTTFpMjhQNG1Bd2s0ejQzX2FGV3ppUi1MV0U2NzdrMmx2RmYtYUVsdXV2eXotLVZ6bHJ3djktLWRRdW8zaHM3ZTAzNVFJbkZPWHlUWEh3TGt1RExzNXAwdHhrT0JxNnM4bUxJaGl0b0wtLVlIQ1d3T0pjN3JXOWZGSmdrUkZlMUdGZXhxdmhEejhySGtTdzdfdE5MYm9MeEpNZXJVcExHbkFuTTNyaXJBQnYza2Y3N0dhQmZQUVhZcUpHRWJwNVd3ak5aam9JY3AxM3BCQjM5QS1GVlhVWDhiU1dzYUJxblVsUFRWcnAwNFlTci16TDViVTdOUkJwOW5OVGEwRFd4ODhkX2VwdXE5YjZiYWd5VXRzWlRUTmM2ZFphdGFCZVBsOW9QSEVzUXg0djlIRzB0THR3ZkFvd2RQeC1HenFIQjMzVjVwSdIB3gJBVV95cUxPMEZpM1pMSkZRMGVLMmdCeWF5UXM1SThuWk5FT21HS3JvbTlWbE41am8zS2Zvd3pzYk9Lckw0d214emVEbkRBaS10TFp3aXRCSk9oVVcxTzM1S2c0VFZidmhrNDh6Unp6bVVYdTFSQXd2bkJ1LVh6bmZrQmlmN2ZVSUxEYlZ4ZFBCVmljUzZ0X3hHUVh4M293R0RScjNnRVhheHVjSElINUh6XzB0RGd6OHZVSXdSYndqZkFoeElCak04SDFkbXRZUThMdG9CdjlIcDVyR1dEeDRpQXFBaDZzdTdWZ29YaC1SbXlVY3JuQlFkTk9JYzdGQTVicGx2SUN6VFk1cUhob2pOTEZzYzZ0UzJXbkFESlhMX1FrMS1iWnRISVBCb0duSWh1bG1Md015UmE4LVBoYjZDTnVvMGNRRzFhWHI2MlZOQUpDR2xZMGdTbUpKZ3pCWGYwTTJLdw?oc=5"
     },
     {
-      "name": "Jim Cramer",
-      "role": "Host",
-      "org": "CNBC",
-      "cat": "Analyst",
+      "name": "Cathie Wood",
+      "role": "CEO and CIO",
+      "org": "ARK Invest",
+      "cat": "Investor",
       "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 05:03:00 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 08:36:00 GMT",
+      "source_name": "BigGo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer flags a 'very tough call' for Nvidia stock investors - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood's ARK Offloads $6.2 Million in Tech Shares, Cuts Nvidia, Palantir, CrowdStrike Stakes - BigGo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN01VQURZcmFCVFlHWnAtbWFmaEFSb1dGWFppVTJPcnFWNDNHYkZta3R2NjJSQUV6bDM3U2pXUmY0dXdTQTRaby02angtRXkxQ3g1V2VKVkNyZzhHckhmZE1pdlp4WGpCajVyTTRzSFFtNXFnbnl4a0pIeHNJcElfTEVXYVBiMTI2Qm9iRFFzeWp5THFPRHBn?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVld2Q0dSZEl4ZmEwU2tqYkl4R2FIeHNVdGl2RjNBMmlteEVzZVpiYVdnaTB1UDNDanZHZ1hNWkVPU09FRm10QURlVXN4aWd6SXBYamdVOWdPZV9nSndvQWlySUQzX3l0Xy1YZ3lYbDhzLVFvS3c?oc=5"
+    },
+    {
+      "name": "Jim Cramer",
+      "role": "Host",
+      "org": "CNBC",
+      "cat": "Analyst",
+      "date": "2026-12-03",
+      "published": "Thu, 03 Dec 2026 14:47:00 GMT",
+      "source_name": "24/7 Wall St.",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#MU"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Jim Cramer Says Micron Trades at Just 4 Times Forward Earnings Despite a 156% Rally - 24/7 Wall St.",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0t2NGdWaEdjODZfbTBhVlQ0NXBEaDRXWGdOaEFjOWlma3FKVVVzOFI3X0N2eHlIR0VMSS1raGZ5THc2bG5Ec0M1c0dvWTY1NnR0am16Q0txNDdxLXJkV0Q1dUNXU3lGZDduSzQyTEhBWVdxMEV5NkxBck5qQWpzei1PU2ZNNU5wMDAzSWJUcHhuNHhzT3lVbFNPbk0zQUQ1TGFTRGFoRjhya2ZKd1BFTkhWbzI0RWZoR1o2VmhFNHlYd2pZ?oc=5"
     },
     {
       "name": "Stacy Rasgon",
       "role": "Senior Analyst",
       "org": "Bernstein",
       "cat": "Analyst",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 11:45:04 GMT",
+      "date": "2026-12-04",
+      "published": "Thu, 03 Dec 2026 21:03:12 GMT",
       "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
@@ -236,7 +282,29 @@
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOTXhNc0lzeEJSQUZ0WjBXSk1wdmo3SGl5N0UxcnhrYmgwMWtDSDU4UlJaWHNkR3J0aG05dU15Qlplelp4MkREM1hsWDF5LUtkT25EdFV2U3dEc0JfQ2xNV0x3bjZjWlFJeTh5eE5OLXo5UEVGWVRWUjZJOW0wNXZ1TnNFcEhyZncwYjlNWlh0bUdfSVVQQTdkTGxkRHhEX0hlSjVCNzBjbEtiODdMLUJQN25ZR29XNWhWN2EzVmNhV3JhNWlpU0hXeS0wMktRUk5lZG0xZlBEaUUxR1JoWnlGWFdQTU5BcjRPMV94QWFNWkYtTHJkLW9Ya2FaZWFoVkZrdWw1eGNSMjNJVmF2a0JyTkNFc3FnN1RkRzRNZFl1ejlZa3k5NFdqYjM1b1JjQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ19Wel9Rb0JHaXJ2bWwxTVFhZFhjZjNyMkYyUEFIb3Vkb0F1cTZvRE1zWnNjWDFvbzRLTTZ4UE52cnFsREYwVzRNVlRLWF9SSDE3MDg0dUI1RVVSOUsxZ2VYOHlXeGJTc0pBRG9UWW5tQjdFRDZnY21DRDYyNGd4ajQxZTdnU0NibF9DLWNveXVCdklMSXdCWWtkZ3NNdzFSVTFUVmhvZmxSemlQMXVONXNodWExN00yUGwtOEhyVDF6aXlJVWQ4bjFETkVuVzdXN1RhTGI4UWhGa004bXRQeFpPakh3aHVQTDdXWVVlUmlxZzA4ZUx3?oc=5"
+    },
+    {
+      "name": "Patrick Moorhead",
+      "role": "CEO and Chief Analyst",
+      "org": "Moor Insights and Strategy",
+      "cat": "Analyst",
+      "date": "2026-12-04",
+      "published": "Thu, 03 Dec 2026 21:51:12 GMT",
+      "source_name": "CNBC",
+      "signal_type": "source-linked headline",
+      "relevance_score": 17,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Nvidia can't track every chip's final destination, says Moor Insights' Patrick Moorhead - CNBC",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVFjaHk3M2xBU1VLdnVvLW5GbDlYc2xBSS1EZWkwYnd4X3hjUFhDNFRjTDBxTVZabEczVi1jYnV1Ni0tMHJlZVhXNUFKeXYyMENTb3JTZjFvbjFoWUFKbmpGekRTbndCUmc1b1lkNXFVTUU4YTBVOTZ4ak05XzFhUmsxd29faEh6X1ZnMjhmMl9Lal94N1EzTmpkQWJKTlZGeEdQNHBwZnhhUmFqenN4bmJuRDc0aXRzU2IwYlJDQXRTeFQ2?oc=5"
     },
     {
       "name": "Dylan Patel",
@@ -262,7 +330,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 12,
+  "fresh_signal_count": 15,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
