@@ -1,83 +1,71 @@
 {
-  "updated_at": "2026-12-04T10:12:26.935105+05:30",
-  "source": "google-news-rss-fallback",
+  "updated_at": "2026-12-05T03:06:22.748921+05:30",
+  "source": "openai+web_search",
   "items": [
     {
-      "ticker": "AI",
-      "headline": "If I Had $9,000 to Invest Today, These Are the 3 Stocks I’d Consider - 24/7 Wall St.",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 15:33:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjEzVHpndDBTV216LTNBUElJQ0RPemVXVXZQeEVqVzJHdWFMeV9BaDNseFZKdVZWMDd1bW1xUHNROThyWFlzWmowRFdiU2ZfakFJeEc5LUZ6bjFGRlpGU0NoMTZNLWZnN0xOWC1qUU52TU5yQnM1U09KQVg3Rjh2NXlMNndKMGE5em1VVUFEV1F5ZVlzdFd5eWEtUFMtY0NMcDMtU1RyMDhtV0pH?oc=5"
-    },
-    {
-      "ticker": "MSFT",
-      "headline": "Microsoft Stock Faces A Quantum Security Test Alongside Cloud And AI Infrastructure - Yahoo Finance",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 15:12:43 GMT",
-      "summary": "Automated RSS market signal from Yahoo Finance. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmwyTGJyb014Rll6cEdUcGNNdFNMTzhKaTN6NUxYN0RRUU5nR01DM3pqY0ZDUWVTWGl5NWlCSmw1dzFsY2xiMWlFUUpGamhUX1daWVExU3Y1VnRoQ2ZyUl9GbU4xa2xySnQ0NTZEM1NPTm9Nc05BdGlpWk12UExDREdZQnRkTkJ3ZGJJUFhOTXIwalVuaUlPaWlGQ2hxNzFTTDl6XzRR?oc=5"
+      "ticker": "NVDA",
+      "headline": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week",
+      "date": "2026-12-04",
+      "published": "2026-12-04T05:36:00Z",
+      "summary": "Nvidia and other AI-linked stocks fell as investors questioned whether AI technology can generate enough profit and productivity to justify the scale of chip and data-center investment.",
+      "tag": "AI-trade selloff",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
     },
     {
       "ticker": "NVDA",
-      "headline": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - The Motley Fool",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 17:52:17 GMT",
-      "summary": "Automated RSS market signal from The Motley Fool. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDVGaWw2N0M4ejdZbFRzbHhaamVUNlpwS2o0bml5WTBfc3Itd19NTkZtYWFmNTJ6VDJIMF9Va0UyWDhBZ0ZnZlA5Snl1V2RQc3pfczQ3UFVJTFRGaWhJSTJWSS0zcVBPTWZpLVJ3V1ktb3RmRHBKekZFMVlQMUhNVm52WmIzTVhSNlRISEQ0ZlVGRk1LLVdxcTlpNkZtazBLeWtERmY2UU9kMGp6OWM4Z1FsQVhUVC1uTjFmSTZKM1VFMHNpSUlia3ZGWTdCNzNuVnB4T0c1MmljcjA?oc=5"
+      "headline": "Wall Street faces renewed pressure from AI-stock declines",
+      "date": "2026-12-04",
+      "published": "2026-12-04T05:36:00Z",
+      "summary": "Nvidia was described as the heaviest market weight amid renewed concerns about AI investment returns; the report also noted a decline in the 10-year Treasury yield after the jobs report.",
+      "tag": "AI valuation/rates",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
     },
     {
-      "ticker": "AI",
-      "headline": "$559 Billion Earnings Gap Exposes AI Valuation Risks - Hedge Fund Alpha",
+      "ticker": "N/A",
+      "headline": "Overnight stock trading is coming to U.S. exchanges",
       "date": "2026-12-04",
-      "published": "Thu, 03 Dec 2026 22:00:48 GMT",
-      "summary": "Automated RSS market signal from Hedge Fund Alpha. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdmRpbnY2WV9xcGVlMVJJTlFBdm5TM2Rnd1pLdG05ejRnU2xaci04REljRVZlLXZsbFhlSzJaU1U2dEdxTk1EQlRWamxEQUtXY0ZTTk9QRHZMSXU2dE4xWXRscVE1aGhpcDg2TXYwWS1hS0pHTGFlWGp4SnJPTUNEY0FOMHo2NzhLN2xSag?oc=5"
+      "published": "2026-12-04T12:51:51Z",
+      "summary": "Nasdaq and NYSE Arca are scheduled to offer overnight trading in U.S.-listed equities from 9 p.m. to 4 a.m. Eastern, in addition to existing premarket and after-hours sessions.",
+      "tag": "market structure",
+      "url": "https://www.axios.com/2026/12/04/overnight-trading-stocks-sec"
+    },
+    {
+      "ticker": "N/A",
+      "headline": "Buffett indicator reaches an all-time high",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:59:38Z",
+      "summary": "The ratio comparing total U.S. stock-market value with the size of the economy was reported at an all-time high, highlighting elevated broad-market valuation risk.",
+      "tag": "valuation risk",
+      "url": "https://www.axios.com/2026/12/04/buffett-warning-stocks-economy"
+    },
+    {
+      "ticker": "N/A",
+      "headline": "Cognition reaches a reported $78 billion valuation",
+      "date": "2026-12-04",
+      "published": "2026-12-04T15:31:51Z",
+      "summary": "AI coding startup Cognition was reported to be valued at $78 billion after expanding Devin with AI-agent functionality; the company said about 20% of Devin sessions involve security work.",
+      "tag": "private AI valuation",
+      "url": "https://www.axios.com/2026/12/04/cognition-ai-coding-valuation"
     },
     {
       "ticker": "NVDA",
-      "headline": "Wall St futures fall as investors await Nvidia CEO Huang’s Senate hearing - The Mighty 790 KFGO",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 15:24:06 GMT",
-      "summary": "Automated RSS market signal from The Mighty 790 KFGO. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUNxQ0dscFpyanJ2M1hHUFdtUks3WHlNUmw3dV9neFlWb2l3TUNQQllwRDh5WHJkZnRrRFFlQ2QwTUJrcGZQOWhaWFhYNEdsUmtka3A1Mk9OTFlYdGFnSzAxaDlCOWVQUzNiZEVNemdyUGMzX0s3Q3dxS215RE1md0htLUplTGowSTB6eHh5aHRvVTll?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "Schwab sees volatile year ahead for U.S. stocks as AI growth cools - TradingView",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 10:04:10 GMT",
-      "summary": "Automated RSS market signal from TradingView. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZUQlh3bEJmTndKZXZZNDlDZzcyNllQLXF3NGNteWFiZ2E0X3hNYnRHX0FQaE5YM0FNNmFON19JTzVlLUZPLU9mVi1Oc2swYUZjNk80Uk1mR3FFWHhlblBOZ0tJWTZqTkRuaFc1TmhaWlNNby0xUnROdkZSRkdTSE9JQ1h3d0F1bWcwZG9aaWZPZFN4R3BHc0RralZJYnZRNXA5dF9Hb1p4TXUwbGV5cmJMOVQ4UmpxbFdEMElRQU9kUkIyM2lr?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "Bing - Britannica",
-      "date": "2026-12-03",
-      "published": "Thu, 03 Dec 2026 11:03:00 GMT",
-      "summary": "Automated RSS market signal from Britannica. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0cmJzdExkNWhleXZRbUQtSzNLQ0pwaDFCck8zQzR3Vk1USHUzb1BrdV9jUHZaQU9USVAzalVQLXczdG0xbzRPckdaTzJEak1YMUhDMU5kdlJpeEFwM3Q3NA?oc=5"
-    },
-    {
-      "ticker": "AMD",
-      "headline": "NVIDIA vs AMD: Why a $10,000 bet five years ago tells the whole AI chip story - 24/7 Wall St.",
+      "headline": "Lawmakers scrutinize Jensen Huang over Nvidia chips and China",
       "date": "2026-12-04",
-      "published": "Fri, 04 Dec 2026 00:20:06 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYWFlME1nX2ZLWlBsVV8zU3FXRmJfWHBib1BLem5aTjlwdFl1SVhUVnd4anZpcHZXcUctWkpRd2JtTGdzUkhRZWk3Q1FaeXZiMVBPcS1ySi1oR0c2MTIwNGFwZTVZcnZoTlVEaUtWeEVPdjF1RWN3MHRIQ2s1YVh0V0xhUGdTQ2wyM3F0cFNrWVJ0TG01aEU0Q1J5S2VNNUQtOUFyQ2pCRmY2NE41elVHY2xla2RWYVJKN0FsNjBSYV9QeTU4a29na2FfeHc?oc=5"
+      "published": "2026-12-04T15:31:34Z",
+      "summary": "Time reported that lawmakers questioned Huang about Nvidia chips reportedly used by Chinese entities and about the administration’s conditions for allowing H200 exports to certain Chinese customers.",
+      "tag": "regulatory/geopolitical risk",
+      "url": "https://time.com/article/2026/12/04/jensen-huang-hearing-democrats-republicans/"
+    },
+    {
+      "ticker": "QQQ",
+      "headline": "Nasdaq 100 futures fall more than 2% as AI concerns resurface",
+      "date": "2026-12-04",
+      "published": "2026-12-04T10:33:00-05:00",
+      "summary": "Reuters reported that Nasdaq 100 futures dropped more than 2% as doubts about the AI trade returned and investors awaited the November jobs report for implications for Federal Reserve policy.",
+      "tag": "AI-trade/macro",
+      "url": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bretreat%2Bas%2BOpenAI%2Breport%2Brekindles%2BAI%2Bconcerns/27436790.html"
     }
   ],
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  },
+  "provider_error": null,
   "fresh_window_hours": 24
 }
