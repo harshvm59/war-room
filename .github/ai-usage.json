@@ -4303,10 +4303,20 @@
             "output_tokens": 1639,
             "web_search_calls": 4
           }
+        },
+        "2026-12-06:themes": {
+          "billing_status": "provisional_estimate",
+          "error_code": null,
+          "estimated_usd": 0.25,
+          "id": "ac7158e19f8e40a8b3148b11b2e0aad0",
+          "model": "gpt-5.6-luna",
+          "reserved_at": "2026-12-06T18:08:37.588169+05:30",
+          "status": "reserved",
+          "usage": null
         }
       },
-      "estimated_usd": 0.63963167,
-      "unreconciled_attempts": 1,
+      "estimated_usd": 0.88963167,
+      "unreconciled_attempts": 2,
       "usage_totals": {
         "cached_input_tokens": 8776,
         "input_tokens": 270943,
