@@ -1,70 +1,49 @@
 {
-  "updated_at": "2026-12-06T17:55:21.161084+05:30",
+  "updated_at": "2026-12-07T19:31:16.174647+05:30",
   "source": "openai+web_search+30-leader-monitor",
   "items": [
-    {
-      "name": "Jeff Marks",
-      "role": "Director of portfolio analysis",
-      "org": "CNBC Investing Club",
-      "cat": "Portfolio positioning",
-      "date": "2026-12-06",
-      "published": "2026-12-06T01:00:00-05:00",
-      "themes": [
-        "Nvidia",
-        "portfolio exposure",
-        "AI-stock volatility"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Marks indicated that the CNBC Investing Club may reduce its Nvidia position because the recent performance makes the holding difficult to justify at its current size.",
-          "k": true
-        }
-      ],
-      "src": "https://live.tpehub.com/knowledge-and-research/news/its-hard-to-be-nvidia-shareholders-jim-cramers-club-may-trim-nvidia-stock",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 10:30:00 GMT",
-      "source_name": "WSJ",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 13:06:00 GMT",
+      "source_name": "Barron's",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia - WSJ",
+          "t": "Headline signal (not a direct quote): Nvidia Stock Falls Again. Jensen Huang’s Return Is Getting Costlier. - Barron's",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXdpMU1SdkVPS3pBOUNCVkpqajRiWEZrQnlaUDgwaGdXNDRwcDVERjJwN1ZsVTlxQTRYMU84ME9xdnVkNlYzaTZsdEM1bmxqXzZSWVNKenVCT2lJWnBFU1I5VUx6ZWJRcWF2YUl0MWRudnJ3Y0pJcXpNbzg5eUNNV0FtOXdsaDltQUZoc2s5Zk5GVTV1dkZjd3lQRkpHTnZfSmNsdHFPdw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1UUlNdmVmeThXbk8zM2o3RDNKeXFhQ2JFUmdjeDg0ZzYwNVhfMTVHS3dyazY4eFlPYlBnNnRIOU1YYmkwRi04TFlYV0ZoMmI1UHRTZ1psN2h2cVMwSDBxd3drVXMwcEpLUXI3NTYtZWNxN3ZBWnpKRkxPV1JjZw?oc=5"
     },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 05:30:59 GMT",
-      "source_name": "Moneycontrol.com",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 04:51:21 GMT",
+      "source_name": "Al Jazeera",
       "signal_type": "source-linked headline",
-      "relevance_score": 9,
+      "relevance_score": 12,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Sam Altman highlights AI agent's mathematical breakthrough as Dot finds 641 codewords, surpasses... - Moneycontrol.com",
+          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’ - Al Jazeera",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZy1OUDU5ck1ZWkg5a044QlpIaHVWYVdVa0dZeEFlZm1udDZ3eUFydjdEOHdXLWpVTm5BNHBKcDA3Ym1KYVFuMWZCcXdWcXFWV2QxdEluMnpxWnNkXzREZDhWa28wRGZvY2pTQ2ZTanNDejVrMTMtQVIxTWZNSVBSMUh1amFQVmRWdHd1b0NLZUpxaWJMa1pCeFJHaG1YLUhpcWRsYUhfNV9Db2pXbk5zZTduSC0wNHllYmx4djNTdVJGQm9jSW9ERHJ1aHFrSFJOTEpFbFRtYUp5V18tRmJ5N0VRaVFyOUdDS0FRV3JZRGxmdTJtQ0R4TFRSM0cxYUJmUEUw0gGIAkFVX3lxTE5zTTZQa1NWZ29ZNjhfeC1mRTJpNlBOQXdzdGM3eWoyX0tOWnc5aGdpVFFWcVFwZ1J4OERHNl9IeUp3anY1NVVtTWp3N1E3YWt4emdRVzhOZFdEX0M0bDZYLUd1NVhVbTlIaUJ6Zmg4bmFORndDbFNtUjB4bVZiR0dZSl8wSnlkT1ZfUEtRVUlKdkxUZmNOSXdfbTl1R3AxczNVQmUtamRNdXA0djcySnZYOGZTbmhCbzZMVm5iZWdEcU1MeXFmandOYTVvbVp2Mm9iUmhpWUJ4UkFvVGJoSXg2VTFrMHA0Z2hTdGNMRExJZTZPNWY5NjJnbXk4R3pNN3FFMHVybmZ0MA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1Vrekh0TmFqblVIZXRGNXBJYl9FRE5Xb1JxbW45bjZwRU5fUWFRaHNMc2U2UW1DSDBVckE5V05jNWZ1ZGpMWG9LcEQxS3JqZUYwY2xpaG1CMWl5WEtkUEZNOVpJbGFsblY4TUxfUGZWSm1ncl8zMkk5NVNRdDFkTnJ0S2JLa2VOa256bkNGbHM2aTBCMUh6Yk5NbTRqWDVyNkZwVEk1TnNVaVZCRXfSAbMBQVVfeXFMTXJabDF2YVRLbk5UcVZjRTg4cXZWQTgzMTU3STE2NnpyUGFiUnc1SUJ5czNPTkNHb0hwWFdpWUg2SXdZNFV6M3A4cHRGZkQxRFNnclIwaFVXbUplLXhoVy00NldwVHR3NnZPTzA0V1VJR3o4dVZtVUZGbjZwbVVoOXJqMnJUNU50VG1JUWhMYjR4UEFhZmZleHFRZDhVNzhXMzFadVd2QWhSVWI1TUs1X1VvUzA?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -72,8 +51,52 @@
       "org": "Wedbush",
       "cat": "Analyst",
       "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 11:37:03 GMT",
-      "source_name": "TIKR.com",
+      "published": "Sun, 06 Dec 2026 16:38:30 GMT",
+      "source_name": "Seeking Alpha",
+      "signal_type": "source-linked headline",
+      "relevance_score": 14,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives - Seeking Alpha",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaGJLSXJiWE5lY2dPTHZLbnZsV2h5S3IxOUdoYXRBcHNpSUpzalFZSU94ZmJ6RDZWTFhYSUJxWndqTmJWQTYtUzhHMTVobDJmaFRYbFdQNkpvamwxcU1aSTdQT0ZaYnRpQ1NCSk80X0J0WjBJbk5jNHBjVGlBNWU2ckVGSGVId2F3TjZwS01vZDVITTdxcGlWRHp6WDBZbHlYQ3BPSElKMkxBdjQ5WktRVTg4a0Q0NnVp?oc=5"
+    },
+    {
+      "name": "Satya Nadella",
+      "role": "CEO",
+      "org": "Microsoft",
+      "cat": "CEO",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 13:33:00 GMT",
+      "source_name": "Fortune",
+      "signal_type": "source-linked headline",
+      "relevance_score": 17,
+      "themes": [
+        "#AI",
+        "#MSFT"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella's AI question for every business: How much intelligence is a task worth? - Fortune",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYzJCRHVxTHYtUzBZM3huVmNRaloxTlpDaXJxUTB6Q1AxNTd2UjVNdG53Z0k2ZUhVYlNqNjczLWVhbUVFWXhLV29YRWU1ZVIybWpTeXFpTy1DclNEYmMxVWZQMDZDaWZHa3NFcHBQU01FUDJPd0hCV2Z1U2lvN0NJc2x2OHk0cjZOVEZZWUQzNHdRcWo3U09yZUVUYlQ5RnJ6M1JnNjRhajd0eFBMeWVraDV6eFR5cERPNmV3R20yZ0hDc0hsbWdueUtxbHVRM2NJTXNr?oc=5"
+    },
+    {
+      "name": "Chamath Palihapitiya",
+      "role": "Investor",
+      "org": "Social Capital",
+      "cat": "Investor",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 03:10:00 GMT",
+      "source_name": "TradingView",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -82,64 +105,42 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Says to Zero Out “15 to 20%” of Nvidia’s Revenue. Here’s What the Stock Trades at Then - TIKR.com",
+          "t": "Headline signal (not a direct quote): Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K - TradingView",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUTFhRlh3THZLM0xTTjdNLV90MnozczRhZTM5YTlkcHE0dUZUa3ZRWjVGYlZJYjZfcjNYLXlsdzRhdHJWUzBpU1lNcmNkN3JGdWpZS0JvbWhfcnlIbVZPTjRZZ2p1Wm1qZ0w1akQ5SkkwSlFWbXdfYWxuUkJpOVhWZWZYOEdlOTVtd09rU29kcDJzNFVsZy1qTzVxUmhwb3A5ajd6a2ktLS04RnBhVkwwZlhMeW1rT0E?oc=5"
-    },
-    {
-      "name": "Satya Nadella",
-      "role": "CEO",
-      "org": "Microsoft",
-      "cat": "CEO",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 03:48:00 GMT",
-      "source_name": "The Times of India",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI",
-        "#MSFT"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got - The Times of India",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcklvV0h3MUpDTVZaNnItTUN2Nk5lSUFaUUY5OGNwTXlhbmF4N29GaG1UMENkVmplYnMwX3RVMWUtWjVwejd0ZlJYTWNxZ0o2T0RFeVRBODBuSDd2X20zY0Z3TkI0SjRaQTVucjNtZ094bFRaQ0t0WGhwTlZPLS1hOVk1cDFzcWdDcGhUaWV2Qm5aOFRCeXZLQUZVTUxST0NCLWZzaUJHSlF4LUt0aXA2cHU5ZGg4QjhzS2gtUW44bjltcE44dV9XbDlJUVB6SHdLV3lIaWlPUFpMQzN1U0JxRjNCOTVLeGpvTGVMa19yWTl0WVdZT29MUWQzOVRzOER0dWctTTRnemVFWEtNaVpPdFhxTXgxS0tobkFrNXJBdnBULUwtSDB5VkdaajBNRUJxVzFCQTYyZFI1RWlySThjNjJ3eEZtQklTcURiNERMQjZuUdIB1wJBVV95cUxNOWoycV9ma0szRW1rOV81YnJsQm5obk9IZk1hOTdjdWh2YWxDWkcxY1VDSVdXTXIxV2djcUpJVXBQWmNMSG1LNzZRR3c5ZGNuVFp6WHVlcE0zVVZTNFE1aTRyYjJmUnBjOXdkcDNTLXlOUGZiRXY5UUxuRUpIV1pRcWJvaUlDSXpNaE9aNkpPaWl0Y0VMT1dsZEpwRVlrUlRHRlYwNXJaTDlVbmZ5Uk05djExWjJnd2YzUFdaUUVFYWZsb3IxaEdOYkYtTEp3X1hpTU9RSk1jYzN3Z082SUVlSE9VNzRrMEdoNWtDR2RVbWctdjVDSDA4NDgyQzYzWXg3R2ZqMzJzQlJCaXk5TTdMZUhXazhIcnJsUzFSNXlYZzBVZmtoM0VKY1ZlQm9Bckt1R0JoV1ZTTldWejNjcTQ0TTNXekp2M3pyc2dxc0drYmw5STNpYlBj?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSVA5T0dqN3FRMkpyekhwRk1hbmpWTEQ1SFRsMWJNSVVhUmp0SUl1NjJ0d1ljYk5jZ0gzbFBweWFFTF9QOFlybGdfbWxLZW5pREszYVIxN0d1T1lCSGhQNHBiZ2kyV21aVFVGcGUzdko5Z3poWkw3ZnducDgwVUpLMFlfdF9FeHJpMWt4Vm5pRWpCT2U4b19rT2lVc2Y0TDdTaUZJZmQ2S2dGTEk3RE81TzRoeldiSk4yUGdpVW1qcG85NUZQR3NndzN5MG8tcWxaa0pEbkl6LWRPN1k3Q1ZEbEgyTVpqdG5rZUcwT0dwVTFBdW51eDdGTWs4M1F4NXluZ1NIR25hc20?oc=5"
     },
     {
       "name": "Elon Musk",
       "role": "CEO",
       "org": "Tesla / xAI / SpaceX",
       "cat": "CEO",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 01:25:00 GMT",
-      "source_name": "Nasdaq",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 13:06:56 GMT",
+      "source_name": "Nairametrics",
       "signal_type": "source-linked headline",
-      "relevance_score": 11,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#TSLA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Does Elon Musk Have the Votes for a Tesla-SpaceX Merger? - Nasdaq",
+          "t": "Headline signal (not a direct quote): Billionaire Elon Musk’s Tesla, SpaceX end merger talks over valuation disagreement - Nairametrics",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFlVm9yZUNibm9uS1NhT1V1QzJIbmpCd1l5NjlDeGFhLVM4WHpxekRRNFpubXZvYWdFOWpfZWFuUVM4cjU3Z3dWdl9ISVNWWVJ2U2c3NEZQcmJseXJKcGdwdkVNQnJsbmQ2b0drMEJnMUl6TkV2ejEtRlRSNXp5QmdSSQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1M1QW5VdVA2aG5xazVmQzhRekV1N3ZDT1FvSnpaWEVxREJjUXVvd1JVRlB5WTdlWEpmZjdxaktHdURIMzI4ZVlUR29pYjMxa2Q5RnlTSkFGdHhDQTBHcHJ1SE1RdVZLVHBqZ3VCMm1DRTIwRVBPRUsyNEFnWlFBS3c3UjFIaGNrNHNDQWpIeFJfQTV6SjM2SDN2ZDFUWWtlWEdkTHJBMVA2OVlRa3R4eXNSMUxGM0px?oc=5"
     },
     {
       "name": "Sundar Pichai",
       "role": "CEO",
       "org": "Alphabet",
       "cat": "CEO",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 03:06:33 GMT",
-      "source_name": "TechGig",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 10:38:00 GMT",
+      "source_name": "The Times of India",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -148,64 +149,42 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Google CEO Sundar Pichai reports Gemini 4 Neon crosses 100 trillion tokens - TechGig",
+          "t": "Headline signal (not a direct quote): Google CEO Sundar Pichai replies to Google DeepMind's director engineering Varun Mohan as he shares Antig - The Times of India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzF2X3hGclpVcl9xVVl1Nk13UW8wM2xKdW1JRGFMbkptdDNJeG5aMGNwUGVfbVZzRHRmMXYxMzVMU2liazVjNGswRUFjSUVzN3VHZW41UVpWeDc2UEJhY19qb3MwRkJXSl9MS3Qzd1FBbG54azV3c21BYlVMaTVOcjBwRm1JVFdXb3NHOEJud0JUeUtOQ3NqcGFZSXQ4bTROS3QxeTg0WjNNUWVHZWZXQ1Bn0gG3AUFVX3lxTE85ZzJJNnlPSmFrNXA1aHhPck5md1dUM0ZLUGRWNU54ZUxQeUJfSXhIX2owQkZIMUdNUS1Cb0lxUndMWHA5d0h4UGZ3elpqamJtU2hLaHNTc3lNcTJTRm9GNWhPZzU4eGk0YTRrZ3ZhdWxKN3lFZ3dOYTlCNVp5cGF3Tmt4SDBWazMzdVBMQjJpWW53Q0ZDOEZsZjRmTTM4QXNUWFJoalM5ZXVfVXN3d3JONFZ2TVVrbw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNamkwaUF6alVBQWh0bG1VWnZtVWdOOHphUjI0bUVwNDVuVkNUQlFlSjZjUEYxOVRaVi05ZGM4QnNpTlU1blVSeGhHWTNtYkVhSndkVGxGSmZLSjU4UlhORkoxYWVQeVJhMERvZXZ2Q2x1b1o0TTZldE9QRDNYbWljd0xRNV9qTTNiamg0Ums2LVVTWnM0NVpPV2hydUpyd1lTemI2WW51dzZib2FCMTEteWdzWlE5WmlMR0I0Njd1UllDUG1yRlR1UXh5dENSek1GWnN6d3p3MkNLVWY0WnU5S1VnMFRham0tM0ZhSWlWSkdfV0RsZ05UZG56UWN5WVBVemRPMTFRb3dpdl90VlUtd1BLQ2tnWFNia3ZKYm5ETHJtSHhPUV9LX2NnQURxc1UtMUlqeTIxTHZ2RDNTZnAwNU1aQjBha2lhYmZjU2N4SVRsSkFDS2RWYkF4VHJwSE3SAeQCQVVfeXFMTmlGaXNpU2FKLVdPdzRWNktITEJPZWg3YlJXNlBkUmpNUjY5bHlvcnVRRzZpUjZ2Y1J3VmNEbkFFazYxWElTWm9GcG9hUnZyY0dxakxRQUFiQTh5SmVyN2ZWT3N3UUpPU0FMWl8xSENRNktPWmdWTWEtWU5ieXljUkNEWEtBVkNKRGVtZmNZMGZVQ3VlNmpVYmZBYVIzZjY2OHNVRjk0MlNFX3RjSkNib1hMVkR3aFZmQV9jSXZZeHVCaTlDandKZGlLdnROTjVYV096VXN1bTZ3cU5ReFYtdEl3Tjd6Tm01ZF9PdGV2a0x4Vy1PRDZ6RUNtekptRDk5LVdxdUFmZnJubEJOQU8tVGZPeHFGZUNySEhzc1RMeDJGUVVlS2t0Q05JRzR4OUFqU1VTOUFTb18xQ1ZzMWpFWW1BVm52bHI5Z1MydEt1NExHLS1ua3c5U2VUUFZWSUtPTmVFSkM?oc=5"
     },
     {
-      "name": "Andy Jassy",
+      "name": "Hock Tan",
       "role": "CEO",
-      "org": "Amazon",
+      "org": "Broadcom",
       "cat": "CEO",
       "date": "2026-12-06",
-      "published": "Sat, 05 Dec 2026 18:30:05 GMT",
-      "source_name": "Stocktwits",
+      "published": "Sun, 06 Dec 2026 17:10:41 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
       "relevance_score": 11,
       "themes": [
         "#AI",
-        "#AMZN"
+        "#AVGO"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Amazon’s Andy Jassy Plans To Stay Invested In Anthropic For ‘A Long Time’ - Stocktwits",
+          "t": "Headline signal (not a direct quote): Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbFdQYWl3NGNBY0RBTWRhQktXSVdVS2dfMmNXaXhnbzdCbUtTa3Y2QkVRTTNqTy1scmRzRVd5RE0xWkkyU0ZwTXVzOWNBVjZ6R291MlFvT21MWlpONHBUUXRMSlhKOHdfc2VWYUhRWXBYSXVkdnlRdHZrNGdOLWxpTF9uS3kxSFlHdURST3hoYmZoamtXTnVUNk1mRDZxd2dpRE5FUEUyandOLVFNRmdfUGRRR1BCS1Q0dFVUaU52akJsc01LZThYRzBSQ05laDlO?oc=5"
-    },
-    {
-      "name": "C. C. Wei",
-      "role": "CEO",
-      "org": "TSMC",
-      "cat": "CEO",
-      "date": "2026-12-05",
-      "published": "Sat, 05 Dec 2026 15:59:59 GMT",
-      "source_name": "TIKR.com",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#TSM"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share” - TIKR.com",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWm5MaWdBWDJudVl2RkJRUVY4Y04yQzBTaG9kQkpWMVBzTnlLVHBHZ3pHNmdwNlJzVm5OZ1owUFFxeTlQUTNWSWlkeEpFOXF0VVgwOEduc1hQUXFBNEI5TEVNMERSUDFnMWxlZTJSRkdwUUZNU3V5T1hHWTRPazhXUHRiU1A3dnJ6bGtxQzAtU3RPeVZzU1NJUEg4UUtUbkhVS29UVW1OWkRUbzliYVRHUmp3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWWoyc21qQWhrOXhvTE1fTWxMXzJESmg4Xy1vUGRvOFl1NExiSDZOZXhBRUdVQzZVcVpyTmN3aVk5LUs3SlhiYnRqejBvOWthSFAxbXBxZnltel9XWlc0MTY4ZVNrX1dpbjNkek5LY0ZYbkV6bkFzRDdrMWNrOGJFRDRzX09xQlRVYlFDOE1HekhyM0JfWV82N2sxU2dIRzNWSTNkZVhBZC1zamFSMHBKajE3ZEh5Z3dIeHdkWlBQMGJULU0?oc=5"
     },
     {
       "name": "Larry Ellison",
       "role": "Chairman and CTO",
       "org": "Oracle",
       "cat": "CEO",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 11:04:15 GMT",
-      "source_name": "shattered.io",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 13:37:00 GMT",
+      "source_name": "24/7 Wall St.",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -213,125 +192,60 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Larry Ellison Oracle Lawsuit: $2B AI Data Center Claim - shattered.io",
+          "t": "Headline signal (not a direct quote): Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype - 24/7 Wall St.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObW1nZ1RpOUlDZE93d1E3OHZNZ2VlTHhGeWRmYnVLMlkyUFBxMC1KUlJ6MmplS01WSG1JR1RGa2tka0ZkUWd3OHB0X1BVVEJHUml6ekJhVVNmRm5UM1k4aS1XcnZfdF9PNS14TDdQaV9SdmxmZ0VLZElMM1hKOGdEUVpQZ0pmMUpwN3RkSXlMOHR0akdKeFN3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVZuZXFZZW10UGw4UXZUZzdRYmJ3RURrRDdRTE8taGhEUFo1STdwRXBSNW5aajFEM2RwcXFZQWtVY3ZBV1NfVUdfdHpPM2pWUVQ3Mk1xamNvQ1RzRTZHeHJfLV90U0VIcDZ5a2R5Tm16Wi1TdU0tSkhPWWFYMl9KYjV3RFNvaHo4dDVjNUlDendVTkRrUFhrLWNsbXU3Um01enU4bGRHVVcxbjR0dXZ0OHRsWFVFc2Uyc1VFQjFmeUdRM1k?oc=5"
     },
     {
       "name": "Cathie Wood",
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-05",
-      "published": "Sat, 05 Dec 2026 13:20:00 GMT",
-      "source_name": "Nasdaq",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 03:30:00 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 14,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#GOOGL"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now. - Nasdaq",
+          "t": "Headline signal (not a direct quote): Could AI Agents Kill Google Search? Cathie Wood Says Its Core Business Is in 'Harm's Way' - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWtDdGJSbTZMVVlHM2VDeGVmeVJUZVFMMUlCMUdOZmN6Q3Bwam5OcmtSV0Jxalpoa2hMbW8wTWVoTWZfQVhPc3dSaTBiNlZPa19tUS1RZElIeEhud2x0aWtjV2NWMjRhd09yZ2VjNUh4NWtCbUUyNVdCSkNlSDhDakxFUHc3Z2h0Z2tLeXVtOHQ1S0RuSU9LRDF2Q0M3bzNzeC1jVFpuMTV1X2Z0b1NWRjZ3RzN1VkpTQUdzcA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTFVySjRBckx1d29oRzRCdENWY2NPV2YzM0d3MmlOcXEycWRPUkJ2cjdDV0RpdUlRLWNpYTVEb1JLcm1yU2hyUzNfbGJ4TnlSX0QzaS16ZEJuSkdEeFc5SWpZRXdhWnhfcG9HaDV2WV9QVlFmMzJEZXIwcVJtM2ZBVnY0dDRGbUotY3BEdEZhYl9HSjlWOVE?oc=5"
     },
     {
       "name": "Jim Cramer",
       "role": "Host",
       "org": "CNBC",
       "cat": "Analyst",
-      "date": "2026-12-05",
-      "published": "Sat, 05 Dec 2026 15:08:00 GMT",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 13:13:00 GMT",
       "source_name": "24/7 Wall St.",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
         "#AI",
-        "#BE"
+        "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): “It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock - 24/7 Wall St.",
+          "t": "Headline signal (not a direct quote): Jim Cramer Says Sell Nvidia Stock and Calls AMD \"Such a Buy Here\" - 24/7 Wall St.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaEZ4ZWNhZHJDVlEwd3lqQlh6UW10blpyTG4xdVJoOEpqdmlGb3lBdktpcTBNNVU0cDRRakdORGxMcjBMOWx4c2NhcXQxNTVyYW40VWdvM0x2Y2N5am9pMXg5NGdKbzZWR2xqeXdTcFVyOG0zcXVSdXpSaTBwWUM4U1hjLTlRdnpfQVVUd0o3OXJSelkzSVRZTWhtaTJLMVFQTU9CRFBRaEVsTUtsSnc0NHF4NEpISjFt?oc=5"
-    },
-    {
-      "name": "Gene Munster",
-      "role": "Managing Partner",
-      "org": "Deepwater Asset Management",
-      "cat": "Investor",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 01:30:00 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 14,
-      "themes": [
-        "#AI",
-        "#TSLA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN09hSm5abldvVTVNMXRiSHBkTElqcDNuVHp4ZEdWUkpuV1JYNUpheDY3NEdGWHhOUXVFTDN2X2djVFlfX3VOcFM5ZkIxc3lFR2tVS1FiRnBZRDlxc3FOWGJYR0NPaENKS1BaLWhOdFVwUnZyR1pLQjhoeHVKZ0FUT3FSaWhtcGhjLUZwcVBqcFEtc0h0VnRB?oc=5"
-    },
-    {
-      "name": "Beth Kindig",
-      "role": "Lead Technology Analyst",
-      "org": "I/O Fund",
-      "cat": "Analyst",
-      "date": "2026-12-06",
-      "published": "Sun, 06 Dec 2026 09:17:16 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 14,
-      "themes": [
-        "#AI",
-        "#MU"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGZGaHk2U3UxNXlweDBHekpNMWRZcFExUTI3NW5hOFNjZXF0Z0oxVEtnd21LZjJTY1lZN3dzLTBZclJYYWV5emNORWF3b2dyb1FLQjYtelV6UFdZWHd6LVE1OTZSd2RaUVgyeVBLSG5DSGt0OGhIMlV5UWxRdGRsbDFrVGk3UGJXMWFjN0VpZ0x3RkpaRkhpaVcybWg3QQ?oc=5"
-    },
-    {
-      "name": "Stacy Rasgon",
-      "role": "Senior Analyst",
-      "org": "Bernstein",
-      "cat": "Analyst",
-      "date": "2026-12-06",
-      "published": "Sat, 05 Dec 2026 19:18:45 GMT",
-      "source_name": "TIKR.com",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027” - TIKR.com",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFo4UFo1aUZsMHd6QXVuM05VaFZMZmxSS3pyWmVzMHFvXzU4MUc1Umx0OWVQY3N2UTlNbUlZTW4wTGd4UDVwT21zSXhlM2NIVWZUZjBld1ZUTkFOeFk4bjVzS0QyNVBBMWZHaW1BT2ZKOUg4VGFyd2dkU3pkWXJNNWJvdzBTcENJVEJXS25qLXVqZ01nXzRWMWRpdE43eU1HQ18xRzZFdkNWSlR1R0ZjejRzeTdlcDdaNm9xbUV2U0J2QkxSeDdKNA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUZDYnFnMGg3dmtERXlXb2o2NUFiOU9yVVRRWXYxSDNuTGIzbDVrc1Y1V01Hbkt4X1I0aDk5NW5ZQWEtdWhMZk1YTDVaMTc2d1dWSlNpNDNZaW5CZDNWcnJxSFd2eFZRdGpHempDWkxERWZoTm50Nk02UUtucVg0OU13ZGRlX3oxMENaSkFZeVJJNXhFcHVuVVRzZmlBWkpxeEZCNElwcEVtQ2s?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 11,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
   "provider_error": null
 }
