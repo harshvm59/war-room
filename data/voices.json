@@ -1,14 +1,57 @@
 {
-  "updated_at": "2026-12-08T11:16:10.581157+05:30",
+  "updated_at": "2026-12-08T20:17:43.613925+05:30",
   "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
+    {
+      "name": "Jensen Huang",
+      "role": "CEO",
+      "org": "Nvidia",
+      "cat": "CEO",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 11:00:01 GMT",
+      "source_name": "CNBC",
+      "signal_type": "source-linked headline",
+      "relevance_score": 17,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5"
+    },
+    {
+      "name": "Sam Altman",
+      "role": "CEO",
+      "org": "OpenAI",
+      "cat": "CEO",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 13:07:33 GMT",
+      "source_name": "GOV.UK",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): PM call with OpenAI CEO Sam Altman: 8 December 2026 - GOV.UK",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEd1MUtoQUhjQzBpa1ZVYTRNZi1GMVhwZUdmdWlvVTc5b3ZlSEpEWHF3VzE3T2NHRVNabm9DRFFLY1hPeW9rbHlyV1VrRlN2cS1RUmg1MndxbUJhd0lyMkhvQ0VyNHdyVXBZXzB3eExlSmUzTGJnVzZCbHlzMGpsWGJTck5tUk00SndtOHZ3?oc=5"
+    },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 20:59:00 GMT",
+      "date": "2026-12-07",
+      "published": "Mon, 07 Dec 2026 14:55:33 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -18,33 +61,54 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Urges Nvidia to File 10-Q Soon as Reporting Delay Weighs on Stock - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a ‘Category Five Storm.’ Here’s What’s Left of His $92,000 Gain - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdlRMTmRKd3RiNjB5aHpQdWJJS2xlSVdwY1hWQWZRcGNMcEs0aGVZNnRZaVRnVV95ek5xWkZHR0xKVUd3NWRGQ2R6NFJkYmdvd0xoOS10M2RVbkFyZElnRWtPdjJnNlZOaVk0T0hqSzdzbkNIbW5xdXR4cE5MSDFzNWc4QVRoODNITzF2N0pldmVPb0dnaWc?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2g2b2ZUaWM4SVpKaHhPOVVoSXZZQlRNNWtoN3RHWWJ4R1BLdjZ3c0lRZmZVVzlsekFRSm4wdWh3WTNCSWhYaHhTQi1Bc2RQejNRRHFJdzJWZ3Ffc1hUQURkOW5NYkwyTmo1Z09GdnZMTFJfVEdTTUM3Y09WeFhfY2hsdEZSWkhDUC1IcQ?oc=5"
     },
     {
       "name": "Satya Nadella",
       "role": "CEO",
       "org": "Microsoft",
       "cat": "CEO",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 13:33:00 GMT",
-      "source_name": "Fortune",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 01:10:57 GMT",
+      "source_name": "PPC Land",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 9,
       "themes": [
-        "#AI",
-        "#MSFT"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella's AI question for every business: How much intelligence is a task worth? - Fortune",
+          "t": "Headline signal (not a direct quote): Satya Nadella says not every AI task deserves a datacenter genius - PPC Land",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYzJCRHVxTHYtUzBZM3huVmNRaloxTlpDaXJxUTB6Q1AxNTd2UjVNdG53Z0k2ZUhVYlNqNjczLWVhbUVFWXhLV29YRWU1ZVIybWpTeXFpTy1DclNEYmMxVWZQMDZDaWZHa3NFcHBQU01FUDJPd0hCV2Z1U2lvN0NJc2x2OHk0cjZOVEZZWUQzNHdRcWo3U09yZUVUYlQ5RnJ6M1JnNjRhajd0eFBMeWVraDV6eFR5cERPNmV3R20yZ0hDc0hsbWdueUtxbHVRM2NJTXNr?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkRZMzA0VnlhOTd1OFJhZ2RCMWcxMlg2NUpwTDFhWTFmRDVPTVp2WnJyZmxQLTBMYTdoY0pEN0tmUUFmVnAxMmEteVNJS1pyQU9CTnV1dTg5QTMxbVZRaXI4VVU1czBTUUlEdWpRcjBYUHgwbGd4b2QxOE93TEt6MUJIczdYVWhGRWFV?oc=5"
+    },
+    {
+      "name": "Lisa Su",
+      "role": "CEO",
+      "org": "AMD",
+      "cat": "CEO",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 06:47:04 GMT",
+      "source_name": "Moomoo",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#AMD"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Lisa Su Expands AMD's Physical AI Footprint: Company Announces Acquisition of Robotics Simulation Software Firm - Moomoo",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdm9qQVRsZXJBYlhjOElMMmpYSFREMl9VZGZQOUhRTms2NlhIQ3d2LWdOODQxYzF3dUxiUmpQcDBMS2xaQU5zcVd0OTgtUVJucmhEVnU1clRZU2F6M1VsVjRSRDBzc1N2OHJ0WmhBeThGOHJkNmNNUC14NHhFWEx2cXo5QktCUHVvaVJkTVdRM09lTmhCY0lCR3hXNFVCUFJnY3g1VlRnbGo?oc=5"
     },
     {
       "name": "Chamath Palihapitiya",
@@ -72,44 +136,66 @@
       "role": "CEO",
       "org": "Tesla / xAI / SpaceX",
       "cat": "CEO",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 16:31:43 GMT",
-      "source_name": "Futurism",
+      "date": "2026-12-08",
+      "published": "Mon, 07 Dec 2026 20:40:13 GMT",
+      "source_name": "Reuters",
       "signal_type": "source-linked headline",
-      "relevance_score": 11,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#TSLA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Talks Fall Apart to Merge Tesla and SpaceX, as Even Elon Musk Can't Deal With Elon Musk - Futurism",
+          "t": "Headline signal (not a direct quote): Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented - Reuters",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVVEZPOXp1N1hEQllfbXB1VUw4N3dvejNEVHctS09NRkRQd3l4OUN6N0pFMkgxRkVJRUlpOGktQjVWNUhpQVNkdk8yUWtsY3kxV3hjdEY0TDh4aUZZSmt2VHFzRjhRNl90eUdzU05EMEY4YUNHWkVzVHJn?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5"
     },
     {
       "name": "Mark Zuckerberg",
       "role": "CEO",
       "org": "Meta",
       "cat": "CEO",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 15:55:38 GMT",
-      "source_name": "Forbes",
+      "date": "2026-12-08",
+      "published": "Mon, 07 Dec 2026 22:21:51 GMT",
+      "source_name": "Cryptonews",
       "signal_type": "source-linked headline",
-      "relevance_score": 10,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Zuckerberg Overtakes Brin For Fourth-Richest As Meta Shares Surge - Forbes",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen? - Cryptonews",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUdielJFd0ppdFVPVUhjaUttQ01jaVJvUTVuUnZEbHZSOS1mSWdwSE1BbUxNU3gzQXRqLWdLTTAtN1huTFBmcXdZVE1DOVByWXd0c3JZQ09nT0RvYW5IN1NoZGZkQ1g5b2lua2xoS2V0WkhqcVJqXzZPaDBJWVlTbXhIVWJrYWNJTVZHdFNyaHN4Qm9hb2ktSFZuVm1TUy1EVXc2NVNvWGtneHM4dGZ5ZEdKVkh5cXVQVG9tek9jS2xOYkRnMzlKejZB?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTmVBNUxOMTE1RU1aX25nSFR5ZGtZUlAtYlFFM3hPdXNjMU5lTlJBVmVSUTlFVHdJdDY2SlRiaUFyLXZndURNUHQxOWljNW9pS1p3dXhrMkROQzRCSkdvR1RZczk5ZnZrOVJsWkNGeEJoQXV5b2xtb1hpQVJVM3M5N0E4OWdBdGlqU1E?oc=5"
+    },
+    {
+      "name": "Sundar Pichai",
+      "role": "CEO",
+      "org": "Alphabet",
+      "cat": "CEO",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 03:44:00 GMT",
+      "source_name": "The Times of India",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#GOOGL"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Google CEO Sundar Pichai replies to Google DeepMind's director engineering Varun Mohan as he shares Antig - The Times of India",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNamkwaUF6alVBQWh0bG1VWnZtVWdOOHphUjI0bUVwNDVuVkNUQlFlSjZjUEYxOVRaVi05ZGM4QnNpTlU1blVSeGhHWTNtYkVhSndkVGxGSmZLSjU4UlhORkoxYWVQeVJhMERvZXZ2Q2x1b1o0TTZldE9QRDNYbWljd0xRNV9qTTNiamg0Ums2LVVTWnM0NVpPV2hydUpyd1lTemI2WW51dzZib2FCMTEteWdzWlE5WmlMR0I0Njd1UllDUG1yRlR1UXh5dENSek1GWnN6d3p3MkNLVWY0WnU5S1VnMFRham0tM0ZhSWlWSkdfV0RsZ05UZG56UWN5WVBVemRPMTFRb3dpdl90VlUtd1BLQ2tnWFNia3ZKYm5ETHJtSHhPUV9LX2NnQURxc1UtMUlqeTIxTHZ2RDNTZnAwNU1aQjBha2lhYmZjU2N4SVRsSkFDS2RWYkF4VHJwSE3SAeQCQVVfeXFMTmlGaXNpU2FKLVdPdzRWNktITEJPZWg3YlJXNlBkUmpNUjY5bHlvcnVRRzZpUjZ2Y1J3VmNEbkFFazYxWElTWm9GcG9hUnZyY0dxakxRQUFiQTh5SmVyN2ZWT3N3UUpPU0FMWl8xSENRNktPWmdWTWEtWU5ieXljUkNEWEtBVkNKRGVtZmNZMGZVQ3VlNmpVYmZBYVIzZjY2OHNVRjk0MlNFX3RjSkNib1hMVkR3aFZmQV9jSXZZeHVCaTlDandKZGlLdnROTjVYV096VXN1bTZ3cU5ReFYtdEl3Tjd6Tm01ZF9PdGV2a0x4Vy1PRDZ6RUNtekptRDk5LVdxdUFmZnJubEJOQU8tVGZPeHFGZUNySEhzc1RMeDJGUVVlS2t0Q05JRzR4OUFqU1VTOUFTb18xQ1ZzMWpFWW1BVm52bHI5Z1MydEt1NExHLS1ua3c5U2VUUFZWSUtPTmVFSkM?oc=5"
     },
     {
       "name": "Andy Jassy",
@@ -139,7 +225,7 @@
       "org": "Micron",
       "cat": "CEO",
       "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 14:35:55 GMT",
+      "published": "Mon, 07 Dec 2026 14:54:25 GMT",
       "source_name": "NDTV",
       "signal_type": "source-linked headline",
       "relevance_score": 11,
@@ -149,11 +235,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Micron CEO Sanjay Mehrotra Wins NDTV Global Indian Of The Year - NDTV",
+          "t": "Headline signal (not a direct quote): Video | Micron CEO Sanjay Mehrotra Wins NDTV Global Indian Of The Year 2026 - NDTV",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONGxCZ3pfbjlweTNqaUJOYjVxc1pfYWJlbVFfZWZrWGs4enEzbGtCRnc1OF9KclJXeGQwNktuekQ3Z1Q4RElyWGxFaUdNLUVGSDJWcGxzV19aM2JNbzhPdWowVDcxbTUxTUdKUm13SUxKU1hMM2g5UFppMTA1allyaWRRbEtXakpTVk5HR3ZNQTVXdUZSeWY2WHRMcVpCaWs0bmxpSWRjU2h0TndENlM3OUkzMm1pcHdsT2pGcXFWejF3d1F4NTRSbVpxRjVqLUk30gHYAUFVX3lxTE83T0p2S3h3ODFqY1NvbnNITTNaNGUwdjNhaGZmX19iZXZPUzhMaFVuQUZHZUxNSU1jaHQtV1o0QVdRQ284ckNrV3dQYkV1bjJvWVJwZ2RCeFJicXFRYmJfNEJicUpiOTVjNldCQzl6S092TG5ueWNudEIzYXdoTzZuZzZMTnhlQjRNTHZNYXNTVG5yZXdxaE0tRFNmaWNoNmk0el82Ylc2M21XUGNDNXFpNEJwNUFzVTZjS1NLZ0R6WHFxWWdVSjdaajFUNEdIdU9pb2twVklRTg?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2hOc1dINDBzNDNucmJndUJPOUp5d1VNSjdCekNvWnYtNUdSQm04czZZSlFrSFlERkF1ckgzWWZYcUxPYmRPendCUlFPcG92TGhpcDF3VjVNSUMwb3R4bUtPZ3k3QWJxR3J3SFJ6ZERJTG12eWtsNmRIdUwxc0M3NllFQzhweXJ0UjZodHk2UGRoRll0ZmF4VVljdFNyYkM1RHY2ZQ?oc=5"
     },
     {
       "name": "Arvind Krishna",
@@ -225,21 +311,20 @@
       "org": "CNBC",
       "cat": "Analyst",
       "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 00:07:00 GMT",
-      "source_name": "24/7 Wall St.",
+      "published": "Tue, 08 Dec 2026 13:54:34 GMT",
+      "source_name": "CNBC",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 14,
       "themes": [
-        "#AI",
-        "#BE"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer Says the Stocks You Never Buy Can Be Among Your Biggest Investing Mistakes - 24/7 Wall St.",
+          "t": "Headline signal (not a direct quote): Jim Cramer's Top 10 things to watch in the stock market Tuesday - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdlVlZG9hY3QxdmkxbzRrb1cwSVAyOFB4eUFpdGhRcWdRUkpmNVd6cDFTWWtUZ1c5dUQ4OVJEaklBeC1XdTZhVVA1dHJhbnRkVzk4QW1fODk1Zkh5Y3N3RWo3YlJ6bXY2M3NoZWF0eTVtQ1Riay1KY01JVmVhSGdUR21jWXI0V0UxV2V2dHlnWUpZT3NNUVRnRUVxQVdJSktuTXpvUjFSdTYxQ0VTeEFKQ055VnRfcTQwZUJ0NGxzdWlFVTVzd2ttRA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXlWN0tGdUNhZVZSREsxY3N4UndNTGtoTUZyM2hQTlQ4Z2RYc2FzRVBVbTVSMnBPN2xYck01VjdIeTdtRERwM3dpM0dkTkt0eG5zamVYS3ZFUmlUenVwcEtUM1VSMnFUbUU4dkZqQ1pHZDlnc1NOUVM5dWczUTY2aDY3VUNNeHg5ZzhFYWt0RmhjMVc3b1NWVGxWNy1BbzhqdlZ0RnB5Y0gtYjZKU0tlcEozYw?oc=5"
     },
     {
       "name": "Gene Munster",
@@ -261,6 +346,28 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEItOWM5alhoSm1wMm9CMGc5bmh5WG1HVElpU3NUalRaUjJOSDluUjYtbzRRcTdpQ3Q2SlV0RkttbDVaaDhmYXpjV2RDTFM5Y1lyUkhuVV9wNzcxZ1Uyamtfak1wQlBEX2lZWmhiN1RCWjdVOGxrRUJmMlRkeEN1U2hHTmhuWlUydk8zQUZTQ0MyYllka3lhV0pGMTFWd1pvMnZZUXRHX1lLS1o2SVQzT3IwRXp3LUU?oc=5"
+    },
+    {
+      "name": "Stacy Rasgon",
+      "role": "Senior Analyst",
+      "org": "Bernstein",
+      "cat": "Analyst",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 12:45:19 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Nvidia’s Delayed 10-Q Is Due Wednesday With the Fed. Bernstein’s Stacy Rasgon Warns Investors May “Shoot First” - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajZhVkI0WlpwMzZpcTV5RTJVWmU3LXl3VFpMNFhtRlpEQjlBcm85cTVXanBxS25Fc2g2eWFLZ2RUajBBR2tVeC1xeEFUVUJNRFNKOUc5YUttQmp2MEI3RlByaTVqU0dNRGJsY2U1SlExMXpzbzJqR3RNNDlYWDc3dkFGS0FSSjh3MTdDMWxPSUVzMzlhWURFUU1FT0dHZEtsenNMLWZiM2Q2dmw4YndIT09uT1dGLUIyMzg1NXNtektkSGVycDNXX19LbGRmdw?oc=5"
     },
     {
       "name": "Morris Chang",
@@ -287,7 +394,7 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 13,
+  "fresh_signal_count": 18,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
   "provider_error": {
     "code": "daily_research_limit",
