@@ -1,24 +1,42 @@
 {
-  "updated_at": "2026-12-07T19:31:16.175069+05:30",
+  "updated_at": "2026-12-08T08:38:50.484578+05:30",
   "source": "openai+web_search",
   "items": [
     {
-      "ticker": "TSLA",
-      "headline": "Tesla and SpaceX end merger talks as U.S. markets open amid AI-stock pressure",
+      "ticker": "NVDA",
+      "headline": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
       "date": "2026-12-07",
       "published": "2026-12-07T05:02:17Z",
-      "summary": "Tesla shares fell in early trading after Tesla and SpaceX ended talks on a potential business combination. The report also describes broadly lower U.S. technology futures.",
-      "tag": "corporate-action",
-      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+      "summary": "Nvidia and other artificial-intelligence stocks weighed on Wall Street, while Tesla fell sharply after recent volatility surrounding Jensen Huang’s return as Nvidia CEO.",
+      "tag": "AI equities selloff",
+      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+      "date": "2026-12-07",
+      "published": "2026-12-07T05:02:17Z",
+      "summary": "Tesla plunged 10% during a broader market decline led by weakness in Nvidia and other AI-related stocks.",
+      "tag": "Large-cap tech weakness",
+      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
     },
     {
       "ticker": "NVDA",
-      "headline": "Nvidia faces investor and regulatory pressure after delayed filing and internal-control disclosure",
+      "headline": "The Nvidia dip buyers",
       "date": "2026-12-07",
-      "published": "2026-12-07T05:02:17Z",
-      "summary": "Nvidia shares were reported lower as the company faced scrutiny following a delayed quarterly filing and disclosure of material weaknesses in internal financial controls. CEO Jensen Huang was also scheduled for a classified House Intelligence Committee hearing later in the week.",
-      "tag": "governance-risk",
-      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+      "published": "2026-12-07T12:31:05Z",
+      "summary": "Schwab retail-investor activity indicated that investors were buying Nvidia during the AI-stock retreat, suggesting pockets of support despite broader technology selling.",
+      "tag": "Retail flows",
+      "url": "https://www.axios.com/2026/12/07/schwab-retail-investors-november"
+    },
+    {
+      "ticker": "VZ",
+      "headline": "Verizon agrees to buy Fidium for around $6.5 billion",
+      "date": "2026-12-07",
+      "published": "2026-12-07T14:38:57Z",
+      "summary": "Verizon agreed to acquire broadband provider Fidium from Searchlight Capital Partners and British Columbia Investment Management Corp. for approximately $6.5 billion.",
+      "tag": "M&A",
+      "url": "https://www.axios.com/newsletters/axios-pro-rata-c1e8e40b-1579-4d03-bf91-31681f16d5bf"
     }
   ],
   "provider_error": null,
