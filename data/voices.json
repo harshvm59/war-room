@@ -1,50 +1,7 @@
 {
-  "updated_at": "2026-12-08T08:38:50.484133+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-08T11:16:10.581157+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Jensen Huang",
-      "role": "CEO",
-      "org": "Nvidia",
-      "cat": "CEO",
-      "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 01:09:29 GMT",
-      "source_name": "BBC",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy - BBC",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95SXJJRktVNW1LVFhQOTlFRmF0enJEbUQ4elVrQjUtc0VpRml1V1ROQ050OHlLWWZsS3VFOFRWZUFPbi1HR0t3dU5LYU1LelRaR0lmWVpJOFlnWTA?oc=5"
-    },
-    {
-      "name": "Sam Altman",
-      "role": "CEO",
-      "org": "OpenAI",
-      "cat": "CEO",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 15:28:19 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 14,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): OpenAI’s Sam Altman, an Accelerationist, Now Backs Limits on AI Improving Itself - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUo2RUVSNkZteWJSQTZSeGJIUURVRkhnYURZSm5FaGJzWXMxRHYxMThmaXZ0UjExeEdZdUF4S3BjcGRlX21pQWc3cHMtdmN5TzFSOXptNUM5c09KaWc2X0VURldjbzd5VmRKdndlQ3ljU3Q4QldfeEI2empDa201VHNYQ3JaeEpQdHpOSHZzN0dLZ2ZPRF9vSEpKYXh6eXdBRk1n?oc=5"
-    },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
@@ -94,22 +51,21 @@
       "role": "Investor",
       "org": "Social Capital",
       "cat": "Investor",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 03:10:00 GMT",
-      "source_name": "TradingView",
+      "date": "2026-12-08",
+      "published": "Mon, 07 Dec 2026 22:07:58 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 7,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K - TradingView",
+          "t": "Headline signal (not a direct quote): Chamath Palihapitiya’s Biggest Lesson From Warren Buffett: Find Your Edge and Never Deviate - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSVA5T0dqN3FRMkpyekhwRk1hbmpWTEQ1SFRsMWJNSVVhUmp0SUl1NjJ0d1ljYk5jZ0gzbFBweWFFTF9QOFlybGdfbWxLZW5pREszYVIxN0d1T1lCSGhQNHBiZ2kyV21aVFVGcGUzdko5Z3poWkw3ZnducDgwVUpLMFlfdF9FeHJpMWt4Vm5pRWpCT2U4b19rT2lVc2Y0TDdTaUZJZmQ2S2dGTEk3RE81TzRoeldiSk4yUGdpVW1qcG85NUZQR3NndzN5MG8tcWxaa0pEbkl6LWRPN1k3Q1ZEbEgyTVpqdG5rZUcwT0dwVTFBdW51eDdGTWs4M1F4NXluZ1NIR25hc20?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeno5RktDVG5IdElHcTZQckdxbTdhNk5lbjFZcVpkMnR6aEZkeDhEcmNPVGRlSEhyaTNCcWZ0ZEdHaWhKOFVFNHlPSjhkQllnS011ZVZ1MjZoWGxGWnVxenhoRThmdHJrTFcyUFlpajRaUDVERU5mVG84QkxOb3Y2Q1JPT044bWcyeUtvaHpNRFpxVGN2Mm0xN3ZNRlhjZ1dCOUtfcnhpWTFTUXM?oc=5"
     },
     {
       "name": "Elon Musk",
@@ -127,7 +83,7 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Talks Fall Apart to Merge Tesla and SpaceX, in Major Defeat for Elon Musk - Futurism",
+          "t": "Headline signal (not a direct quote): Talks Fall Apart to Merge Tesla and SpaceX, as Even Elon Musk Can't Deal With Elon Musk - Futurism",
           "k": true
         }
       ],
@@ -154,28 +110,6 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUdielJFd0ppdFVPVUhjaUttQ01jaVJvUTVuUnZEbHZSOS1mSWdwSE1BbUxNU3gzQXRqLWdLTTAtN1huTFBmcXdZVE1DOVByWXd0c3JZQ09nT0RvYW5IN1NoZGZkQ1g5b2lua2xoS2V0WkhqcVJqXzZPaDBJWVlTbXhIVWJrYWNJTVZHdFNyaHN4Qm9hb2ktSFZuVm1TUy1EVXc2NVNvWGtneHM4dGZ5ZEdKVkh5cXVQVG9tek9jS2xOYkRnMzlKejZB?oc=5"
-    },
-    {
-      "name": "Sundar Pichai",
-      "role": "CEO",
-      "org": "Alphabet",
-      "cat": "CEO",
-      "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 22:02:00 GMT",
-      "source_name": "The Times of India",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI",
-        "#GOOGL"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Quote of the day by Google CEO Sundar Pichai: 'It is always good to work with people who make you feel in - The Times of India",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNT0phY0lNeXhKelVBSVRFWHFiS040SUhtZGl0cW1vYnN2WkkxbGI2TmZaeWQ0MEV1SnBFVWNOdnZaUG9LcFZiT3E2SFF0QWlhVHNUUXMzNHpySEZPZ2FXa1VMZUpfTndMWG95blplenpnNkpRREc3b2kxeVFaSXZyRWlnWHdTNy02bFNwWXNBcjJnYTlMangxQWNHMEtOTy1qX3NiWWdUelVzQURjMWo2NzVhckdPX1RnWTVqc0pyUXBxeVp4X2FIN1E1WEs4VDg0RzBPaGVlMFVadFVFODE5b2k1Y19HOXJKQTlZWXY0eDRNNlBtSVNiWVdJdkgwUjN2OWluV2VMYUoyVG1WVC13eUhPaERlY0Z4QkFhOHpncGxzcWVVWWNJclFFalF0d3p3ZUtxdFVZTWVIYmU1VUZRVHhfc0lOR3lTRjhEN09qT1AzUm1zc0R2RE42N01ndTNBNWppckNnONIB7AJBVV95cUxQVWpCYjNNTWNWaDNaTkR3QmtvRWZzTTZQa2FtVnZSY0xxRzhLNHQ2NFBXemlELXdpNHJoNTJwbVdlOE9XSi1CNEx1Y0ZKZWZqSjhZTXhlNmpKLWhiTFhpd21qVmpQTnRzaTE4MlRoVEpCcWpXdHp0NTR0UDVmbW5ENVNiQjVXVFhRN1EyaV9Rb1NXZGNIUmtVRXBQMnJZX0hxT2k2RGw3ZDRHTDFRa0RLYVhzSmNydGZjSWx4Sl81LTNHY3JQalV4U0l4X1RTMVRoSzdTczIwTHdJWnFIR0ZKd2VSalBjUW1kbHRPYWkyaXFPMFIzUWRUSFliVHJXdFdEOUEzRGtqRmxJLTJVRTdfNFk1cUtLYWNKcHY2bXRrOThaaURBbEVOY1hfc3RsVkc4d0ZTYWJmdG9kRnNWR0Q5NVFtZk1aT0hEWjZRMUtKQVpScmtNcTBoZ3ptdG5zUUN5YWp2ZkxEX09URUhY?oc=5"
     },
     {
       "name": "Andy Jassy",
@@ -268,22 +202,22 @@
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 15:38:11 GMT",
-      "source_name": "TIKR.com",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 04:35:00 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
-        "#PLTR"
+        "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here’s Who Bought Recently - TIKR.com",
+          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXFHOUJPVnc3YS15OFpSaDlCSEVVSENBTFlfcEZqdkcxRUtUSFdLWXV5UVpPMXZzMWdUeUxtY1VySU1ZT29GUTJvNVFUVU51T3Q2TXphTkFRaVI4VGIxSHMzZ1Qya0tlc1p1ZVNMT29BcW02QnFJeDgxMGUzSHZ4MDduWHhQbldaRU9mQTdTcE1JU2R1?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2c2ZFVpNDQtcHJsYU1jNDVON3k1VWdHUmYzSGFRcVlsUks0UTkxeTdnMWtqTHQ0bGEyaXNMMkpnYzFEZVNkd0xMeHdHM2lfSGE5cnd6VTNQQVVtRzdoZk4xU0RnZTlFMXBEWEtpSGRtUDdFRkhRY01QOW1wZm9lbGZncWdDTzdqUjRiWDdfZzBMOXdRU18w?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -313,7 +247,7 @@
       "org": "Deepwater Asset Management",
       "cat": "Investor",
       "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 22:58:10 GMT",
+      "published": "Mon, 07 Dec 2026 23:02:00 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -353,7 +287,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 16,
+  "fresh_signal_count": 13,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
