@@ -1,28 +1,49 @@
 {
-  "updated_at": "2026-12-08T20:17:43.613925+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-09T05:46:51.803200+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
+    {
+      "name": "Shelagh Glaser",
+      "role": "Chief Financial Officer",
+      "org": "Synopsys",
+      "cat": "AI demand and financial outlook",
+      "date": "2026-12-09",
+      "published": "2026-12-08T16:05:00-05:00",
+      "themes": [
+        "AI-driven demand",
+        "record backlog",
+        "fiscal 2027 growth outlook"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Shelagh Glaser said continued AI-driven demand helped Synopsys exceed its fourth-quarter revenue, operating-margin and non-GAAP EPS expectations, while record backlog supported confidence in its growth targets.",
+          "k": true
+        }
+      ],
+      "src": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+      "signal_type": "source-linked signal"
+    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 11:00:01 GMT",
-      "source_name": "CNBC",
+      "published": "Tue, 08 Dec 2026 17:05:00 GMT",
+      "source_name": "The Guardian",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
+          "t": "Headline signal (not a direct quote): Nvidia investor sues board for damages caused by rehiring Jensen Huang - The Guardian",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -30,8 +51,8 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 13:07:33 GMT",
-      "source_name": "GOV.UK",
+      "published": "Tue, 08 Dec 2026 15:54:00 GMT",
+      "source_name": "MarketWatch",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -39,54 +60,55 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): PM call with OpenAI CEO Sam Altman: 8 December 2026 - GOV.UK",
+          "t": "Headline signal (not a direct quote): Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice. - MarketWatch",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEd1MUtoQUhjQzBpa1ZVYTRNZi1GMVhwZUdmdWlvVTc5b3ZlSEpEWHF3VzE3T2NHRVNabm9DRFFLY1hPeW9rbHlyV1VrRlN2cS1RUmg1MndxbUJhd0lyMkhvQ0VyNHdyVXBZXzB3eExlSmUzTGJnVzZCbHlzMGpsWGJTck5tUk00SndtOHZ3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUFFY1ZQLWI4RlZUc3BHNWtpcFlSbXU4UzBiOHp5TnBDa3djZGx5d0xERXYySzZKWkQ2R0FFcGZpYU1kTV9pbW9IcnQ1TUNJcnJpdjdvN2YtYnV5cG1BRVhPQVNTNDhSVzMyZU9ubkRwNmxhV21qOHJmZldERFBrelZOQ3RRMkFWcDZHQjB4NmRxSDhLRTA2T0MzdzNBUmtTbVowTVdRR3pod1FtNEdLblFhelFHSEJKUzdZYmxYaU93TWpUNklodm4zRGk?oc=5"
     },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 14:55:33 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 13:09:58 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#TSLA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a ‘Category Five Storm.’ Here’s What’s Left of His $92,000 Gain - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Tesla Stock Can Surge Nearly 36% Without SpaceX Merger, Dan Ives Says — Bets on Physical AI and Optimus - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2g2b2ZUaWM4SVpKaHhPOVVoSXZZQlRNNWtoN3RHWWJ4R1BLdjZ3c0lRZmZVVzlsekFRSm4wdWh3WTNCSWhYaHhTQi1Bc2RQejNRRHFJdzJWZ3Ffc1hUQURkOW5NYkwyTmo1Z09GdnZMTFJfVEdTTUM3Y09WeFhfY2hsdEZSWkhDUC1IcQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ25FMko4UVNMaks2SFl0YWk5VTNWYllkRjk5SzhYOE94QTg3ZWhfXzdRZTB4bVBzWFVqRTlxTjE2Qk9mb1Z1a3Y3eGhqNGo3ZjhtcER2MmdEU09VdUZZVlRQQVlHTVlNY0h0S01ETUo0YWFGWHVRajlGUDg2c1JMWTJtMkNib0Vza1U3V2NLZUhXMnNtRlBkMTRtdGUzSWVQN0xZZTlfYXBhUExPS0h3SFNob1BqcUV5R3ZWdV9CRTNTc0ZXMHExUTk2eXYwMmRpQXpEMWhYaUhFak4wMEstcWdNRXdVMndVcnp4aQ?oc=5"
     },
     {
       "name": "Satya Nadella",
       "role": "CEO",
       "org": "Microsoft",
       "cat": "CEO",
-      "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 01:10:57 GMT",
-      "source_name": "PPC Land",
+      "date": "2026-12-09",
+      "published": "Tue, 08 Dec 2026 23:03:16 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 9,
+      "relevance_score": 15,
       "themes": [
-        "#AI"
+        "#AI",
+        "#MSFT"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Satya Nadella says not every AI task deserves a datacenter genius - PPC Land",
+          "t": "Headline signal (not a direct quote): Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkRZMzA0VnlhOTd1OFJhZ2RCMWcxMlg2NUpwTDFhWTFmRDVPTVp2WnJyZmxQLTBMYTdoY0pEN0tmUUFmVnAxMmEteVNJS1pyQU9CTnV1dTg5QTMxbVZRaXI4VVU1czBTUUlEdWpRcjBYUHgwbGd4b2QxOE93TEt6MUJIczdYVWhGRWFV?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFFRQXNwa0lTYlN0YzFoWFZBaEN1UVlsSS11eDFOMm5KVkRJQUY0UWx2enVJcmJvNEdSMk9hN2c3UFlGZEVhR0ZIRm4zOGNMY1lHRVBXTUx0X0Jqdm01Skx4VDRyMXRwYUd2QzRUNEQ5bVZ2cnhXN1BhNi1QX2dFR1UxWEFwR2pYUUlFVXJpTUQwMEtuUnpPZ1A3S2RIWUhoU1VCd21LQXFURE5Yb0pWZWlTaUJCVHh2emUyRnJlZw?oc=5"
     },
     {
       "name": "Lisa Su",
@@ -94,42 +116,21 @@
       "org": "AMD",
       "cat": "CEO",
       "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 06:47:04 GMT",
-      "source_name": "Moomoo",
+      "published": "Tue, 08 Dec 2026 17:21:00 GMT",
+      "source_name": "Fortune",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Lisa Su Expands AMD's Physical AI Footprint: Company Announces Acquisition of Robotics Simulation Software Firm - Moomoo",
+          "t": "Headline signal (not a direct quote): Fei-Fei Li is settling into AMD and helping Lisa Su turn the chipmaker into an AI platform company - Fortune",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdm9qQVRsZXJBYlhjOElMMmpYSFREMl9VZGZQOUhRTms2NlhIQ3d2LWdOODQxYzF3dUxiUmpQcDBMS2xaQU5zcVd0OTgtUVJucmhEVnU1clRZU2F6M1VsVjRSRDBzc1N2OHJ0WmhBeThGOHJkNmNNUC14NHhFWEx2cXo5QktCUHVvaVJkTVdRM09lTmhCY0lCR3hXNFVCUFJnY3g1VlRnbGo?oc=5"
-    },
-    {
-      "name": "Chamath Palihapitiya",
-      "role": "Investor",
-      "org": "Social Capital",
-      "cat": "Investor",
-      "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 22:07:58 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 7,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Chamath Palihapitiya’s Biggest Lesson From Warren Buffett: Find Your Edge and Never Deviate - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeno5RktDVG5IdElHcTZQckdxbTdhNk5lbjFZcVpkMnR6aEZkeDhEcmNPVGRlSEhyaTNCcWZ0ZEdHaWhKOFVFNHlPSjhkQllnS011ZVZ1MjZoWGxGWnVxenhoRThmdHJrTFcyUFlpajRaUDVERU5mVG84QkxOb3Y2Q1JPT044bWcyeUtvaHpNRFpxVGN2Mm0xN3ZNRlhjZ1dCOUtfcnhpWTFTUXM?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDhLU25fQ0tKaE1QaTMzdTh6S1hLd0J4dmU3M0h1RlFxUjdreElVYjVOdGNmdnlJR3lkMmxsQm5WQTgyNUZzeWpOZWlmOEtGUjdYQ1p6c2hGeTZERHlZS0wwb0JXaGhGX1JOQ0dlR1dWTjJBMFFaMElKdHdVNmpyaQ?oc=5"
     },
     {
       "name": "Elon Musk",
@@ -137,7 +138,7 @@
       "org": "Tesla / xAI / SpaceX",
       "cat": "CEO",
       "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 20:40:13 GMT",
+      "published": "Tue, 08 Dec 2026 12:19:28 GMT",
       "source_name": "Reuters",
       "signal_type": "source-linked headline",
       "relevance_score": 17,
@@ -158,22 +159,22 @@
       "role": "CEO",
       "org": "Meta",
       "cat": "CEO",
-      "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 22:21:51 GMT",
-      "source_name": "Cryptonews",
+      "date": "2026-12-09",
+      "published": "Wed, 09 Dec 2026 00:03:24 GMT",
+      "source_name": "The Mercury News",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 10,
       "themes": [
         "#AI",
         "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen? - Cryptonews",
+          "t": "Headline signal (not a direct quote): After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles - The Mercury News",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTmVBNUxOMTE1RU1aX25nSFR5ZGtZUlAtYlFFM3hPdXNjMU5lTlJBVmVSUTlFVHdJdDY2SlRiaUFyLXZndURNUHQxOWljNW9pS1p3dXhrMkROQzRCSkdvR1RZczk5ZnZrOVJsWkNGeEJoQXV5b2xtb1hpQVJVM3M5N0E4OWdBdGlqU1E?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0VTaWZjSWFlUlVwX1ZiQVZKYVg3UGVwa3NKcXZ3RFFsYVM5bTMtdGMxVFFSc0cwV05ZTm10VnFhWWdaWnp1OGhRRWtROW1rQmlEVGFmdzFUVGR1UUJFekEzMi1kVzlSR0Q1R0pCVkRzVHloOEdXaG4ydW01bzFhUVNJVDFSeFg0Zmt1U2tWSmxWNHZoMmZPSWNzS0ItTDVOa1E4?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -220,77 +221,56 @@
       "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbFdQYWl3NGNBY0RBTWRhQktXSVdVS2dfMmNXaXhnbzdCbUtTa3Y2QkVRTTNqTy1scmRzRVd5RE0xWkkyU0ZwTXVzOWNBVjZ6R291MlFvT21MWlpONHBUUXRMSlhKOHdfc2VWYUhRWXBYSXVkdnlRdHZrNGdOLWxpTF9uS3kxSFlHdURST3hoYmZoamtXTnVUNk1mRDZxd2dpRE5FUEUyandOLVFNRmdfUGRRR1BCS1Q0dFVUaU52akJsc01LZThYRzBSQ05laDlO?oc=5"
     },
     {
-      "name": "Sanjay Mehrotra",
-      "role": "CEO",
-      "org": "Micron",
-      "cat": "CEO",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 14:54:25 GMT",
-      "source_name": "NDTV",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI",
-        "#MU"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Video | Micron CEO Sanjay Mehrotra Wins NDTV Global Indian Of The Year 2026 - NDTV",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2hOc1dINDBzNDNucmJndUJPOUp5d1VNSjdCekNvWnYtNUdSQm04czZZSlFrSFlERkF1ckgzWWZYcUxPYmRPendCUlFPcG92TGhpcDF3VjVNSUMwb3R4bUtPZ3k3QWJxR3J3SFJ6ZERJTG12eWtsNmRIdUwxc0M3NllFQzhweXJ0UjZodHk2UGRoRll0ZmF4VVljdFNyYkM1RHY2ZQ?oc=5"
-    },
-    {
-      "name": "Arvind Krishna",
-      "role": "CEO",
-      "org": "IBM",
-      "cat": "CEO",
-      "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 21:35:03 GMT",
-      "source_name": "Pluang",
-      "signal_type": "source-linked headline",
-      "relevance_score": 8,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): IBM's Arvind Krishna says Bitcoin may need stro... - Pluang",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEJ4bkxpYjJweTA3enM4ektRakxnQ0dWMFVyd1hVbHRaS0lNOE11ODh3VDFQc29sNXhNY0h5TDEySlJfVUFJUDVHUk5TQVpkQmlTUG41bVlaSHdSWXYyOWFMOGt5a2d0bExiWDNlMnIwNll4em1wV3VIb3ZveFdhVXRwRzRTbWkzeGdaZXFjRVlCY1Q1Rmk2RDM3SEhaX3c3TG1lVC00djBfQQ?oc=5"
-    },
-    {
       "name": "Larry Ellison",
       "role": "Chairman and CTO",
       "org": "Oracle",
       "cat": "CEO",
       "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 22:30:00 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Tue, 08 Dec 2026 15:10:22 GMT",
+      "source_name": "marketscreener.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Larry Ellison lost about $10B as Oracle stock plunged 9.4% — the same day a $2B investor suit against him went public - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Larry Ellison cancels plan to sell Oracle stock - marketscreener.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczMxVnNiLTM4c3RJSmRZX3dENHNUeUU5OUEwd2FfMTNQcWl4cnNObl8xNXZ1eEFZb1JXVVJEajd4VjNFZUVibTNnTWpYTGt2NlI3UlJEcDVZYmV6ZlZuRjFiVDh4VHA2QlpBZUJWcXppaF9kR0FmSm04eHp3SmdGN2V6UDVScjhFbFJ6bVdxR3JhblQ5bGNxOXB3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzREZDBBTlBKNnRzMnBPUkxPZ2lDSFBPYjZRYWpqQlVvNENpSlFhVG0wcU9SUzU1SU83aEJzV18tY3FHU2xZME5FeXFPSFd6ZzFWcDNETVlyWF8zM0xWaGcwUFFMZ2tsWDRyYVJBRzFPcmlfY2laVmhxN0RQdHJYcXF0b0hOT1FXd2ROTTlaeXh0MUVQV2M1V3BXRHZvNTIyaXc?oc=5"
     },
     {
       "name": "Cathie Wood",
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
+      "date": "2026-12-09",
+      "published": "Tue, 08 Dec 2026 20:05:00 GMT",
+      "source_name": "24/7 Wall St.",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#BE"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Cathie Wood Cut ARK's Flagship Cloudflare Stake by 28% This Month. Here's Why That May Not Be a Sell Signal for a 65-Year-Old With $100,000 in Cloudflare - 24/7 Wall St.",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNmNRUkRHTjdRMnJ3VU9uWVJHb2c2Z1lJRF95VF9NVjJkWUF1RC16Ymh4M2tiRzVOQU5QUFRwRFlwTTFLS3cyYVRMRFZ0VDFEeldHeG5zakRvR21mS1pncW83UGIwalNoRTdwdlgwN2c3S3NuYTg4UUNHUmF5WFdfTERnSmN3ekNtTzRWUzJBOFZKalFCNnhTYUlFNFJhRjB1YlI1TThIb09HUnRMOTBhSWVVZkVMYzVrRktTdTdYaE5zYkFQQy1yLUd6TmZpLTlxTHA1a1M0ZjVua1NjRUJjV09kejVQNFI5eXZRWjZEeDdfbFh6eHpwb0p1S0pJTmZJeURfTmNhYjZXNUo3NTBkejJBQ1o2ZlV6SERr?oc=5"
+    },
+    {
+      "name": "Jim Cramer",
+      "role": "Host",
+      "org": "CNBC",
+      "cat": "Analyst",
       "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 04:35:00 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Tue, 08 Dec 2026 16:53:25 GMT",
+      "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 17,
       "themes": [
@@ -299,32 +279,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2c2ZFVpNDQtcHJsYU1jNDVON3k1VWdHUmYzSGFRcVlsUks0UTkxeTdnMWtqTHQ0bGEyaXNMMkpnYzFEZVNkd0xMeHdHM2lfSGE5cnd6VTNQQVVtRzdoZk4xU0RnZTlFMXBEWEtpSGRtUDdFRkhRY01QOW1wZm9lbGZncWdDTzdqUjRiWDdfZzBMOXdRU18w?oc=5"
-    },
-    {
-      "name": "Jim Cramer",
-      "role": "Host",
-      "org": "CNBC",
-      "cat": "Analyst",
-      "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 13:54:34 GMT",
-      "source_name": "CNBC",
-      "signal_type": "source-linked headline",
-      "relevance_score": 14,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Jim Cramer's Top 10 things to watch in the stock market Tuesday - CNBC",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXlWN0tGdUNhZVZSREsxY3N4UndNTGtoTUZyM2hQTlQ4Z2RYc2FzRVBVbTVSMnBPN2xYck01VjdIeTdtRERwM3dpM0dkTkt0eG5zamVYS3ZFUmlUenVwcEtUM1VSMnFUbUU4dkZqQ1pHZDlnc1NOUVM5dWczUTY2aDY3VUNNeHg5ZzhFYWt0RmhjMVc3b1NWVGxWNy1BbzhqdlZ0RnB5Y0gtYjZKU0tlcEozYw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdVFLcDJWRlRBNURyRk9xd19KMURnN1VOWFA4ZlQtUEZnbmlMSTBrNEVfSGhqWm5USUt1QURCVnoxMmVQdGxLQS1mcFRUclI2czR4LXdMLVhKdXVSMEw3U21GclUtVVRia1lEX0dJR01EaGZ4NXJyVlkwZnlUSDFzcnlVMUQ3M1JBelNJQm9hNUFRVkVNZ1RDem9TU3VtOFQ2STA4WnhYWHJvMnlaUHNCN3FTSExFT0E?oc=5"
     },
     {
       "name": "Gene Munster",
@@ -332,20 +291,21 @@
       "org": "Deepwater Asset Management",
       "cat": "Investor",
       "date": "2026-12-08",
-      "published": "Mon, 07 Dec 2026 23:02:00 GMT",
-      "source_name": "CNBC",
+      "published": "Tue, 08 Dec 2026 10:46:19 GMT",
+      "source_name": "TradingView",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 8,
       "themes": [
-        "#AI"
+        "#AI",
+        "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jensen Huang failed as a leader over the past year, says Deepwater's Gene Munster - CNBC",
+          "t": "Headline signal (not a direct quote): Gene Munster Doubles Down on Nvidia Despite Earlier Bullish Calls at Higher Prices: ‘I Still Believe NVDA Is a Buy Here’ - TradingView",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEItOWM5alhoSm1wMm9CMGc5bmh5WG1HVElpU3NUalRaUjJOSDluUjYtbzRRcTdpQ3Q2SlV0RkttbDVaaDhmYXpjV2RDTFM5Y1lyUkhuVV9wNzcxZ1Uyamtfak1wQlBEX2lZWmhiN1RCWjdVOGxrRUJmMlRkeEN1U2hHTmhuWlUydk8zQUZTQ0MyYllka3lhV0pGMTFWd1pvMnZZUXRHX1lLS1o2SVQzT3IwRXp3LUU?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT2M4QnlYQ0FyRW1RcGl4YkUwSGJDb3NLajFSVXFiOE1fSnozeU5kNkI3NjNPdi15MXQ2UE05OXRpSFF1NDN4VGdxcXBBekVDak1JNDZQQVRwLTVneG1GenhDYmZOaFZ4d3p0WGZFaGFCNU5DTUZscnVZSl9Fd3k5aUJtTzlONGswS0RSdmlJNzZuLWZ6ZGN6QkNLWENvQnU2MV9ubElrRFBjM1lpMC12RE1IYjY1Uk03TVNZRGtqZk1JcmtBc0NsZEtRZVpsR0hBZDh3TXlUQ1gtMEFCN3ZweUZlSHpST3k1MkRwTFFGTUlKRUZEdkJPR0IweGxTekg2V29EOGF1aw?oc=5"
     },
     {
       "name": "Stacy Rasgon",
@@ -370,34 +330,30 @@
       "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajZhVkI0WlpwMzZpcTV5RTJVWmU3LXl3VFpMNFhtRlpEQjlBcm85cTVXanBxS25Fc2g2eWFLZ2RUajBBR2tVeC1xeEFUVUJNRFNKOUc5YUttQmp2MEI3RlByaTVqU0dNRGJsY2U1SlExMXpzbzJqR3RNNDlYWDc3dkFGS0FSSjh3MTdDMWxPSUVzMzlhWURFUU1FT0dHZEtsenNMLWZiM2Q2dmw4YndIT09uT1dGLUIyMzg1NXNtektkSGVycDNXX19LbGRmdw?oc=5"
     },
     {
-      "name": "Morris Chang",
-      "role": "Founder",
-      "org": "TSMC",
-      "cat": "Investor",
-      "date": "2026-12-07",
-      "published": "Mon, 07 Dec 2026 14:55:00 GMT",
-      "source_name": "BigGo Finance",
+      "name": "Pierre Ferragu",
+      "role": "Senior Analyst",
+      "org": "New Street Research",
+      "cat": "Analyst",
+      "date": "2026-12-08",
+      "published": "Tue, 08 Dec 2026 15:02:00 GMT",
+      "source_name": "24/7 Wall St.",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 12,
       "themes": [
-        "#AI",
-        "#TSM"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Morris Chang Reveals the Logic Behind TSMC's Rise: How a Promise Not to Compete With Customers Built a 75% Global Share - BigGo Finance",
+          "t": "Headline signal (not a direct quote): New Street's Pierre Ferragu Upgraded Applied Materials, Seeing Chip-Equipment Spending More Than Double by 2029. Can the Stock Hit TD Cowen's $500 Target by Then? - 24/7 Wall St.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NRnlCY0lIdEYxMzh3VXh5d2g3OEFteHl4dEZ6VlQ1Vm9Cd3FlX0ZxcEtsSWhEVUtzUGREVUVOVm9aSHhIb0lrdE14cTRtS09ZcGpnQmRiZUNxbDg0cXkwWG1LWVlzR3dVQnJtNV9vVnBpSlZDcEE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQOEU1R3lJV2w4b29ZOHBXNkFDblJ3YkRxUGxWN25wVGVUQzBncVhKckVTNS0zbVlULWdlTDhrNTRUeHpsblFORUFqNWpCcXFsN1VTM21TWmdZVFE0ZmJXVl9RY09qZWdiVHR1SlM1MDJtalptVmJyRTBDcl9ab2ZOMXl3TTgybl8wX2lYa1dSeFJ1amE3aHI4T2ZPR0dIbkNjVU4zdUdFbDgtTy1tWlBfOF8xclFnVEJXYmd5UDJwa2V5N1lWRURFdEk0Wm9GeENRYkJweXF2a0xsNXQxZ0JjbU13STVXSVlpUVl0aUgwZWRRMWp6dFZQdnl3NnN4a2xGbndzd21KM3BiLUxGTjlSN3dEN2x5V28zRUZwQkY2MmllWU9aUDlR?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 18,
+  "fresh_signal_count": 16,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
