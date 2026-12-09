@@ -1,36 +1,15 @@
 {
-  "updated_at": "2026-12-09T05:46:51.803200+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-09T08:22:36.454359+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Shelagh Glaser",
-      "role": "Chief Financial Officer",
-      "org": "Synopsys",
-      "cat": "AI demand and financial outlook",
-      "date": "2026-12-09",
-      "published": "2026-12-08T16:05:00-05:00",
-      "themes": [
-        "AI-driven demand",
-        "record backlog",
-        "fiscal 2027 growth outlook"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Shelagh Glaser said continued AI-driven demand helped Synopsys exceed its fourth-quarter revenue, operating-margin and non-GAAP EPS expectations, while record backlog supported confidence in its growth targets.",
-          "k": true
-        }
-      ],
-      "src": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
-      "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 17:05:00 GMT",
-      "source_name": "The Guardian",
+      "date": "2026-12-09",
+      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
+      "source_name": "WSJ",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -39,11 +18,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia investor sues board for damages caused by rehiring Jensen Huang - The Guardian",
+          "t": "Headline signal (not a direct quote): Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang - WSJ",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -133,6 +112,28 @@
       "src": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDhLU25fQ0tKaE1QaTMzdTh6S1hLd0J4dmU3M0h1RlFxUjdreElVYjVOdGNmdnlJR3lkMmxsQm5WQTgyNUZzeWpOZWlmOEtGUjdYQ1p6c2hGeTZERHlZS0wwb0JXaGhGX1JOQ0dlR1dWTjJBMFFaMElKdHdVNmpyaQ?oc=5"
     },
     {
+      "name": "Chamath Palihapitiya",
+      "role": "Investor",
+      "org": "Social Capital",
+      "cat": "Investor",
+      "date": "2026-12-09",
+      "published": "Wed, 09 Dec 2026 00:53:04 GMT",
+      "source_name": "Barchart.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 8,
+      "themes": [
+        "#AI",
+        "#BE"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): ‘My Ambition Is to Be Our Generation’s Berkshire Hathaway’: Chamath Palihapitiya’s 4 SPAC Companies Are Down as Much as 99% Since IPO - Barchart.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakJGeU56M0xmMGl3d0ZBTFlaMlpZWWFQZm1xRzNwNHJ0NVlwR0lNRmI1cGhoSWJOblM4M1F4THNQd0s1OVpMSDZJc1JVYUVMQllxdllOV3ZsWUxIcVZWSUp6SlZYR2JsZFlxNjcwd2F3N09HTXlURm11dzhTa1JrOXY4TURPVkw1N04wNmJ4VDQ2MVVUeE0xVW9nYTBLaEJaeERLeTBob2swSlRDZHVZWFVReThORmoyY3BMdGlodzJJUGdIaTA0cy14cC1hTWg1MTJZTFVVMGdVWFFMdVlXTnpKQXhSUV9LSjBpVmdlSG1FU0k4LVNaX1NWMFFfeDRK?oc=5"
+    },
+    {
       "name": "Elon Musk",
       "role": "CEO",
       "org": "Tesla / xAI / SpaceX",
@@ -160,21 +161,21 @@
       "org": "Meta",
       "cat": "CEO",
       "date": "2026-12-09",
-      "published": "Wed, 09 Dec 2026 00:03:24 GMT",
-      "source_name": "The Mercury News",
+      "published": "Wed, 09 Dec 2026 02:12:42 GMT",
+      "source_name": "36Kr",
       "signal_type": "source-linked headline",
-      "relevance_score": 10,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles - The Mercury News",
+          "t": "Headline signal (not a direct quote): Meta’s \"AI-Native\" Strategy: Mark Zuckerberg’s Vision for a Revolutionary Organizational Utopia - 36Kr",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0VTaWZjSWFlUlVwX1ZiQVZKYVg3UGVwa3NKcXZ3RFFsYVM5bTMtdGMxVFFSc0cwV05ZTm10VnFhWWdaWnp1OGhRRWtROW1rQmlEVGFmdzFUVGR1UUJFekEzMi1kVzlSR0Q1R0pCVkRzVHloOEdXaG4ydW01bzFhUVNJVDFSeFg0Zmt1U2tWSmxWNHZoMmZPSWNzS0ItTDVOa1E4?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJV0d6bkZiR2Y5eTUxSUFTYWl4NUQ5SFB3bGZYV0NRemdPbzh2VTVmRXY1ckdtUUFjS0lDQXFBZjg0TmZTZmI2bzZlcWRnYWpXUlZV?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -199,35 +200,13 @@
       "src": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNamkwaUF6alVBQWh0bG1VWnZtVWdOOHphUjI0bUVwNDVuVkNUQlFlSjZjUEYxOVRaVi05ZGM4QnNpTlU1blVSeGhHWTNtYkVhSndkVGxGSmZLSjU4UlhORkoxYWVQeVJhMERvZXZ2Q2x1b1o0TTZldE9QRDNYbWljd0xRNV9qTTNiamg0Ums2LVVTWnM0NVpPV2hydUpyd1lTemI2WW51dzZib2FCMTEteWdzWlE5WmlMR0I0Njd1UllDUG1yRlR1UXh5dENSek1GWnN6d3p3MkNLVWY0WnU5S1VnMFRham0tM0ZhSWlWSkdfV0RsZ05UZG56UWN5WVBVemRPMTFRb3dpdl90VlUtd1BLQ2tnWFNia3ZKYm5ETHJtSHhPUV9LX2NnQURxc1UtMUlqeTIxTHZ2RDNTZnAwNU1aQjBha2lhYmZjU2N4SVRsSkFDS2RWYkF4VHJwSE3SAeQCQVVfeXFMTmlGaXNpU2FKLVdPdzRWNktITEJPZWg3YlJXNlBkUmpNUjY5bHlvcnVRRzZpUjZ2Y1J3VmNEbkFFazYxWElTWm9GcG9hUnZyY0dxakxRQUFiQTh5SmVyN2ZWT3N3UUpPU0FMWl8xSENRNktPWmdWTWEtWU5ieXljUkNEWEtBVkNKRGVtZmNZMGZVQ3VlNmpVYmZBYVIzZjY2OHNVRjk0MlNFX3RjSkNib1hMVkR3aFZmQV9jSXZZeHVCaTlDandKZGlLdnROTjVYV096VXN1bTZ3cU5ReFYtdEl3Tjd6Tm01ZF9PdGV2a0x4Vy1PRDZ6RUNtekptRDk5LVdxdUFmZnJubEJOQU8tVGZPeHFGZUNySEhzc1RMeDJGUVVlS2t0Q05JRzR4OUFqU1VTOUFTb18xQ1ZzMWpFWW1BVm52bHI5Z1MydEt1NExHLS1ua3c5U2VUUFZWSUtPTmVFSkM?oc=5"
     },
     {
-      "name": "Andy Jassy",
-      "role": "CEO",
-      "org": "Amazon",
-      "cat": "CEO",
-      "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 00:18:29 GMT",
-      "source_name": "Stocktwits",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI",
-        "#AMZN"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Amazon’s Andy Jassy Plans To Stay Invested In Anthropic For ‘A Long Time’ - Stocktwits",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbFdQYWl3NGNBY0RBTWRhQktXSVdVS2dfMmNXaXhnbzdCbUtTa3Y2QkVRTTNqTy1scmRzRVd5RE0xWkkyU0ZwTXVzOWNBVjZ6R291MlFvT21MWlpONHBUUXRMSlhKOHdfc2VWYUhRWXBYSXVkdnlRdHZrNGdOLWxpTF9uS3kxSFlHdURST3hoYmZoamtXTnVUNk1mRDZxd2dpRE5FUEUyandOLVFNRmdfUGRRR1BCS1Q0dFVUaU52akJsc01LZThYRzBSQ05laDlO?oc=5"
-    },
-    {
       "name": "Larry Ellison",
       "role": "Chairman and CTO",
       "org": "Oracle",
       "cat": "CEO",
       "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 15:10:22 GMT",
-      "source_name": "marketscreener.com",
+      "published": "Tue, 08 Dec 2026 12:40:32 GMT",
+      "source_name": "Billionaires.Africa",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -235,11 +214,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Larry Ellison cancels plan to sell Oracle stock - marketscreener.com",
+          "t": "Headline signal (not a direct quote): American billionaire Larry Ellison's pledged Oracle shares lose $22 billion in value - Billionaires.Africa",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzREZDBBTlBKNnRzMnBPUkxPZ2lDSFBPYjZRYWpqQlVvNENpSlFhVG0wcU9SUzU1SU83aEJzV18tY3FHU2xZME5FeXFPSFd6ZzFWcDNETVlyWF8zM0xWaGcwUFFMZ2tsWDRyYVJBRzFPcmlfY2laVmhxN0RQdHJYcXF0b0hOT1FXd2ROTTlaeXh0MUVQV2M1V3BXRHZvNTIyaXc?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzkzOFBHQ0thVm1tSW9kWFh6S1ZUeGR0UG51UmxIUHhfc3ZoZmg3emVyaFdoU3FyX3hsSEZTNXhvcktFOE41a0plVXpGdks5T0hsb1RSRFljRm9DbnNvVjNLelVRTzVYVmNhUVBIYkROVzVzakxaMnVTQnlONXdtQWxzX1FjUnR4VDhmc0FUNVJlVWU4enhGcEMxWVBiR0lTS0lmT2JQWXBtVFdPWldjdWptMUdHVWMwUmRZSkNmYnRGajN4?oc=5"
     },
     {
       "name": "Cathie Wood",
@@ -247,65 +226,65 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-09",
-      "published": "Tue, 08 Dec 2026 20:05:00 GMT",
-      "source_name": "24/7 Wall St.",
+      "published": "Wed, 09 Dec 2026 02:33:45 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#BE"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Cathie Wood Cut ARK's Flagship Cloudflare Stake by 28% This Month. Here's Why That May Not Be a Sell Signal for a 65-Year-Old With $100,000 in Cloudflare - 24/7 Wall St.",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQNmNRUkRHTjdRMnJ3VU9uWVJHb2c2Z1lJRF95VF9NVjJkWUF1RC16Ymh4M2tiRzVOQU5QUFRwRFlwTTFLS3cyYVRMRFZ0VDFEeldHeG5zakRvR21mS1pncW83UGIwalNoRTdwdlgwN2c3S3NuYTg4UUNHUmF5WFdfTERnSmN3ekNtTzRWUzJBOFZKalFCNnhTYUlFNFJhRjB1YlI1TThIb09HUnRMOTBhSWVVZkVMYzVrRktTdTdYaE5zYkFQQy1yLUd6TmZpLTlxTHA1a1M0ZjVua1NjRUJjV09kejVQNFI5eXZRWjZEeDdfbFh6eHpwb0p1S0pJTmZJeURfTmNhYjZXNUo3NTBkejJBQ1o2ZlV6SERr?oc=5"
-    },
-    {
-      "name": "Jim Cramer",
-      "role": "Host",
-      "org": "CNBC",
-      "cat": "Analyst",
-      "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 16:53:25 GMT",
-      "source_name": "CNBC",
-      "signal_type": "source-linked headline",
-      "relevance_score": 17,
       "themes": [
         "#AI",
         "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day - CNBC",
+          "t": "Headline signal (not a direct quote): Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse — Ark Sells Nvidia, Adds AMD Shares - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdVFLcDJWRlRBNURyRk9xd19KMURnN1VOWFA4ZlQtUEZnbmlMSTBrNEVfSGhqWm5USUt1QURCVnoxMmVQdGxLQS1mcFRUclI2czR4LXdMLVhKdXVSMEw3U21GclUtVVRia1lEX0dJR01EaGZ4NXJyVlkwZnlUSDFzcnlVMUQ3M1JBelNJQm9hNUFRVkVNZ1RDem9TU3VtOFQ2STA4WnhYWHJvMnlaUHNCN3FTSExFT0E?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVjFnSmlpaTJISk4wUDZVNXhIRm9mcnJpSzB0T2ZHUU0tbFhRVEVWZ3ZsVTZTMHB6dzh1YnF4UW1uN2pyZ3Z2U0hDZUxhQUo3U29IVEtoNjBlS1NBTTk4RkpkdDhTQml3cTQxcXNudmRnSWxWNmtOUkdjcXo2UTQ1VVZfdmI2anVNaHpCVVc3U3JWMExrTDVaSUlPcDdBaXlydGJKcVM1R0VLSTNLZ2ltNzRHbHBsSTBuS2VfdklNVGNibDExT2I2MHNrNXVZUUVuaElMWEtkbTN5dkpGR2hNa0ZkSFZNM1A5eU9qNFBZcGpOQUk5TWc?oc=5"
     },
     {
-      "name": "Gene Munster",
-      "role": "Managing Partner",
-      "org": "Deepwater Asset Management",
-      "cat": "Investor",
-      "date": "2026-12-08",
-      "published": "Tue, 08 Dec 2026 10:46:19 GMT",
-      "source_name": "TradingView",
+      "name": "Jim Cramer",
+      "role": "Host",
+      "org": "CNBC",
+      "cat": "Analyst",
+      "date": "2026-12-09",
+      "published": "Tue, 08 Dec 2026 20:44:00 GMT",
+      "source_name": "New York Post",
       "signal_type": "source-linked headline",
-      "relevance_score": 8,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Gene Munster Doubles Down on Nvidia Despite Earlier Bullish Calls at Higher Prices: ‘I Still Believe NVDA Is a Buy Here’ - TradingView",
+          "t": "Headline signal (not a direct quote): CNBC host Jim Cramer, who named dog after Nvidia, has on-air meltdown over Jensen Huang testimony - New York Post",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT2M4QnlYQ0FyRW1RcGl4YkUwSGJDb3NLajFSVXFiOE1fSnozeU5kNkI3NjNPdi15MXQ2UE05OXRpSFF1NDN4VGdxcXBBekVDak1JNDZQQVRwLTVneG1GenhDYmZOaFZ4d3p0WGZFaGFCNU5DTUZscnVZSl9Fd3k5aUJtTzlONGswS0RSdmlJNzZuLWZ6ZGN6QkNLWENvQnU2MV9ubElrRFBjM1lpMC12RE1IYjY1Uk03TVNZRGtqZk1JcmtBc0NsZEtRZVpsR0hBZDh3TXlUQ1gtMEFCN3ZweUZlSHpST3k1MkRwTFFGTUlKRUZEdkJPR0IweGxTekg2V29EOGF1aw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXFHUms1NWhwUU5DMGp0STdTdldkcVNXcjVhdWZhWUVzN0l0MEVNX0V1ZXJaeU55X2VsUmtGNkI4cTA0VWpzazhiUkxjVWNSb2xUVmM1ck1fZ25pVXowbU5SSmZiT0hvUjdxZTBjYmVxSDctREhsS0ZRZjZaeWhXMGJmX05FUHBjT01yaGpwRnRjVjFkbUdXREFxU2hZRXVQci1v?oc=5"
+    },
+    {
+      "name": "Gene Munster",
+      "role": "Managing Partner",
+      "org": "Deepwater Asset Management",
+      "cat": "Investor",
+      "date": "2026-12-09",
+      "published": "Tue, 08 Dec 2026 22:48:07 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right? - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQWVPUE5Bd0ExNjE0UXJzWkpkM2g0T1plN2lJVTMtYXdXZ1lvOUI4NlhGWjdpLUI3VWdEY2JfMkMwcDNUTkM1bGloR1N6dm5DczZOVE9iVW92T3N3cl9SbmM5NWt4V2h5MVd0a1cwaHh2WmtwaU1kNEY1YWg4QS1hR0RGSDduTm9ZSnhOUFdJRFRmRjlia0hxTW5yVjZUZWJ6M1RFczctT3BMZEF3akxxVmM3SkQyUlE1Mmdva3pQNFpXaHhiNDR1eTE5VzlfSWFKcDUwY2w4emprbDdiQXplTENzaGd3Y09ma3c?oc=5"
     },
     {
       "name": "Stacy Rasgon",
@@ -353,7 +332,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 16,
+  "fresh_signal_count": 15,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
