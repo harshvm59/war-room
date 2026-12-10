@@ -1,71 +1,7 @@
 {
-  "updated_at": "2026-12-10T09:59:44.379175+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-10T12:34:34.668950+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Ed Al-Hussainy",
-      "role": "Fixed income portfolio manager",
-      "org": "Columbia Threadneedle",
-      "cat": "Rates / macro",
-      "date": "2026-12-09",
-      "published": "2026-12-09T05:29:37Z",
-      "themes": [
-        "Federal Reserve",
-        "interest rates",
-        "inflation",
-        "bond markets"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): He said the Federal Reserve is behind the curve and trying to catch up on inflation.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/0fc218e17a32a2ec3a4d9d17aee0137b",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Claudia Sahm",
-      "role": "Chief economist",
-      "org": "New Century Advisors",
-      "cat": "Rates / macro",
-      "date": "2026-12-09",
-      "published": "2026-12-09T05:29:37Z",
-      "themes": [
-        "Federal Reserve",
-        "rate hikes",
-        "January policy"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): She said Fed Chair Kevin Warsh left open the possibility of additional rate hikes, including in January, while the policymakers' projections provided the clearest signal of likely next moves.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/0fc218e17a32a2ec3a4d9d17aee0137b",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Kevin Warsh",
-      "role": "Chair",
-      "org": "Federal Reserve",
-      "cat": "Central bank",
-      "date": "2026-12-09",
-      "published": "2026-12-09T05:29:37Z",
-      "themes": [
-        "Inflation",
-        "interest rates",
-        "monetary policy"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): He indicated that further policy action was needed because underlying inflation had not yet clearly moved toward the Fed's 2% objective at a sufficient pace.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/0fc218e17a32a2ec3a4d9d17aee0137b",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
@@ -135,9 +71,9 @@
       "role": "CEO",
       "org": "Microsoft",
       "cat": "CEO",
-      "date": "2026-12-09",
-      "published": "Wed, 09 Dec 2026 13:08:00 GMT",
-      "source_name": "dev.ua",
+      "date": "2026-12-10",
+      "published": "Thu, 10 Dec 2026 06:49:00 GMT",
+      "source_name": "The Times of India",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -146,11 +82,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella named the main condition for building successful teams - dev.ua",
+          "t": "Headline signal (not a direct quote): ‘AI safety can’t wait’: Microsoft CEO Satya Nadella calls for urgent laws as AI agents slip beyond human - The Times of India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWGZHR1BxRUtaNnJ3LWppVkM3RHdFR3o4bktNZllfakQ2RkZsT0pfUDZaNXEtVEg1elpjaDlzQjBfc2dBcVlvNkJqbWhKczUzeU9YQVVQaDBxOGc3dU53V2wwZUxrVmtwVW1qbHk5MFJCN1RFWWhOT2V6ZWdHM0liNlpsUTRKdWpVRTlMRW42ZlFwZzhPMVUwSGlfRlAwdU8wUnJsTGdtckdPQjNLZkhQaE40NzluQzYwUGxaWmdnNA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUjNJNjc5VmpuWHdmN09Md2xoLWk4SVZkN21iTV9QRU9mczJoeTh2dDJMRDNWODRZbE5JOUZmS1c3RE0xS0kwUFZrNjA4QmxTM3I1M1FhTVRmRTdBQjFJSDdVaGlxTWpRVVgxY1pUai1JWXZ2Zmx5T2hnX196UmExMXdTcDVZZmtLQ1FOUlRZQjItR21maDM2dDBZcEtNOVV6ZEdMX0IwY1FQeWhWRFNLUmU5X0lIS2xGcUdhdmIxODlhSnd0dnNwT2tFQTVWWkxRTEVfaEgyekNiaHY4Z3lJY0cxc2hrLU9LblI0UHFpQmdqNmhfZVcwMlNpeEZ3RHdQT2lUUnpOclJROVpmbVd4ZGtyQdIBmAJBVV95cUxQRFV6T1RGZ2VXckdFT1dyNjZweWJOeVlDaFcyWlhCM2VCRUlMVi1NWjF0QjZoV1RCMjRYV0RoeU1kUDB4OFRDVHl2NG5xVjV0aEQ3b3FUUE9IUXNlVUNYMHFiOExSZjA3UVo4dk5RTzFDOE9RSVZnNU5Bam5KSUJsZ2l0bndJWGIwMUNGaVVONEFUUFlJQk1XbGMtWkN2WjhxQ0tUMXItN3Bhd0NvelMyczNBWldkdUNoSmxmOW56NmJqLW5ZREpVNGEzRHlQdVhVZUZNa1VGUUtWdWhTb2FRWHlIY1RpYTU2eTZ6WUFiY0tEa3JjZjEyMzlrOTludUJaVElEN3dISTFCeUdUaExZMi1pSW96bldp?oc=5"
     },
     {
       "name": "Lisa Su",
@@ -267,22 +203,22 @@
       "role": "CEO",
       "org": "Alphabet",
       "cat": "CEO",
-      "date": "2026-12-09",
-      "published": "Wed, 09 Dec 2026 15:37:38 GMT",
-      "source_name": "Traders Union",
+      "date": "2026-12-10",
+      "published": "Thu, 10 Dec 2026 01:57:00 GMT",
+      "source_name": "The Times of India",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 12,
       "themes": [
         "#AI",
         "#GOOGL"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Alphabet edges lower as Sundar Pichai quantum computing news fails to lift sentiment - Traders Union",
+          "t": "Headline signal (not a direct quote): ‘Major milestone’, says Sundar Pichai as Google brings first on-premises Quantum Computer to MIT - The Times of India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjh4V210bm9jblA5YjZRN2hrNnJWRXpqSE96TzZ5X2V1T0JzdHQ0V1RDVGZVQ0JYZ2VSRkt0MHE5U0lCREVFMEZpT3oxLXhZWjN1cWY5UXVzczNCVEw5eURLcDk2MUZkM21NME1XN1lmY2FaRG8tNG9zcjhWRVdrbjJSaUFWaEYxdUtob3VqYjZSUVhE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcVdTNF9uc0ZBbEFxZUxMZnpQbU5nOVh2VkE3ZjNCTk55em1FY2NPUE5lT3J1d2t2VkxBR2tTOVpWSU1jWWlhZ2xhV1NVeGs4OE5KajJFV0E2UWI0QzREY1lFdF83SDNQSnkzYVFHNlVfQWQ2U0x3ZHEwMkpZek5FZkhXQm1aMVQwM08tb0l5YTJMN2sxcDhGX0tuT3FPMGZ6UDF5bzJtTE45aTNGQUI0VXZ6SmY3dl9DZVBFVnZnVXh4Y0w3Y3AtT3QyQnJMLTIwcnA4NEM2TVdJM1Q4akRsUGdQckFyLVhMeUlZaWxVdklacHlQR0RPdUJ2QXRlVVVNU2s1TGFOQdIBjAJBVV95cUxOdEE4a2dXUHNyYVhQS3dDN3FmYkNfSEtDSS1FbGZLOVB4YTUzUE4zWTJDNjlwSVZId0MxZ1lKT01KSjNlVlFNN2h5aXJXZE1TOWdfWk9uNnlJS3Q0NGFuNFJNbjhqcFhlQzU5OGcxRXh5dDMwN3hVQW82c3hNLW9WZEsybUVCVTVsWlFrWFVza2VpRFo3aV9KVkFHVmdrRjA5QU1SWGRXVWZJODFKRmx4Mmpma2lpWnJxODE1N0M1Z19KTzlNTmFxS05EbC16cjFkRU03RzY5MEx0Rm9wUlRtdUdMSlFsVldZZnhQdWlzN0pqcUUzSHNSc0lQTi15dTZ5Vll2andLZkRGeUZC?oc=5"
     },
     {
       "name": "Andy Jassy",
@@ -290,8 +226,8 @@
       "org": "Amazon",
       "cat": "CEO",
       "date": "2026-12-09",
-      "published": "Wed, 09 Dec 2026 17:00:02 GMT",
-      "source_name": "The Motley Fool",
+      "published": "Wed, 09 Dec 2026 17:20:02 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 11,
       "themes": [
@@ -299,11 +235,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy? - The Motley Fool",
+          "t": "Headline signal (not a direct quote): Andy Jassy Calls AI a \"Once-in-a-Lifetime\" Opportunity. Is This \"Magnificent Seven\" Stock a Buy? - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTENqYVhaNEFaeGFBSEw4d0V6LWt4dWEzMTFrOUg0TnZvRzNkNzM1R3o0NGl1WFF6MmktX1BjVzRxdnZTLVJ4WldyZmU3Ty11Q29yTy10T2hkQ3pWOGNxT25NdEVHWHNKZUhXMzdsQ0xDR3VEdHRXN3A0bWdvcU84a1Q1STNJS0FYdmNJeXVOQ2RGNjZ3UXllakp2SWFyaXNoZms3Q3plbXZUclVpcVd6eHZ3SHNpT3I1VXNDR2lNb2NDQUFoU3N4d2RHRmRsUQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWNCVWVHRHpDQjRXZ2ZONUQwMnQyRHdKaVBjOC03c2QtcTJFa1p2NEl6WmdYY2Y4UWpJT0N6ajZveHZzSk9INm1oODZpLWpGZVJJWDBIVFVWQ290TWJXT19YdmRvZ0NGZ1RaTnpFOEJSV042Mm5ldHdvSU12MGZLQzA4aHBkYm9FMUx2UmZ6aGxTdw?oc=5"
     },
     {
       "name": "Hock Tan",
@@ -311,21 +247,21 @@
       "org": "Broadcom",
       "cat": "CEO",
       "date": "2026-12-10",
-      "published": "Wed, 09 Dec 2026 23:38:03 GMT",
-      "source_name": "Crypto Briefing",
+      "published": "Thu, 10 Dec 2026 06:31:02 GMT",
+      "source_name": "The Motley Fool",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#AVGO"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Broadcom CEO Hock Tan declines to reaffirm $230 billion 2028 AI revenue target - Crypto Briefing",
+          "t": "Headline signal (not a direct quote): Broadcom CEO Hock Tan Just Delivered Great News for AI Investors - The Motley Fool",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc3ZIMVd4MlZUWkthRnNVVUxWUjd2cDhFcm1nWnVXMzY1MzBBRExtaVdXUjJtbGV4TFJDbWJnR1ptYUk2Z01Jb3Rlcmw2R2NqNDNYV0x0aHBrd0pEWmpZSDNiWXFXcWpWc3U3RW5JdG80TW9zMm1v?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHhiMXBQVi14M0VVNjlnMFhZQjNLaEVoZXQ3OThqSm96SFFmeE5RTVlUeGJLVWNGUVlLcm5nanhtZXlQSzNpUEJ4TG5JcnQtVUpKSFAxVzRUQzVzTmR3eHpqb2dqdkZlLTJzMXdFclEza0dwOFI3dEFqUGxSV0RvTkdWZkRUSnVPWnB5RWtWUmpibEZCWF9SdlB0Zk9WMkVJSkd1ZFR1emVoR00?oc=5"
     },
     {
       "name": "Lip-Bu Tan",
@@ -439,8 +375,8 @@
       "org": "TSMC",
       "cat": "Investor",
       "date": "2026-12-10",
-      "published": "Thu, 10 Dec 2026 01:48:03 GMT",
-      "source_name": "天下雜誌",
+      "published": "Thu, 10 Dec 2026 04:54:00 GMT",
+      "source_name": "Focus Taiwan",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -449,16 +385,19 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Morris Chang Doesn’t Consider TSMC as Taiwan’s “Silicon Shield”｜Daily News Digest｜2026-12-10｜web only - 天下雜誌",
+          "t": "Headline signal (not a direct quote): TSMC will keep core operations in Taiwan: Founder Morris Chang - Focus Taiwan",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oRlVBUUxSdEJfOGJ6TTN3c3NwV0tYTkZVMFExQzZXYzNSNzJOOHc2d0wwUG9xc21DMk9kMHZRdzFPSEU1SHJyYzVCTGM1NHduRlZnLUxVY05QNFY1Y1VkR2JST1R3VkE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81WnRFQ1RoaGlwdnpBZGRQM2J2YTRmQ2VteE5KQ3B5amtGdmI3RlRxdmNlc19GYkFqNkttWDNLQXFNVjNCQ19DSl9DUHZhN256U0NZdlFsNA?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 21,
+  "fresh_signal_count": 18,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
