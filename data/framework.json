@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:04:47.789623+05:30",
+  "updated_at": "2026-12-11T17:09:44.576817+05:30",
   "source": "openai+web_search+yahoo-chart+tom-7q",
   "items": [
     {
@@ -11,27 +11,27 @@
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/?trk=article-ssr-frontend-pulse_little-text-block",
           "title": "NVIDIA Announces Financial Results for Second Quarter Fiscal 2027",
-          "published": null,
-          "reporting_period": "Fiscal Q2 2027"
+          "published": "2026-08-26",
+          "reporting_period": "Q2 fiscal 2027 ended 2026-07-26"
         },
         {
           "url": "https://investor.nvidia.com/financial-info/sec-filings/sec-filings-details/default.aspx?FilingId=19998776",
-          "title": "NVIDIA Quarterly Report",
+          "title": "NVIDIA Form 10-Q",
           "published": "2026-12-09",
-          "reporting_period": "Quarterly report filed December 9, 2026"
+          "reporting_period": "Quarterly report filed 2026-12-09"
         }
       ],
       "questions": {
         "growing": {
           "verdict": "PASS",
-          "note": "Fiscal Q2 2027 earnings disclosure provides current revenue and earnings evidence.",
+          "note": "Q2 fiscal 2027 revenue was $96.2 billion, up 106% year over year.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx"
+            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/?trk=article-ssr-frontend-pulse_little-text-block"
           ],
-          "reporting_period": "Fiscal Q2 2027"
+          "reporting_period": "Q2 fiscal 2027 ended 2026-07-26"
         },
         "moat": {
           "verdict": "CAUTION",
@@ -49,12 +49,12 @@
         },
         "margins": {
           "verdict": "PASS",
-          "note": "The fiscal Q2 2027 results release reports GAAP and non-GAAP earnings metrics.",
+          "note": "Q2 fiscal 2027 GAAP and non-GAAP gross margins were both 75.0%.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx"
+            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/?trk=article-ssr-frontend-pulse_little-text-block"
           ],
-          "reporting_period": "Fiscal Q2 2027"
+          "reporting_period": "Q2 fiscal 2027 ended 2026-07-26"
         },
         "cash": {
           "verdict": "CAUTION",
@@ -89,26 +89,27 @@
       "sources": [
         {
           "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
-          "title": "3Q26 Earnings Release",
+          "title": "TSMC Reports Third Quarter 2026 Results",
           "published": "2026-10-15",
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         {
-          "url": "https://investor.tsmc.com/english/financial-calendar",
-          "title": "TSMC Financial Calendar",
+          "url": "https://investor.tsmc.com/english/monthly-revenue/2026",
+          "title": "TSMC 2026 Monthly Revenue",
           "published": null,
-          "reporting_period": "2026 financial calendar"
+          "reporting_period": "January-November 2026"
         }
       ],
       "questions": {
         "growing": {
           "verdict": "PASS",
-          "note": "Third-quarter 2026 revenue increased 17.6% sequentially according to the earnings release.",
+          "note": "Q3 2026 revenue increased 50.9% year over year; January-November 2026 revenue was up 45.3% year over year.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1"
+            "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+            "https://investor.tsmc.com/english/monthly-revenue/2026"
           ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30; January-November 2026"
         },
         "moat": {
           "verdict": "CAUTION",
@@ -125,20 +126,20 @@
           "reporting_period": null
         },
         "margins": {
+          "verdict": "PASS",
+          "note": "Q3 2026 gross margin was 66.4% and operating margin was 58.7%.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1"
+          ],
+          "reporting_period": "Q3 2026 ended 2026-09-30"
+        },
+        "cash": {
           "verdict": "CAUTION",
           "note": "Evidence unavailable or insufficient for this question; review required.",
           "evidence_status": "unknown",
           "source_urls": [],
           "reporting_period": null
-        },
-        "cash": {
-          "verdict": "PASS",
-          "note": "The third-quarter 2026 earnings release provides net income and current financial results, but not a full cash-flow assessment.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1"
-          ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
         },
         "risk": {
           "verdict": "CAUTION",
@@ -161,37 +162,31 @@
       "company": "Tesla Inc",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
-      "score": 3,
+      "score": 1,
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
-        {
-          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=6",
-          "title": "Tesla Q3 2026 Update",
-          "published": "2026-10-21",
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
-        },
         {
           "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7",
           "title": "Tesla Q3 2026 Financial Summary",
           "published": "2026-10-21",
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         {
-          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=28",
-          "title": "Tesla Q3 2026 Key Metrics Year-over-Year Financial Summary",
+          "url": "https://ir.tesla.com/press-release/tesla-releases-third-quarter-2026-financial-results",
+          "title": "Tesla Releases Third Quarter 2026 Financial Results",
           "published": "2026-10-21",
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         }
       ],
       "questions": {
         "growing": {
-          "verdict": "PASS",
-          "note": "The Q3 2026 update states trailing-twelve-month revenue exceeded $100 billion for the second consecutive quarter.",
+          "verdict": "CAUTION",
+          "note": "Q3 2026 total revenue was essentially flat year over year at $28.046 billion.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=6"
+            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7"
           ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         "moat": {
           "verdict": "CAUTION",
@@ -208,32 +203,29 @@
           "reporting_period": null
         },
         "margins": {
-          "verdict": "PASS",
-          "note": "Q3 2026 GAAP gross margin was 19.6%, up from 18.0% in Q3 2025, according to the financial summary.",
+          "verdict": "FAIL",
+          "note": "Q3 2026 operating margin was 2.6%, down from 5.8% in Q3 2025.",
           "evidence_status": "supported",
           "source_urls": [
             "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7"
           ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         "cash": {
           "verdict": "PASS",
-          "note": "The Q3 2026 update reports operating cash flow of $6.3 billion and positive free cash flow of $1.5 billion.",
+          "note": "Q3 2026 operating cash flow was $6.263 billion and free cash flow was $1.531 billion.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=6",
-            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=28"
+            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7"
           ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         "risk": {
           "verdict": "CAUTION",
-          "note": "The Q3 2026 summary reports operating income down 56% year over year and a 2.6% operating margin, indicating material profitability risk.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=28"
-          ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "timing": {
           "verdict": "CAUTION",
@@ -249,25 +241,25 @@
       "company": "Meta Platforms",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
-      "score": 2,
+      "score": 1,
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
           "title": "Meta Reports Third Quarter 2026 Results",
           "published": "2026-10-21",
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         }
       ],
       "questions": {
         "growing": {
           "verdict": "PASS",
-          "note": "Q3 2026 revenue was $64.601 billion, up 26% from $51.242 billion in Q3 2025.",
+          "note": "Q3 2026 revenue was $64.601 billion, up 26% year over year.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
           ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         "moat": {
           "verdict": "CAUTION",
@@ -277,22 +269,20 @@
           "reporting_period": null
         },
         "management": {
-          "verdict": "PASS",
-          "note": "The Q3 2026 release reports continued investment in frontier-model initiatives and a new Class C common-stock structure.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
-          ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "margins": {
           "verdict": "FAIL",
-          "note": "Q3 2026 operating margin fell to 20% from 40% in Q3 2025.",
+          "note": "Q3 2026 operating margin was 20%, down from 40% in Q3 2025.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
           ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         "cash": {
           "verdict": "CAUTION",
@@ -302,13 +292,13 @@
           "reporting_period": null
         },
         "risk": {
-          "verdict": "FAIL",
-          "note": "The release reports a legal settlement provision of up to approximately $18.59 billion and a $9.89 billion Q3 charge.",
+          "verdict": "CAUTION",
+          "note": "Q3 2026 included a $9.89 billion charge related to an agreement with state attorneys general.",
           "evidence_status": "supported",
           "source_urls": [
-            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
           ],
-          "reporting_period": "Third quarter 2026 ended September 30, 2026"
+          "reporting_period": "Q3 2026 ended 2026-09-30"
         },
         "timing": {
           "verdict": "CAUTION",
