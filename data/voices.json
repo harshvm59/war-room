@@ -1,58 +1,37 @@
 {
-  "updated_at": "2026-12-12T01:29:02.995119+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-12T12:13:08.174646+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Alex Huang",
-      "role": "Analyst",
-      "org": "Mega International Investment Services",
-      "cat": "AI infrastructure financing",
-      "date": "2026-12-11",
-      "published": "2026-12-11T01:40:00-05:00",
-      "themes": [
-        "AI data-center financing",
-        "Nscale construction pause",
-        "industry spillover risk"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Alex Huang characterized Nscale’s construction pause as highly concerning and warned that a freeze in AI data-center projects could ripple across the industry.",
-          "k": true
-        }
-      ],
-      "src": "https://www.marketscreener.com/news/stocks-dive-on-ai-financing-worries-boosting-bonds-and-dollar-ce7850d8dc8cf02d",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 10:50:02 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 04:49:10 GMT",
+      "source_name": "WSJ",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): What Happens to Nvidia Stock if Jensen Huang Leaves for Good? - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang - WSJ",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3FTNURLRHhQbE5BTFBGTWJuT3ZiWC1kY3p1OENPdUFhT1lJNlJ5OFlZYlAybU05UVZTclhIVDRWcXpUenR4QjA4a3YxY3ZBTGRUVFQ1YlFYeVhJQVJ2dVRIeW9XU1VCSjBDVFdmNnhNU21MdE12dDFvY2d1VmpHcHRHREVhdEZjMjZMX1gtWGwxdnNHTkhBTzdUd2RaTVk?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5"
     },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 17:19:31 GMT",
-      "source_name": "People.com",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 03:38:09 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -60,11 +39,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Andrew Garfield Refuses to Call OpenAI CEO Sam Altman a ‘Villain’ After Playing Him in New Movie (Exclusive) - People.com",
+          "t": "Headline signal (not a direct quote): ‘Please Forgive Us’: Sam Altman Seeks to Make Up for Last Model as OpenAI Unveils GPT-6.3 Astra, While Re - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEQ0eF96aFR6NUJoR2FMWGRJYTBGSjNnWHplbnllbF9kUVhWc3ZvdXdVTWlpNGhPRl9tZDNWejFVQnAwSFNKRllyYXJjcWRvWjlhOU1rSmJSVUlpaDFHQXdoaUVrN0RsUkhRbEtCbGc1MjNJd05FdmpVNU1oRkdaYjBWc1R6VUVkemlyajNDVlMzbVZVbi1wRDNxNFpQQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnlsYlBGTkg5RUJPNkJDaWxQaTd1UEVkS293VUNySmhMQ1lrSV93M291ejdFUzdfTzJPalI3ZjdzYS1sUExfeGRudkd4Uk10RF9iME5OSHhtUHhybnFFYkttUHppTGpNTU1BUlJDMDlzekphNEs5MThPQkZEZktVczhlOGhzUmpi?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -72,21 +51,21 @@
       "org": "Wedbush",
       "cat": "Analyst",
       "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 13:54:15 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Fri, 11 Dec 2026 15:19:08 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
         "#AI",
-        "#META"
+        "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Dan Ives Names 7 AI Stocks That Can Weather the ‘Perfect Storm’ - NVIDIA (NASDAQ:NVDA) - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3NldW0wcFZGSG9jY05VeFJOVm9SMG9CcVFkYlJ3LTV4cW43Wk9QdklidEhfajVOV2VZcnNvbjllRkFGaFQwcWdEOVFzZ0g3SGJ3SGhaQm9PSF9aVlNqRjlYMjFBWkREM25VdFBCTlFzTFRXNUJ1VEpLQWJGVXhRbTJTcjVQQlVYdkloVHlRSTZTZw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONFYtdVFlSURtVFlUVjhYRi1hcTlFVTNUZFdHRF9hUDBMRHk3am1DNUk5T19HVzUwV2loYnZoaFVnVE5tcWdSX2JfM0Vhczk3RGJyUFdGRTlIdzlyR3ZvVFZkaGluc1FpUkNyc29ERWxPc2NUV3dPRG1lemctWkQ0OEVlMVhweFJ0SW9TZUE4NTVZWVM5dDRnT3hhMlVfQlBsNjlabHhYYnZiaVNIZUVJZlZXREZrZzVOUVhKT2l6MGY2a1VEWEplb3JQeEtDaVRzRjBodzI4WkF1UVhqYS0yVzlKYzFfRFZRenNETw?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -180,22 +159,22 @@
       "role": "CEO",
       "org": "Meta",
       "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 13:00:00 GMT",
-      "source_name": "Investor's Business Daily",
+      "date": "2026-12-12",
+      "published": "Fri, 11 Dec 2026 21:39:34 GMT",
+      "source_name": "Wccftech",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion - Investor's Business Daily",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg’s Estimated $80 Billion Metaverse Bet Draws Mockery From SpaceX Investor Steve Jurvetson, Who Says Meta Loses Talent Like Crazy - Wccftech",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmRLLU5kZTU2RlV3ek92cUVaeG16TGF3YmJnRnNOWnFFXzRWcklkTHMweHBiNkp1WU85MlZIWkRVb1pYZlVMd3JSb0xQVGlPNlM3dXgxN1NmZE1ONnlwQ212OUI4S285Q3JGMXZZbjdYMzB1SXdYSXBYbGJfa3R3ZTRjeWpweGxhczE1aGl5d1ZaUQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNm5BT0ZrWVNTNzh3S0lfVFlPeWQ5MHMzSGFWWWtlaEhHVl9zUGNYby03amxhcGZlaGtGWno1RlNrS1Yxbkl0RGRXcXAydVZyeERydVhPdjlzQVdWQ0hjMmxUQnNwRV8zR1FacDlVeUhQVWtDd1pub3RGbUhpQjZvSnpmQ2ZacllLeHdFYS0yNHlVaHpnbml3ODcwcVpNemx4RUN3dUs0b3dNTFB5Wjh5c2twUldLUmllcVdISk5CNlM2SF9yVHY0eHcyUko0bncxcnVUVVJDem0temVMNzhzZzg2dFNaVUV2aTN0WS1vMHU2UVcw0gH6AUFVX3lxTE44TE5fQVVoZFp1WnN2dkt0YW5Db3g5ZWMwRWc5Q0tZRnRUcy1Cdko4RmlWVnctT2dUUlhrUHVDOUxkU3NMYzNGYXFJaG45TFBGZ0dDbEFjTU9id1ZsZXNDZE9YYUpOZnc2M2V5YWxjRExiUExQQTh5U3VXcjJUNnNrTDR4azZTS3c0YjdjSWZ6Z0dLZzk4bDNTanZrb0RReHUxUU43VnJlV25SYk52dmxkX0NRU29obDJOSHZRcHA5OWtsakE0SnRDdDZQalF0YnU2Q3A5UW42eV9hS05kYUE0VkUxQlMzUHpVb05nbDA0cWxCRGxnS0luTkE?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -239,27 +218,6 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcUtqNXJKdXdoRnp1Rl8xNU5JY3VyQUdrYldmSDBHdXkwTzlPMFNtZU9GWWU3V3pILTlhUHVqOFFUalRDVHBSZzFmRUJmd2ZhTFRMUmFFZFBJbXA0dlpCeXFYNUM3OUVGNEplTklXc3YyUmsxNTlGTnFQV2NpYzJERkRaWl9DZmZERS1OZ0E1d3UxSHpGaU1FUkhMdkk2US1BanFRRDdqVm5IZ2ZwS2ZJOWwtZU9BbmNib1BfQjEwd3psZUhHWVBoWE1Mby1zcTdGcmc?oc=5"
-    },
-    {
-      "name": "Lip-Bu Tan",
-      "role": "CEO",
-      "org": "Intel",
-      "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Thu, 10 Dec 2026 23:04:00 GMT",
-      "source_name": "Wisevoter",
-      "signal_type": "source-linked headline",
-      "relevance_score": 7,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Lutnick and Intel CEO Tan Urge Judge to Reject Shareholder Challenge to Trump's 10% Intel Stake - Wisevoter",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmIwalNTUXpMenh2b2hBU1praVlycVZ1MDR4VUhEbW1LeEVRS1pGX3hTT3ktaWs1eGM3ZmJMdVFKVkJpWTFSaGMzTVdPckpIWHRjRlFtLUdUNDd0VEhaS3gyV0NFQWpZaGllaDg0R3hSNWwyYlVTT2FMTjRfSF9mTE9FV2VJdE1VYUcyVWdR?oc=5"
     },
     {
       "name": "Arvind Krishna",
@@ -309,20 +267,20 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 03:39:00 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Fri, 11 Dec 2026 13:00:06 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK Invest Buys XE, BEAM, CRSP, KTOS Stocks For A Third Straight Day — Here’s What It Sold - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood Loads Up on CRISPR, Defense Stocks — Again - ARK Innovation ETF (BATS:ARKK) - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYklkMXZ0Tk5OUERDWXlNTFlRaThxT0l0OHRmcmwtWm5VbEt1ZlVHWFN0SGwtTW1TNjdYcEJESmgxZmg1cWtJaFhMX21USkRUY3pjaTg4WnNLSm9YeU5fMHJYWE9fSERpRm9GcERMNlZoZVZtRVg2Sl9XQkIzNHFWUUhMS21RUVlDQmZyczVVMlVNaHlqOG9Z?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUh4Wm9jSE5CY3ZTZ0ttYWliNTJqTHdNWFVJWkQ2TWVOUTJuU01GSmxaRzVuTVUxbkFRUXNuMThOV3hZNUNDLXdZNy1WMHJQUjZRMjRpUGd4TDdzdi1rMzhTeDFwMHFfbmhfVkV1NUtjSHFfU21NbjU3WDZnTDFuUEwwY2JzeWtHaWJXcHdVZUdsWW9CbXNhaTVHOEI0QzdOZFRPNEU4a193SW1iUld6TU95bmFpVnJHc25YRmtuWjg1QQ?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -367,27 +325,6 @@
       "src": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNelFhX3ctUW9kODVOQjZsX2NsUTNSQXlNYWNuS2FhOWJBY3BZVVV2TnNIV2N2MHdHUTljWTNQQlp5OENJUWVDbDhlVWRXbFMwOUUwZ1hWYVFfeks0YzR6Q01tU2ZWTlhoNUVLeWNVRUlxOEc0ek9iTjNjX0xYd0l0Zk1fYTk5N2NIMUhDczc5eEI0UjJYZkk5RnVCOHA1d1JFVm1YYU1yRXFOYUNoako2N2s3ajNWV25YSHBvUVpPTEVOYXJXbGRZQ2hySHZuRm5tVF96NnYzVVBka2lELVNraXcteWpwNjJTY3UzWGduWVJjVXh4TVlYZ0lTZDVnYzhYa0p1dUV6VVFWazVueU41bl9lUlJoNENvUlN5bzljc2o4T2dyR0E?oc=5"
     },
     {
-      "name": "Beth Kindig",
-      "role": "Lead Technology Analyst",
-      "org": "I/O Fund",
-      "cat": "Analyst",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 03:48:00 GMT",
-      "source_name": "TradingView",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Elon Musk And SemiAnalysis See Signs Of Cheaper RAM — Beth Kindig Eyes New Highs For AI Stocks After Chip Rout - TradingView",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeFM3M2M0SkdVRlRvNmRoUjkyNW5LYVROUllXNjZOM0Z4MU50XzBCUE13NG9pUVFWQ0Q0cjA3bEp1WHVwVXcxUVl2Vk12S3BQSVdsY1lOeEQ2N1hJQVNTclFvd3hEVW1hVEgycFJ1cmJtS3ptSDQ4ZEVyNVo1WG1HU2FjNkZEOUtBTERYMEVlbVlfWmRfSVF0cGJIUlRadjFhSDdPRnhKNF9PRklubEdCLXc0Y0tFT21pdzgweDdrVVVUandmNXY2SXpqeXNBQU5rYXFFWnZLZGFPZ3J6d3Z3RXJTekEtdlVaajJydFMtcW02RHhTaEV0QzNLbEE3dw?oc=5"
-    },
-    {
       "name": "Dylan Patel",
       "role": "Chief Analyst",
       "org": "SemiAnalysis",
@@ -408,33 +345,14 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3gybzYtU1Y2UjFoeUJVRFl4dnczcnE4d0pFYXBKMG56S3U1ZEljd2NHUmhJWjh4NmNVNDQzSF9UTVcwVkpyUXBtLXZrQVVBNmhSS2dwaVBsZS1xM0phRmhjZVNBcUsyWHJpVTJzb0k5SnVxeXRhT3lBbGdPVTJxNE1YNjdubWNtQkZuSXUwc3ZwbHdXcXlLaW9wU0VRTHVTWXlTWkJR?oc=5"
-    },
-    {
-      "name": "Morris Chang",
-      "role": "Founder",
-      "org": "TSMC",
-      "cat": "Investor",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 04:59:00 GMT",
-      "source_name": "Taiwan News",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#TSM"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Morris Chang says TSMC operational core will stay in Taiwan - Taiwan News",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSllsU0E0QXlMTFZUOG81YUN1d25iVnRmM3BzM0xlUUZ3OHJ5UFdVUDdSUlN3YmM4VHkxR0tfN3RnNXpQeUVpc2JtQklrMVlIZVQ3ZUpFWks?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 20,
+  "fresh_signal_count": 16,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
