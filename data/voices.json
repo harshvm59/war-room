@@ -1,37 +1,36 @@
 {
-  "updated_at": "2026-12-12T14:25:50.455773+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-13T00:16:59.647511+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
     {
-      "name": "Jensen Huang",
+      "name": "Dario Amodei",
       "role": "CEO",
-      "org": "Nvidia",
-      "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 14:04:45 GMT",
-      "source_name": "CNBC",
-      "signal_type": "source-linked headline",
-      "relevance_score": 13,
+      "org": "Anthropic",
+      "cat": "AI leadership",
+      "date": "2026-12-12",
+      "published": "2026-12-11T20:51:05Z",
       "themes": [
-        "#AI",
-        "#NVDA"
+        "AI company leadership",
+        "public perception of AI",
+        "Anthropic"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says - CNBC",
+          "t": "Source-linked summary (not a direct quote): Amodei publicly criticized a Saturday Night Live portrayal of him, providing a fresh signal on the visibility and public-profile risks facing major AI-company leaders.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHVFWnIwMXVOTEY0OGp4Z3Q5TFVFT2FNZ01WMXlBdlRPaTdBbFRlYzZSY2dLRFJENnExUDRsT2k0NlBJQk5CeFVKMFphWE1GcWZqU2xIcGJuU1JHQnAzcWl4ektGWlZHWHRiOXZmSVB0N2IzbFBBckZTZlpzRTFDMk9kazN1dXlfcE1YUXRheTZEQTlPZUwzVdIBngFBVV95cUxNNTlVVEE5dVVGVWNpUWx4SnVtbjFBLU53Tko0WlVnNG1VdU8zd1oyNm9UOWpnckZSdTBISFBOdEJIeGFvVzh2WjRoZWJqanJ4dWp0Z0FxM1NWb052Nll1ZTBDOVZGYk9wVVVSUkhObnFsYmlUZnBOSHdidWgtSXhvQktENVhTN2RCWVZ3ZG8wZDFRZ0tCMUJWaS1tcGxMZw?oc=5"
+      "src": "https://www.thedailybeast.com/obsessed/tech-billionaire-slams-snl-stars-spot-on-impression-of-him",
+      "signal_type": "source-linked signal"
     },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 17:19:31 GMT",
-      "source_name": "People.com",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 10:53:14 GMT",
+      "source_name": "The Presidency",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -39,42 +38,20 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Andrew Garfield Refuses to Call OpenAI CEO Sam Altman a ‘Villain’ After Playing Him in New Movie (Exclusive) - People.com",
+          "t": "Headline signal (not a direct quote): President Ramaphosa meets with Sam Altman, Chief Executive Officer of OpenAI - The Presidency",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEQ0eF96aFR6NUJoR2FMWGRJYTBGSjNnWHplbnllbF9kUVhWc3ZvdXdVTWlpNGhPRl9tZDNWejFVQnAwSFNKRllyYXJjcWRvWjlhOU1rSmJSVUlpaDFHQXdoaUVrN0RsUkhRbEtCbGc1MjNJd05FdmpVNU1oRkdaYjBWc1R6VUVkemlyajNDVlMzbVZVbi1wRDNxNFpQQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2VIamNPV0lHM2h3bVVXQnNUY2JzME9oWFA4b0pvU3EyN2syVmpORHh6andNbGh4Vi1BYnRnZGdFYmlwREFEMnRXYWZ5TWZodWFNaW12cnFQbzBqdkpMazVYZEtNYTZwNy04d1ZPM0kwN1N5eU9PMVhacDhmbVVzQXdWREVvMmJZQjd1Tk12WEJxNFJKaTF0S0p3Y1hlZUdNdkE?oc=5"
     },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 15:19:08 GMT",
-      "source_name": "Benzinga",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Dan Ives Names 7 AI Stocks That Can Weather the ‘Perfect Storm’ - NVIDIA (NASDAQ:NVDA) - Benzinga",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONFYtdVFlSURtVFlUVjhYRi1hcTlFVTNUZFdHRF9hUDBMRHk3am1DNUk5T19HVzUwV2loYnZoaFVnVE5tcWdSX2JfM0Vhczk3RGJyUFdGRTlIdzlyR3ZvVFZkaGluc1FpUkNyc29ERWxPc2NUV3dPRG1lemctWkQ0OEVlMVhweFJ0SW9TZUE4NTVZWVM5dDRnT3hhMlVfQlBsNjlabHhYYnZiaVNIZUVJZlZXREZrZzVOUVhKT2l6MGY2a1VEWEplb3JQeEtDaVRzRjBodzI4WkF1UVhqYS0yVzlKYzFfRFZRenNETw?oc=5"
-    },
-    {
-      "name": "Satya Nadella",
-      "role": "CEO",
-      "org": "Microsoft",
-      "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 09:10:15 GMT",
-      "source_name": "Windows Latest",
+      "date": "2026-12-12",
+      "published": "Fri, 11 Dec 2026 22:37:12 GMT",
+      "source_name": "Oninvest",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
       "themes": [
@@ -82,55 +59,77 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): \"This doesn't mean that Visual Studio is going anywhere\": Satya Nadella's own engineers insist, days after he said IDEs \"kind of faded away\" because of Claude Code - Windows Latest",
+          "t": "Headline signal (not a direct quote): \"Data Still Rules the Roost\": Dan Ives Doesn't See Nscale's Problems as a Threat to the AI Boom - Oninvest",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOeEVzT1JBZk9WQlloWU1wSFdUTHp3QlU3aEs5N01XWW9GeHMxSXVqRGpsT3FIT1FlZm4yTFpWWXdhTUVNMGhQUEdFVHJzTm0zVlRTUEZORi10am9ZR3pGbnNlXzNuVUdBa2ItM1pOU2hidXB3R3BHNGMtY1dJUUltREpRalZCenFoc182LTNJdDJmQ0pocWNuR3RpTURiS3JoMU5pa3ByVVM5aHl4ZDVVRmxPc0NsVHV3VE41c2lXR01PWmxWVWJ2ZWU0Qk9XMzRDYi1nSlJ3Z2dVTDZxSEloeXl0UkZVbXlfWDFxM01ySURTV2dNOHl4emxYUFp2REJGRnlucWhVWndoclVFd1htWEVxNHBQMHR6TEdBSWFPX0w5aEU?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnVIT2w3TUlLMmticVppd2N4akhnOTdQb0lGTVlPem91WWQyTEM0ZmhtLUdqOXpCeHN0Ti1LSGNwWWdBN2VRTzFEZ1ZaZEpHZ2RJX0F4Y0kwa0lGdGNWbzRpbTZFcEExMTBZOUFDM3JVaWY0S1dMRXBUdWNIRV9yX1ROWDZZN3pJdHdHUXFfME1ZQ3ZHUFpKVExvMHJVRnNsNWRjbWVUSWhoZHpRdjhpcXRwdEVCc2UycDRod0g0MDRuQQ?oc=5"
     },
     {
-      "name": "Chamath Palihapitiya",
-      "role": "Investor",
-      "org": "Social Capital",
-      "cat": "Investor",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 09:52:25 GMT",
-      "source_name": "NDTV Profit",
+      "name": "Satya Nadella",
+      "role": "CEO",
+      "org": "Microsoft",
+      "cat": "CEO",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 09:25:26 GMT",
+      "source_name": "Windows Latest",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 15,
       "themes": [
         "#AI",
-        "#BE"
+        "#MSFT"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Sports Betting Boom Could Be Diverting Money From Stock Market Investing, Says Chamath Palihapitiya - NDTV Profit",
+          "t": "Headline signal (not a direct quote): \"As long as they never get powerful enough to compete\": Satya Nadella's ex-adviser says that's Microsoft's real intention for open AI models, 25 years after Ballmer called Linux a cancer - Windows Latest",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcGoxQzcyZS0xZlVIRHZubGlmcHdPZDVBMFR2V0JYOFZxUmx3MTFQb1hjZlhKQmRlekdFY3JpcXdZOTdKamRqU0MtbXprR0JtZzN6VlBUXzVxRHdiRHd1WVVTcE9mSGF5M3F3akMwVzJuTGFjVkFHYVVBQTZOWDJFM0xTNF96TUZXVE1FaWhwUzd2RjVMSlZGZGpCbnZoZW5hTGRScHhHSkd4eTBLakpWdUNNTDEtTXZXa0U3Y3AwcGxReVNxZUN6eHRQZDl1NzZad3lESmJxMEJjSkE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxONFMtVnZXUzFuaERQVnNlRzRGRDQwVEJKQS04SDBXd2ZfUTZKMjNpT3prRkdMZFF6OGt1YlY5Xzh5Mi1zRFJoS3BRazFNLXViQm1mTWJyNDhOR1pKeGJUbzdLRXFVc2dKQU9Ob1FleGlkSFJHc1FTWThCVFRtUmdDS1Z6R1N2ZUdxeXBYaGNRUmxrRmtqX1hZWVBUY01SRFBzajhiNGFlWUQxbldtcUllNkxnSFpPSG54eS1ZMjZSMFJoeHE1N1JOQ2IzUzk5a1FLNlk1dXJVQmRlYTBqNnVxZzdQdDE4cm5WSU1RTmZmRHlMQ2hFeHdFUDRfMjRYdFEwVVFCWDdCX0VSc2FHLXpBRDg0TUt0ZXVOd3RPTHVzR1I1N0oycVRJY2xENkxMdFBOVlZaR29aS2FTV21KZHNhY2hKMA?oc=5"
+    },
+    {
+      "name": "Lisa Su",
+      "role": "CEO",
+      "org": "AMD",
+      "cat": "CEO",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 17:29:19 GMT",
+      "source_name": "Digg",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI",
+        "#AMD"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Lisa Su says AMD scored two honors at the GSA Awards - Digg",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3VkJJM3JULWhKb3Nnc1RPYWdjajJkd0RUT0lucGhWSU9fVDBQdVEtOV9feUdMWjZTVlRJZGN4UEFkMjY4?oc=5"
     },
     {
       "name": "Alex Karp",
       "role": "CEO",
       "org": "Palantir",
       "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 09:31:56 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 17:06:11 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
-        "#BE"
+        "#PLTR"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Palantir Has “the Best Financials” of Any Company in the Market, Says CEO Alex Karp. Is He Right? - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZlktZzB1ZEI0elV3Qlg2WHpUSXZQcmpMMTVYVGhxeTF4aFNNWU5pLUxRT3dISnBsZWJCWHVmZmFBNDVJM2E0d1VnaXZHTnlsRTRFQmlKdXdzTWF4clFTUWVUVkJEV0hSdzgyMzBVYUdURVpzb0YyYlNjbFJGamczSXI4bTRLWF82ZFdiZ21VQk9FNnhqeVBUR0JncFc5bVRTbGRZY1l4RjRUZ3NPSVprUHF3cWgxekF0NXp4d3J1S0poU1RJcWlVVHJQOEl1RmFUdXpfcVJNUG40dVo0ZFFpMEE4aw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT2ZrN1Ntcm80Tk5ha0lOM3pCaUYzME84b21sVDVMR3NKRXBybHNPc21nTEM1VWw0RkRJZXFMRFVpWDRZbkJYLUZOeE03UGN5cVZMOWlKUVplZWkxOU85NFVNVkh2OUJraE00d2J2ejhDUi0xTzNjMFNmdXF6Yi14MVVvTEc5T052aDBrcl9DQWQxb0RJdFF0RC0wWXJzRF9pZndvLTZGZFJidHdnU3NhdTVad3Bhbzk2Rnc?oc=5"
     },
     {
       "name": "Elon Musk",
@@ -181,21 +180,22 @@
       "role": "CEO",
       "org": "Alphabet",
       "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 10:40:59 GMT",
-      "source_name": "finance.biggo.com",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 12:30:00 GMT",
+      "source_name": "TradingView",
       "signal_type": "source-linked headline",
-      "relevance_score": 9,
+      "relevance_score": 12,
       "themes": [
-        "#AI"
+        "#AI",
+        "#TSLA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Sundar Pichai AI brief - finance.biggo.com",
+          "t": "Headline signal (not a direct quote): Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - TradingView",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ad0J5dHRGYnR2SWViY2dTVlNMelR5NDNvRnNEbGpxRHBvODdVOUkyYWxYNE1IakJVZDloLUZzRERvQWF3cE1MRVFEOEVWZ1NlUTI5X0ZfeVI5eGJVeUZIQlhuX1JPdDRVMEE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZFI3VzlONGt5ZFlpYkNLeWRnZV8zeDRvOHVaVVBZSzB5MzNKUHJHVGdMVHlHY1JhTEJDMmxSY3B4clVfakZIc0JkejBCa2VnQXFvdHdZU05ZbG5FRE1jaF9fVlVoU0duN2VKTl9Ea284ekZib2pRME5ibGVnN1ROcmVqaEkzbzlUNFdsSXR3SEs1dERmVndOdklkbVBGUThURDVQT05Bc2lYeU9uSmRzLVk3RjdBX3JYMWp2NV83aEVHM1NrTFowZWxGVGdJQ0J3enlkZ0VXYmxBZzJtZWlWU3F3aDQxeURoWU5TR2FVYk5BVlFvbEFLcjUtWlI3QndLcG5ELVFaWWRRbG1jMjh4dQ?oc=5"
     },
     {
       "name": "Hock Tan",
@@ -203,136 +203,111 @@
       "org": "Broadcom",
       "cat": "CEO",
       "date": "2026-12-12",
-      "published": "Fri, 11 Dec 2026 19:25:05 GMT",
-      "source_name": "Barchart.com",
+      "published": "Sat, 12 Dec 2026 12:30:05 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
-        "#AVGO"
+        "#BE"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): AVGO Stock Rose After Broadcom’s Blowout Quarter. Here’s What Hock Tan Revealed About Anthropic. - Barchart.com",
+          "t": "Headline signal (not a direct quote): Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…' - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcUtqNXJKdXdoRnp1Rl8xNU5JY3VyQUdrYldmSDBHdXkwTzlPMFNtZU9GWWU3V3pILTlhUHVqOFFUalRDVHBSZzFmRUJmd2ZhTFRMUmFFZFBJbXA0dlpCeXFYNUM3OUVGNEplTklXc3YyUmsxNTlGTnFQV2NpYzJERkRaWl9DZmZERS1OZ0E1d3UxSHpGaU1FUkhMdkk2US1BanFRRDdqVm5IZ2ZwS2ZJOWwtZU9BbmNib1BfQjEwd3psZUhHWVBoWE1Mby1zcTdGcmc?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUx5MzJqM1VrNUpnOENFWTN0Vm10anRxTkxWcHdpVExmMENMMzljeU9OTG1WNHRVNmF3VktYaHBFY0VXaU5oQkZ5MDh3M2RyRkxQbHFQYTVuZ0dlcVJGVENmNzZydmdvVEVPcmxsNDlmNGJzWkpyUUJJbnVUNTBlcmR0UUszbDR2Rm1hQXN3ZmlTQnBmQVBCdGZsZjNOQQ?oc=5"
     },
     {
       "name": "Arvind Krishna",
       "role": "CEO",
       "org": "IBM",
       "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 15:02:44 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-12",
+      "published": "Fri, 11 Dec 2026 22:37:34 GMT",
+      "source_name": "MLQ.ai",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 7,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): ‘Now People Care,’ Says IBM CEO Arvind Krishna of Quantum-Proof Encryption. IBM Stock Has Jumped 14% in a Month as Citi Lifts Its Target to $345 - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): IBM's Krishna reportedly vetoed HashiCorp outage updates for 52 hours - MLQ.ai",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGJERTNEQ18tbGVTOWQ5TGhxWUxobVZnMi1PNXkydHZfVkNlYWhaQ2JwNkhjQTNheTdEZW9FcTNCQk9tMVhfQVBJYW5SeHpPaUIxQjlsaG9vRXNObEw5dTFQRlVCT09aOFhMLTZPXzl1V0pCanNCOGt1Snhyd0huLWxzanQ5ZmdacFB3cnVYZkw3UQ?oc=5"
-    },
-    {
-      "name": "Larry Ellison",
-      "role": "Chairman and CTO",
-      "org": "Oracle",
-      "cat": "CEO",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 14:13:07 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 14,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): ‘We Knew There Were Problems,’ Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSzV6cm9TN21sZGptNWhDZjAwM1pZZVNoQlNLanVZUk5WS3NsUkN5LVhEaXRPRzI1ZzU5SjFJamFhLUhDQ2tWMS1PbnVMQ0pMZ0x0b3NYSko0Y3VuLVFCNVFMS2k0MGxKdnBaQzlyWHlXdzBpT0lJVzFVbjlub1BCZGY3NDhFd25HakJsQ0hHd1BEZ0dH?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDlfa1Q4b0VJcXR3ZVhRSkdTbWVkMW96YjF4bWlHeUg5ZVdhTVJsUk5LMVlQaXJmN1AxUGVGYkstRXhwV2JNX3VvaGlnbjlqbXBBWWlNME5DbTFzSkdNY3BLUXhILUduSW9RdVVwbG10blMyUTNqbGVyWmFMcjc0Rk9FQ2FkMzJ0YzdPZ3JLMzA1cDRYcEZTS25rRXZQSVNpQ0l6Z0lGcGRBbFVTYmdv?oc=5"
     },
     {
       "name": "Cathie Wood",
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 13:22:00 GMT",
-      "source_name": "24/7 Wall St.",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 01:20:45 GMT",
+      "source_name": "Investing.com",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood Sells Nvidia and Palantir, Keeps Buying Kratos, a Drone Stock Down 75% - 24/7 Wall St.",
+          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK buys X-Energy stock, sells Shopify - Investing.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzRwUDF2YnhNWkhCX3BiQzJINFNwdUVZQjhrXzA4YTljUlBIbjlYXzBVWUZmS1dDR1FjbGpEcE1ySkRWQXl5TlhGbFZ1bWxpNm40clh5TnEyOTZXVjdZb0dUMlFkdnBkTVpnR1VCeEd0Wi16OHE5bWRYLWs3VlZuTVRYSWp5czhLUXdKbVlJNkV2OF93N2ZETzd4cU5CdEhoY085b0t1WWdWb1FSc0ZmMDBLMlEyUmtsSmhHSjB2UW0?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT1F4T1ZfSGJraGY1NmJ6SUlZUGdHbDBrM2dIa2NOYU9qMHhrd3JRTEhrN05iZmdmenUzMkhTWjhKZzBublVTbHpuTVh2Z3QtaXBhcGp2UWplWEJBaXRPX01Gcmd5YV9FOFFkVi14X1RFb21Yd0hRTjNIcFlIaHhKaGl1c3RidTdjUEl1aFNVZ21YaUdkb3A5MlhNRUNtRUVpLTVXdk9TY0pMdw?oc=5"
     },
     {
       "name": "Jim Cramer",
       "role": "Host",
       "org": "CNBC",
       "cat": "Analyst",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 14:01:50 GMT",
-      "source_name": "CNBC",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 13:03:00 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 11,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer's top 10 things to watch in the stock market Friday - CNBC",
+          "t": "Headline signal (not a direct quote): Jim Cramer makes bold claim about Warren Buffett's favorite - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVUzeWN6NHRoR2o0RE4xYjZrM3hrMlU0OTk1Z2hPYW80OWwtUVJubXhNZ01mNHEzMl9aY3RjY203R0pfeGpzYkxpbGNVaWxyYllyZEdhd0RNRlZlWlcwUy1ELXBrU19iMjJDdkdpSm5STnd1a1Bqbng2V2d3OHJpcEpFNVVjVnZaMUxZbXlBN0daeW1ycXF0NzJLQnZTcEMwbHZCTDBoRHFzSndKc1dRYmZR?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb3JzdkJ5ZV9kM05LcjVzc1BUTU1XQm5pQ0NKSEE0MTVtNnhuY1cxTzh6NHc4dXBqOFhPeG1nc2ZhSWc5UHl0NWp0akJNc05ZZGFKam45dFZMaVVMRGY2d2tmVEZjRFdvNWNiNDNnOWkyWlpjRWtxdW1CY2FXeUlaR1JQTnhZWm5oVDNmelFiMnhFeV9rOHdF?oc=5"
     },
     {
       "name": "Dylan Patel",
       "role": "Chief Analyst",
       "org": "SemiAnalysis",
       "cat": "Analyst",
-      "date": "2026-12-11",
-      "published": "Fri, 11 Dec 2026 15:51:37 GMT",
+      "date": "2026-12-12",
+      "published": "Sat, 12 Dec 2026 11:22:41 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 9,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#GOOGL"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dylan Patel’s SemiAnalysis Reportedly Cut Its 2028 AI Power Forecast to “38 Gigawatts.” So Where Does That Leave Nvidia? - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3gybzYtU1Y2UjFoeUJVRFl4dnczcnE4d0pFYXBKMG56S3U1ZEljd2NHUmhJWjh4NmNVNDQzSF9UTVcwVkpyUXBtLXZrQVVBNmhSS2dwaVBsZS1xM0phRmhjZVNBcUsyWHJpVTJzb0k5SnVxeXRhT3lBbGdPVTJxNE1YNjdubWNtQkZuSXUwc3ZwbHdXcXlLaW9wU0VRTHVTWXlTWkJR?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmgwbS1oRWhKeXEwcDgta05NUGJ3OXhkSWVVdThKV1BpVkhhaWlEMDRjUDlhbXY5eF9mR0NhVi1sU0xGbGRSVDk1YVdKRlN1X3B3RWZ0ZjVRUWJrT19jMG5UdlJHUHduVGtXMTZDWU91UGNTMDJPbklSXzQwNUpIcWZJeFdzazJoSzlVbTRpUlFLSnVmd0RwQjVSM1V5UzRTcVE?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
