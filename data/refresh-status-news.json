@@ -1,14 +1,17 @@
 {
   "feed": "news",
-  "status": "ok",
-  "last_attempt_at": "2026-12-13T00:16:40.085153+05:30",
-  "last_success_at": "2026-12-13T00:16:59.647229+05:30",
-  "error": null,
-  "source": "openai+web_search; openai+web_search+30-leader-monitor",
+  "status": "degraded",
+  "last_attempt_at": "2026-12-13T23:46:11.145506+05:30",
+  "last_success_at": "2026-12-13T23:46:13.021900+05:30",
+  "error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  },
+  "source": "google-news-rss-fallback; google-news-rss-fallback+30-leader-monitor",
   "outputs": [
     "news.json",
     "youtube.json",
     "voices.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/49012024698"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/49145691754"
 }
