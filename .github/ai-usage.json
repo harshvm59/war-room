@@ -4667,6 +4667,16 @@
             "web_search_calls": 2
           }
         },
+        "2026-12-14:framework": {
+          "billing_status": "provisional_estimate",
+          "error_code": null,
+          "estimated_usd": 0.25,
+          "id": "3ab084d22a1c4c6db3a762ed490d953a",
+          "model": "gpt-5.6-luna",
+          "reserved_at": "2026-12-14T15:33:46.204173+05:30",
+          "status": "reserved",
+          "usage": null
+        },
         "2026-12-14:tradingagents": {
           "billing_status": "unknown_charge_provisional_hold",
           "error_code": "conservative_run_allowance",
@@ -4679,8 +4689,8 @@
           "usage": null
         }
       },
-      "estimated_usd": 3.17762449,
-      "unreconciled_attempts": 3,
+      "estimated_usd": 3.42762449,
+      "unreconciled_attempts": 4,
       "usage_totals": {
         "cached_input_tokens": 17552,
         "input_tokens": 675121,
