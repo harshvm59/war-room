@@ -1,28 +1,49 @@
 {
-  "updated_at": "2026-12-15T18:57:09.378663+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-16T05:10:51.949626+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
+    {
+      "name": "Dan Ives",
+      "role": "Analyst",
+      "org": "Wedbush",
+      "cat": "AI stocks",
+      "date": "2026-12-16",
+      "published": "2026-12-15T17:30:00-05:00",
+      "themes": [
+        "AI-stock volatility",
+        "Nvidia leadership uncertainty",
+        "AI investment outlook"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Ives characterized the AI-stock sell-off as a severe but potentially temporary market disruption and said stronger companies could emerge with greater relative strength; he also identified a leadership question surrounding Nvidia as a key event to watch.",
+          "k": true
+        }
+      ],
+      "src": "https://finance.yahoo.com/markets/stocks/articles/ai-stocks-hit-perfect-storm-173006028.html",
+      "signal_type": "source-linked signal"
+    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 04:29:00 GMT",
-      "source_name": "CNBC",
+      "published": "Tue, 15 Dec 2026 18:19:00 GMT",
+      "source_name": "Barron's",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 12,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia shares erase all gains since Jensen Huang returned as CEO - CNBC",
+          "t": "Headline signal (not a direct quote): Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. - Barron's",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -30,8 +51,8 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2026-12-15",
-      "published": "Mon, 14 Dec 2026 22:15:09 GMT",
-      "source_name": "Gizmodo",
+      "published": "Tue, 15 Dec 2026 15:57:23 GMT",
+      "source_name": "Futurism",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -39,54 +60,33 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Sam Altman Thinks OpenAI Just Had Its iPhone Moment - Gizmodo",
+          "t": "Headline signal (not a direct quote): Sam Altman Says OpenAI Just Released the Equivalent of Apple’s iPhone - Futurism",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEFhYzlPbzVXVm1ZVVplR2RZeFlXNlo5ZFVUZFhhWHN3Sk9jZ2dicnhaYnFkRHBFUUFXc1VmMUZvQ3FYN2RHWE5adlMxVENpSVN2UjNJaDNuVnZJYWduWnZ3WHY5TW4xN0puVlBCcTd1d0ZQM0x5RzFsLUN6X2I0UGVIZHFWTWI5Z0E?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXUxcFFHUzg3THJBbUEzQmFVRXhSLWxnZlZNN29LOXhobGlJSGVmOUt2ZE9wMUVkVnJydExOZVFuV0ZwZGkwemdOOVpmZUhoN3pyb3ZPaDc3ZXlma0dCdFN5MEMxUEJpQXdBdlNfdlRvUTJvb181RURTSElSQzZqOTdUWEN4NlZxWURnVU40VHdYUFk?oc=5"
     },
     {
-      "name": "Dan Ives",
-      "role": "Senior Analyst",
-      "org": "Wedbush",
-      "cat": "Analyst",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 02:11:00 GMT",
-      "source_name": "Yahoo Finance",
+      "name": "Lisa Su",
+      "role": "CEO",
+      "org": "AMD",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Tue, 15 Dec 2026 21:02:03 GMT",
+      "source_name": "Wccftech",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 11,
       "themes": [
         "#AI",
-        "#PLTR"
+        "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Says Palantir’s AI Play Is About 'Giving Customers The Use Cases'— 'Karp’s Been That Sort Of Flashlight In A Dark Tunnel’ - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): NVIDIA CEO Jensen To Attend CES 2027 As “Featured Guest”, Attends Trump’s Mar-a-Lago Dinner For G20 Leaders Alongside AMD’s Lisa Su, Elon Musk, Apple’s Tim Cook & Intel’s Lip Bu Tan - Wccftech",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVUt2cDFJQUJlNFc1NU5lbEVaNE5sSUo4WXFGQlJMRThmNVZKMVpUNzNGdUYzcG11WjJQcmNSRzZVcndYWXJNODFBMWhRVl9tV3lQNkdGZGtVX1lOUmFEd2FoTjZ4TlZzWTk5cDhmWmZVanVwa0lBX3NsSzdwUy1tQTVZdDVaY2laS2dqckpXbTVFaVE?oc=5"
-    },
-    {
-      "name": "Satya Nadella",
-      "role": "CEO",
-      "org": "Microsoft",
-      "cat": "CEO",
-      "date": "2026-12-14",
-      "published": "Mon, 14 Dec 2026 16:00:00 GMT",
-      "source_name": "Cloud Wars",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Oracle EVP Calls Out Satya Nadella for Being Late to \"Outcomes\" Party - Cloud Wars",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNHRtdFBkTnRCalZXT0FiNXc3U3dLbGpWUncxaGI2ZXFXekp1S2NUNGZnQXNDbGhKNl9yVUU5dGY4TjdQX1ZjNG9WQnRIZ3RxOW92SVdtcnNjRndqZ0g2TkhseFprSnM2Ymp1UFNDdHJWcXFSb09EbW1yc1QwX1lteF94eGVBMnVLazRFMWdRX3dJT2lpd0JCU0hTR2RwcWhWOHdmbDRyWGJDakFZeEwyQmtR?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVROaXdsV0IxcS12RVJ6UVBVTmttQ0VwVjRmYzNZdndhNXo1d3B5UzNDcktEZlZLdHdBZGtmYlFiXzQtbXJnSXg0TXZSYXRscHdKUXZJcVpVNXBvTTJoalc4Nllwd09HOFcxaVRWUGwtVUxhN0dDTVQtWDJ4a01jTTd4aTZfeEZmRWJPUFo2eWlDY3B3NDNibk5xRDdCLVBDMXpvbTRR0gGrAUFVX3lxTE1iSlJfMF9laUxzLUhpQjJqSnZKS1l0QVh1UW9OUFBZSC1UMTNISGdRZEZzdnNyWnR6YTg3c29jOWZBQ04yUlUtbW5BeUJkUi1XMlBzLTd0RElfTWF4bXkyanhvUHNKTHJ4b2VGdzExdmRMSUJJdmMzZWs0Y2duUl9lZUg0eGZkSUl4RlZJSDNpTG9xYXdtQ05VdjFyOG9hdVI5LTFHbTNiMzhPaw?oc=5"
     },
     {
       "name": "Chamath Palihapitiya",
@@ -114,44 +114,22 @@
       "role": "CEO",
       "org": "Palantir",
       "cat": "CEO",
-      "date": "2026-12-14",
-      "published": "Mon, 14 Dec 2026 16:22:46 GMT",
-      "source_name": "Unofficial Networks",
+      "date": "2026-12-15",
+      "published": "Tue, 15 Dec 2026 16:30:05 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#PLTR"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Billionaire Palantir CEO Alex Karp Skips the Office, Sends Holiday Greeting on Nordic Skis - Unofficial Networks",
+          "t": "Headline signal (not a direct quote): Palantir CEO Alex Karp Calls Anthropic’s Dario Amodei ‘Absolute Titan’, But Warns Against One AI Giant Ruling Them All - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMndFZnRSWkJzMXY2TU1NV2JIQm42ZDl0NzFJaEdOQ0puLXI1TXpHZjdqb3h6VzI5bTYxTXpJMTVqcTZ6YTd2STI2TEprTFRtQi1wT19KcC1pbjlGbk5LWU1LdzVLVV9MMWtXbWFxT3NfRThNcUxwVHZ0d19LWTBFelBDQ0Rpb0V1NTIwelZabmozYTQ?oc=5"
-    },
-    {
-      "name": "Elon Musk",
-      "role": "CEO",
-      "org": "Tesla / xAI / SpaceX",
-      "cat": "CEO",
-      "date": "2026-12-14",
-      "published": "Mon, 14 Dec 2026 14:28:00 GMT",
-      "source_name": "Electrek",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#TSLA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead - Electrek",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ERjdxay1rdm82aTFnNk5HOTJQaDhUc1hGcnVvSlcxQVlJcUZGSHlFN0t4TDhsSjN0ZUJfTk5mcklIT2pQNE9oODBiUFBlb1JrakNYaDE3Wkk0UDNUZjllaU9QanpjcldKRWhFRW5KUGlzQUJLZG1QYjgxQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmpQLW51aW5vMGI5QWxpMkstYndLSGpiVkJIZkxwZnhSc1VUQ19nRC1OWEFLS2NSYVhITGlaMlJaVFRUbmF5dXRlcmtaYTRUNlozbVFwclZfdXViNGJ4QmtoODFNV3JDeU9jaTZOOTA3dktvMUViSkdZVmtfRm1oaTNjN19TQnNfZ3k5VUtYbkNISmJVRFNN?oc=5"
     },
     {
       "name": "Mark Zuckerberg",
@@ -159,8 +137,8 @@
       "org": "Meta",
       "cat": "CEO",
       "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 02:32:20 GMT",
-      "source_name": "Inc.com",
+      "published": "Tue, 15 Dec 2026 09:21:39 GMT",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
       "themes": [
@@ -168,11 +146,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dario Amodei Just Took a Shot at Jensen Huang and Mark Zuckerberg Over AI - Inc.com",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg takes the stand in landmark trial over social media addiction claims - ABC News - Breaking News, Latest News and Videos",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHJtQ3pPT1BDWVdBT1ZyMW5ZRDlKYWJRZ0FHY0h3bWtKX0FvOWJVLVczTUladEY0cjFqUUlEU0ZkMDRlbjVNODJZalJHS2R6RXVkb0NwdzlxNUw5RDBmWXA1TmdUU3JDZ09fWEl2LWl1cl9MNmlZUGtpbjdjVUFqeGtRUXFBQ1Q3Z3pfcjU5RGJyMjFPemVjeF84cEZfOXQyUjdfOGNUZ0lYLUdLanBIYVEyVQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHJqSFFmSGJ4czU0ckFIX0stdWRneWNTQjIzdnBBMEVHRVYyb21ZczRZVmhXc0phSm05UmZzNGk0OE5nYXpTRnV0bTlYRmw1TXlsV2JfejN2bXNIQXNWQkdvWkRMVUFHSWRwLWlxM0xYVm4xb3ZHTUFtanRCYUxHdUh3bHp0Sk5xcjFnTkpPZV9xUktRY0dGZ3pTQU50d2NXQUlR0gGoAUFVX3lxTE1WQlBSbU9seVk5VG4xT1drTU5wVjk0SnIxSlQtbFV2bGNIbm9WWWhpMVBzNmlnZWZWaVNHdElOb3laWDFGWFA4VmtNQ2RUTlR1b1AyMnUzS3piRlNNTy1RQk5hZG5CZGxnSUFuRDUxSEtTT2VWMTdHcnRHX3E3MkdrLWZNcjNtZlNfOV94eEhLcmIwbHpBR2VxWThjWFZiX3k3bVFYd0NhNw?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -180,7 +158,7 @@
       "org": "Alphabet",
       "cat": "CEO",
       "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 11:26:23 GMT",
+      "published": "Tue, 15 Dec 2026 17:17:53 GMT",
       "source_name": "Whispers in the Corridors",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
@@ -224,8 +202,8 @@
       "org": "Oracle",
       "cat": "CEO",
       "date": "2026-12-15",
-      "published": "Mon, 14 Dec 2026 21:42:54 GMT",
-      "source_name": "Decatur Tribune",
+      "published": "Tue, 15 Dec 2026 17:12:31 GMT",
+      "source_name": "Forbes",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -233,11 +211,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): CYMI: Budzinski Presses Larry Ellison on Oracle VA Health Record Failures and $17.5 Billion Cost Increase - Decatur Tribune",
+          "t": "Headline signal (not a direct quote): Billionaire Larry Ellison Back In Top 10 Richest As Oracle Rallies Post-Earnings - Forbes",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUWx0Nm9rQ1F6UmRXUl9YQ3hkdXhGYk9wNlV6Z2NXdVZaNm9ucXNCOERUWGVHUURzREIyUDJCNkc2dHF6N0JXNTFlYnFlX3JPUjJRNVNHc2VzRTd0T2J2MjVEVmZmQWFHUFl1Ny02UUFMTzlQaFRxQzF1WWhWTEEzdDVXSWZnQTdKQVhiVXYyZ19OSE96ZTlMN055Y0J5eXVUeWs3OW1OcUJ6dDd6eHNLZ1pMWTZQak1waGRMdENwcHJPcGV0Q1BxeUN0UGJYbmZYeGJlbUNtbVlfM1RsR21j?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWFRLTBTUkhnZVEyNDBOSWNzSWtDQklVbVh6Z1VkQ0QyZm5TR25hVUJ2bUFYWEJqZ1pPTEJEMUtBSzZOWVlpWXJDaTNEZGRUMEU2aTcwT0ZPVFRBX3BlYzBwR2N2SG02bjVXbWdnVGFENVltN1hoVjFIbzVDU0ZOSE1yUWVxSWJENVluR0htdTBnemR3Rzg2M0xhMXJmcjZsQ0EzRVJKeWlwN1VuaHlzNENjN3lldi1qTkZhQndMZTBiVjJKWEhFZWVjWXhyNGlUM3A0?oc=5"
     },
     {
       "name": "Cathie Wood",
@@ -245,8 +223,8 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 03:25:00 GMT",
-      "source_name": "TradingView",
+      "published": "Tue, 15 Dec 2026 02:40:51 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -255,11 +233,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company - TradingView",
+          "t": "Headline signal (not a direct quote): Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Anoth - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdUhLUUVjSmtaNU5CUTNFczVtVzZTM0dLeXlfZ19qNlZmRXJWZVM2aG9IOEdNYk45Y2UyTlFVX1BZMDEzcENub1FTVkZnQjRPQkxISmUxb282OXNUY2Y2b0FuWVcteXFycVkwY2ttQ2ZwZUlvYlMyNFVDT2JmckQxQnhoZVR1Y3hOX3FNSzNFSXV2WVVHRWlzUUo5UFpiTUY0ekt3a0xYMEI1eEhDeTRKSUdhWk1YMmtFeDN5QlZiQ3I2VFZUVmhqLUVaTjI3VXBZSTcyQ3RxVHA4YVdnaE9RSkRxWjNWdUw5NFI5Y3prMTlvUQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdXN1dWlicDZGSEJIVG5kRkpOZ1FPSDh4Y09VaGd4VzVrTGdaZF9lZVlwVEhZaUU2ZFJnakNSNGZrMGlseHM1ZUZtZmt1TmZrTm95NDhBNVNLSjFwNFlkWjBaWUlUVlpYTHFtN3BWeDZ6dXMyNWtSWVBEYmswQ1F3SUIzYUthZFUtMnBPTFVEcThMMmtTNG5uOEFyU29ET3VncHQtQWs5LVRlcG5Zb01CN3lZR3pCcHM?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -267,7 +245,29 @@
       "org": "CNBC",
       "cat": "Analyst",
       "date": "2026-12-15",
-      "published": "Mon, 14 Dec 2026 23:41:07 GMT",
+      "published": "Tue, 15 Dec 2026 16:49:18 GMT",
+      "source_name": "CNBC",
+      "signal_type": "source-linked headline",
+      "relevance_score": 17,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low - CNBC",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5"
+    },
+    {
+      "name": "Gene Munster",
+      "role": "Managing Partner",
+      "org": "Deepwater Asset Management",
+      "cat": "Investor",
+      "date": "2026-12-16",
+      "published": "Tue, 15 Dec 2026 23:07:26 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -276,41 +276,37 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks - CNBC",
+          "t": "Headline signal (not a direct quote): AI trade sell-off looks overdone, says Deepwater's Gene Munster - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjJRcC16MS15RjFrTUM1UXpheF8zeVVWYktMakx5cGJEYXI4N3lGV1NqRi15aHhlVXBEVWM1dWRQa3ZFR1dBUTB3V3dCZ2wzNERPa05fN1ppR2hUMlY0Y2xhZTJtWm1mMEJ1SmE0ZXB3QVVPU2hEbW0xZWJfRjJZZERxSFcxMjJoS3h5QUg3cHNlWTlWRHQyLXZsMjdSVUY2ZGVrTUVSUmTSAa4BQVVfeXFMTjg2c2cxUUtMOU5FMHZtaHl2eHdQQnpUV2VENmtQTU9xanhBaEJ5cXZzdm9xa2RHeUhUZldhV1VQUEJxTXo0aExrQjlDOV9FeXNkT29nX3BPUlk0aUVVa0ZPS2hQR2JvMXZ4clhvUjFfMkRvbjA2ZlpRVHVpVFh2YVJWZ0psVFZsSmhIRWVGZGZsT253aXFyeDJfQ1BXakFsTTcwclJoRXc5R0hwUjZn?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTm9YcWEzRE1vcklFNjg4dzlMZG9mRk90SWZBbFE3N0FsaHlobktmTmMzbjhvMXFRQUMzRkc5WXNrbVA0UlpwbXphbHB6X3dPajlyaE9aX0dLVGhEOEttNDhNa25xb0IxSXB0eWZuNnlnZGJ1aXVmSDVPMmcwZzhfaXV6aS0tUW1NZDB1eTAzR0tmcjA0bktGNVI5V0hzNXExWFhaTVRLNA?oc=5"
     },
     {
-      "name": "Gene Munster",
-      "role": "Managing Partner",
-      "org": "Deepwater Asset Management",
-      "cat": "Investor",
-      "date": "2026-12-14",
-      "published": "Mon, 14 Dec 2026 17:04:07 GMT",
-      "source_name": "BigGo Finance",
+      "name": "Patrick Moorhead",
+      "role": "CEO and Chief Analyst",
+      "org": "Moor Insights and Strategy",
+      "cat": "Analyst",
+      "date": "2026-12-15",
+      "published": "Tue, 15 Dec 2026 16:34:28 GMT",
+      "source_name": "CNBC",
       "signal_type": "source-linked headline",
-      "relevance_score": 7,
+      "relevance_score": 14,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Ives Sees Nvidia's China Exposure Capped at 20% of Revenue as Munster Says AI Trade Stuck in 'Penalty Box' - BigGo Finance",
+          "t": "Headline signal (not a direct quote): Moor Insights' Patrick Moorhead on Oracle earnings: The pressure is still on for cash - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJbFpGT0U5b3Z4d1hVeWplLWVIUWZ1QnNTTkhoV3BqeXNwdzJtYk5WOVlpcnl6RzR0eXYxc3BZWUZkd1hDSGI1eEtKa2pZY2R3c1o4eFZSR09CNHlMaUJtSWlZT0cwcVdQWFBWU1BfNmxQR1p5dWc?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWVxVmlWUFJ1YmJ4M3VJRndMd0pTUGRuTzdxOHg0UmZ0Unc5X1gtcHNiRmlvb3U3YUYxT2lvZTRPb0xkMFBHTjZscXVyaHRwX0IwZDVCWjdoTEd4TVlya2VkbnFzaVd1bVpUVDRDTjRHWlotNF9qdHVITFZEal9TNnFzdHZ1ejk1ZlVuSEFxak9PeFNXVVhKQ0hKQndQcWZPS3V0RHRJemxxd2JDTnV0YjhWeHdNYUI1elFDTVM0M2lvR3dl?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
   "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
