@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:38:10.682859+05:30",
+  "updated_at": "2026-12-16T20:15:00.817295+05:30",
   "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
     {
@@ -8,21 +8,43 @@
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 01:14:00 GMT",
-      "source_name": "CNBC",
+      "published": "Wed, 16 Dec 2026 14:02:00 GMT",
+      "source_name": "The Guardian",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang - CNBC",
+          "t": "Headline signal (not a direct quote): Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ - The Guardian",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTElmd19RRWx6eHZTYV9BdzczT2hweEtUS0tEYUdjOE9IRXBGeHFoOGlRMWpJVGFqUXRKTThqbEFwQU0yTDVGWXkycDZYam02VkprcjlVTlhZemw3aUJxelVVd09FdzVBd051cGM2TnkxSHNxTm5sZ3IxT1lwUjljdGtOT3RKZGRXYlhRQmRBOWFWOTY0Q1RyTHE3ZXpBbXZfdVN1aTlReGRBYVpPYjhzWlVDZlo4WW8?oc=5"
+    },
+    {
+      "name": "Sam Altman",
+      "role": "CEO",
+      "org": "OpenAI",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 12:12:00 GMT",
+      "source_name": "The Cool Down",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#BE"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman predicts an AI future where colds and flu 'will just be over' - The Cool Down",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3azc2cW5SZmJiX0J1QTBUZXg4MjVVWmRsbFZBQ0JrOEtoYmUzWW1JUThBXzl1bE1HUXN3VnFFdkFpaGNEQlJxMUJHclZXUVlKSk91dmt4Vy1Oc1ZELV9hTlRrRTFpN0dNcGlfLWxxV0s4enpIeFRNWmhha044UQ?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -45,28 +67,6 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOajg2ODlQanVtUFNJU2VOay1wYnBJc01fYW9MOHZKYzY2b1NSOV9Ub1Y1cmo2bkp4Sm8tcnZobC1TQ3FDX21lUlkyX3M1WG5Xa01NcEJiZHQxUDAwUHJrblh0TGlIZGo5SWVhRTZDZGJXQ2UwUzJPQ18zVVdWekFIQ0NjTU5MSHZiZFBQWVQ2b1VqdUdLemtqTlMzZHhVcUZZejNiZmJfcUlKZ3dEZWV2TDVxdzVnRV9DdmJZcjBlbWR6bXNuTW9UMnhUWk96cmN5X2lVLXZza0R6NTRKbkNEejFFTXBDaWpoQnc?oc=5"
-    },
-    {
-      "name": "Lisa Su",
-      "role": "CEO",
-      "org": "AMD",
-      "cat": "CEO",
-      "date": "2026-12-16",
-      "published": "Tue, 15 Dec 2026 21:38:38 GMT",
-      "source_name": "StockTitan",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#AMD"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Advanced Micro Devices Officer Su Proposes $16.34M Sale | AMD SEC Filing - Form 144 - StockTitan",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTg5aW5VQm9kLUxlNGp4Yk5UU0hBamVKZ0lBc3VEQ1JBTFVfV3IybkNiaFdYVGZERDc1djZsVG94RzRNamxaMUhVWVNsNFN5a3E4RVNfVm1YRTM0cjE2bVNBdXRwZjR0VXJCSjdTcU1DOEpJVERPdW9FYzJKQjFjdGQxbktjUFlZVEE2SG9teS1xaXlhZUFmUHZ6WXVydHlaLW1wQg?oc=5"
     },
     {
       "name": "Chamath Palihapitiya",
@@ -112,26 +112,48 @@
       "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmpQLW51aW5vMGI5QWxpMkstYndLSGpiVkJIZkxwZnhSc1VUQ19nRC1OWEFLS2NSYVhITGlaMlJaVFRUbmF5dXRlcmtaYTRUNlozbVFwclZfdXViNGJ4QmtoODFNV3JDeU9jaTZOOTA3dktvMUViSkdZVmtfRm1oaTNjN19TQnNfZ3k5VUtYbkNISmJVRFNN?oc=5"
     },
     {
+      "name": "Elon Musk",
+      "role": "CEO",
+      "org": "Tesla / xAI / SpaceX",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 08:25:00 GMT",
+      "source_name": "BigGo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 10,
+      "themes": [
+        "#AI",
+        "#TSLA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Musk Responds to Optimus Cleaning Cybercabs Next Year, Tesla's Robotaxi Operations Map Takes Shape - BigGo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mRW83dFhXQ1JSMl9zOVJLYWJaeXpXcjVyWHlPQUhvU3ExS3k1X19xc1FhYTFteERnZ0VLb3phLXN0S2VNT0w3cE5KUTJfRzVONmxyTUNtQ1BTOVVIQ3l6TUpUWVR2S2tuUWIzQi11UFZnVmhGcUE?oc=5"
+    },
+    {
       "name": "Mark Zuckerberg",
       "role": "CEO",
       "org": "Meta",
       "cat": "CEO",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 02:50:43 GMT",
-      "source_name": "Moneycontrol.com",
+      "published": "Wed, 16 Dec 2026 05:42:02 GMT",
+      "source_name": "Mashable India",
       "signal_type": "source-linked headline",
-      "relevance_score": 10,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Meta's Muse AI agent arrives in India on iOS, Zuckerberg says it's trained to say... - Moneycontrol.com",
+          "t": "Headline signal (not a direct quote): Meta’s Muse AI Agent Launches in India on iOS, Mark Zuckerberg Says It Knows ‘Chai’ Is Not ‘Chai Tea’ - Mashable India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVS1CVElkWGF5OWVncml4ZEg5Tldnd29GVGlPdVdVWUlQeFRtWmJmWWpkR3loWTh2ajNkaXRXZHl2cGZhZTRFM1QydFNzcGlKbXZGT2htWV9yZk01Smo5ZmhxOGVCRzBZc3QxSndQTTFHUy0wbEpIVjdCcFJhNGc5Tm9UazRDVlI4czlkX0R2Nm1leUlWcktHSFJ0Vi1hZ2Y1eldaS3pLTFRNSHkyNl94X0ozVDNLaTdWTlJoRjBIeG5SeWlxTW91RThtNjZpeFdBNlJlRXNFY0JOcXhLWFA3ZU13SDkwa3F6dW1zc1JxU2JrUdIB9wFBVV95cUxQbUVBOUtEaE5pTnp4SGZNbVM3cEtQeDEzdU9WdkFvSHpPYmhwR1FmemN3aG03cW54ZC1FMWNxV1dFZzBhYnhSYk9DRG9ULVlvSTVVT18wVWJqMTJ2aGx2MTZ0eXFKbmpUT01aMlR2M2NNYTRWY3Fzd0FzR2pPQzl5Y2JhWHVGRTFsOXJQaG9ZdnVnRDc4dnhQMUJfd0x2b2d5VkJBeUtHdC14WFppSjM4aEFzemVTTWZyeWJCUkVFMkdyM2hHUmxQN3dYRnhZazhGU19ERVQwdDNjT3pXdWwyUlpkcVFTMVc5eElZRXM1NlF0OUQ1YVV3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEZDMGFmekZIYU5mVkdDWHBkdktKaXgyOVktV1gwb2RhOXRrdTktd3VBdUktRldYVU9QUFJaRFQzYnNZVHBkUGhDSndyMU5WMlZsUjJ4THZ5MXkwZXBDeGoxeGIzQ2lsTkVXcjAxT3cwa0tjdV94dU4wUmw4bDRqNWhxMmNKUTg3OTI0R3VKakFyNExJUExFNkV4VlhOejRUREViYjYwd1hPWWY0VXFIdFEwdHRsSEJBMm4yeU5RczMyWWR3ZGI2TnVuVQ?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -156,13 +178,35 @@
       "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3dncENwZ3NPMk9fRk5tTXIwTDVfazAxY2NCR19ZazBMV09hZ0lCc25OajBPSkNTQkZBS2JzQm8zSi1Vc2ZPcmEtNXk4cjh6OTA4Y1E2SU0zQy14QnJKUkNyNlNWSUFRTDZpa2lHSjFIWHRDeUNKSVlSdUcwVlY3RVN6eDg5Q0w5YkJUa2xsMA?oc=5"
     },
     {
+      "name": "C. C. Wei",
+      "role": "CEO",
+      "org": "TSMC",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 11:27:07 GMT",
+      "source_name": "TradingView",
+      "signal_type": "source-linked headline",
+      "relevance_score": 10,
+      "themes": [
+        "#AI",
+        "#TSM"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): TSMC Selects Texas For $22.6B Chip Campus — CEO Wei Cites ‘Immense Market Demand’ For Advanced Silicon - TradingView",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2hJSnA3TG5fOWJxWTd4NTZ5OUxRdHJHVkdyRGdRSjNJVG1RQ0VXRUdwb1FNZFZMaHV4UktmRlljdXo1MEVtM18tSERtSDQ3Rk1GX3lvMmpUa1UwcXBIV1FLcklmNGlURTQ3R3N0TmpPRktsaC1iTmFDeUF6bXBja0Z5bUhiNmIyZ2dTMVpQNnBXWFhuMUJYMDZtNlBnelRheWVmbGY1YWpKdmxObTE2ZXJYTUVWelRQQWZXMG9RekZZSFU3bWtVa2JRbmJjV0NkUlZkNEpvN3NwNVdPWklMbXJjOXRBd2dQelprbUJIWQ?oc=5"
+    },
+    {
       "name": "Larry Ellison",
       "role": "Chairman and CTO",
       "org": "Oracle",
       "cat": "CEO",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 17:12:31 GMT",
-      "source_name": "Forbes",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 08:57:40 GMT",
+      "source_name": "The Observer",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -170,11 +214,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Billionaire Larry Ellison Back In Top 10 Richest As Oracle Rallies Post-Earnings - Forbes",
+          "t": "Headline signal (not a direct quote): Oracle’s Larry Ellison has a 100,000 chips-for-China question - The Observer",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWFRLTBTUkhnZVEyNDBOSWNzSWtDQklVbVh6Z1VkQ0QyZm5TR25hVUJ2bUFYWEJqZ1pPTEJEMUtBSzZOWVlpWXJDaTNEZGRUMEU2aTcwT0ZPVFRBX3BlYzBwR2N2SG02bjVXbWdnVGFENVltN1hoVjFIbzVDU0ZOSE1yUWVxSWJENVluR0htdTBnemR3Rzg2M0xhMXJmcjZsQ0EzRVJKeWlwN1VuaHlzNENjN3lldi1qTkZhQndMZTBiVjJKWEhFZWVjWXhyNGlUM3A0?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXRnMEgxOURPSDgta1FEVnJad3l4YkZWa0VQQVBUZm1icG9hZVBicXptWmlEdVZNc1EySDJWYTRRblBoVXJMb29nSVRqUWhidzlYLXd6NTF1MlJPWkxBN0VmaXM4b1ptbHBrQW9vSUdWR1hpcXRyajRqZ1Vtb28wb1h2MHdQUnlXd0xYTmYyaXRiaHVaUkJyVzFzZGZpN2NOVHpFM2tMUQ?oc=5"
     },
     {
       "name": "Cathie Wood",
@@ -182,21 +226,20 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 01:09:50 GMT",
-      "source_name": "Investing.com",
+      "published": "Wed, 16 Dec 2026 03:26:00 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 14,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK sells Nvidia stock, buys Absci and Circle Internet - Investing.com",
+          "t": "Headline signal (not a direct quote): ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood’s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEo1SHZhNTFvNHk1dWEtaGhWRUZPa05EYmx4bE5hUHJ6SkhpYk9BeG9ncjJYNW8tdkpGUks1MmFmdDkxRHZfaTMtYWt2SEh6c3o2d202eGRJenpyNXo0NVdKQXA0QnBwY1Nmc3pDTmw4VkFHRGxiS1l5RHhoZWRjTjBKWlphM2t3M0xaQzVZWUFmbVhSUGZib2VWOXpNY28yTjVzUTRmTEd0ZFo5YTVHVWJ4NjlvOHZmelctZWVWQzQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmo1VnBuZk5SWGpRV3NBWGFOcjR5cUlLMnFzSU1MRTlnd0ZjZHpoLWlidTZVaUxKN1lnZ1VUcW1SUmlhdXVGOWhvYTNSWklUTnZBcHJzME5kck5pam1NOGRWQldYRDhkNDZXcFFQWllpWndUNFZmY3RvdWszSHE0d0YxTG9IdE91dExtNEUxTFZraEdiTmNPZUFRcEFZeUlKeW5V?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -265,7 +308,7 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 12,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
   "provider_error": {
     "code": "daily_research_limit",
