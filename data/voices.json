@@ -1,49 +1,28 @@
 {
-  "updated_at": "2026-12-16T05:10:51.949626+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-16T12:15:55.996143+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Dan Ives",
-      "role": "Analyst",
-      "org": "Wedbush",
-      "cat": "AI stocks",
-      "date": "2026-12-16",
-      "published": "2026-12-15T17:30:00-05:00",
-      "themes": [
-        "AI-stock volatility",
-        "Nvidia leadership uncertainty",
-        "AI investment outlook"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Ives characterized the AI-stock sell-off as a severe but potentially temporary market disruption and said stronger companies could emerge with greater relative strength; he also identified a leadership question surrounding Nvidia as a key event to watch.",
-          "k": true
-        }
-      ],
-      "src": "https://finance.yahoo.com/markets/stocks/articles/ai-stocks-hit-perfect-storm-173006028.html",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 18:19:00 GMT",
-      "source_name": "Barron's",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 01:14:00 GMT",
+      "source_name": "CNBC",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. - Barron's",
+          "t": "Headline signal (not a direct quote): Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -67,35 +46,57 @@
       "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXUxcFFHUzg3THJBbUEzQmFVRXhSLWxnZlZNN29LOXhobGlJSGVmOUt2ZE9wMUVkVnJydExOZVFuV0ZwZGkwemdOOVpmZUhoN3pyb3ZPaDc3ZXlma0dCdFN5MEMxUEJpQXdBdlNfdlRvUTJvb181RURTSElSQzZqOTdUWEN4NlZxWURnVU40VHdYUFk?oc=5"
     },
     {
+      "name": "Dan Ives",
+      "role": "Senior Analyst",
+      "org": "Wedbush",
+      "cat": "Analyst",
+      "date": "2026-12-16",
+      "published": "Tue, 15 Dec 2026 22:31:12 GMT",
+      "source_name": "Benzinga",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Congressman Sells Nvidia Stock in November, Loads Up on Dan Ives-Recommended Cybersecurity Stock - Benzinga",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcmNSb2tWYklLRzR5MmZHZVdQTW5aZ1U5VGpha2xhajQ1ZTlTUlhLS19zNEpHRE1WcVFpSV9hLXRMUWxVRmJKZnBCWUlyQ1ZxazBjOGNLYkRNWUY2T3ZwUnVJLTdOLVVidEp1MjE2YlIzSE9kam9vUGtZREJTd2poeXlZSzNnYXc2dG5HaXp1S0xFNGQ3blRuazdFcExLZ2lMVE82RXNEUnBCR2lTeWV3VFhUX3RuMmVscWx0TndGRkpmNk14SC1vZTNpZnJkRlVtQUQ2cURsLXZlYnZpM1pMVjVpNA?oc=5"
+    },
+    {
       "name": "Lisa Su",
       "role": "CEO",
       "org": "AMD",
       "cat": "CEO",
       "date": "2026-12-16",
-      "published": "Tue, 15 Dec 2026 21:02:03 GMT",
-      "source_name": "Wccftech",
+      "published": "Tue, 15 Dec 2026 21:38:38 GMT",
+      "source_name": "StockTitan",
       "signal_type": "source-linked headline",
-      "relevance_score": 11,
+      "relevance_score": 10,
       "themes": [
         "#AI",
         "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): NVIDIA CEO Jensen To Attend CES 2027 As “Featured Guest”, Attends Trump’s Mar-a-Lago Dinner For G20 Leaders Alongside AMD’s Lisa Su, Elon Musk, Apple’s Tim Cook & Intel’s Lip Bu Tan - Wccftech",
+          "t": "Headline signal (not a direct quote): Advanced Micro Devices Officer Su Proposes $16.34M Sale | AMD SEC Filing - Form 144 - StockTitan",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVROaXdsV0IxcS12RVJ6UVBVTmttQ0VwVjRmYzNZdndhNXo1d3B5UzNDcktEZlZLdHdBZGtmYlFiXzQtbXJnSXg0TXZSYXRscHdKUXZJcVpVNXBvTTJoalc4Nllwd09HOFcxaVRWUGwtVUxhN0dDTVQtWDJ4a01jTTd4aTZfeEZmRWJPUFo2eWlDY3B3NDNibk5xRDdCLVBDMXpvbTRR0gGrAUFVX3lxTE1iSlJfMF9laUxzLUhpQjJqSnZKS1l0QVh1UW9OUFBZSC1UMTNISGdRZEZzdnNyWnR6YTg3c29jOWZBQ04yUlUtbW5BeUJkUi1XMlBzLTd0RElfTWF4bXkyanhvUHNKTHJ4b2VGdzExdmRMSUJJdmMzZWs0Y2duUl9lZUg0eGZkSUl4RlZJSDNpTG9xYXdtQ05VdjFyOG9hdVI5LTFHbTNiMzhPaw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTg5aW5VQm9kLUxlNGp4Yk5UU0hBamVKZ0lBc3VEQ1JBTFVfV3IybkNiaFdYVGZERDc1djZsVG94RzRNamxaMUhVWVNsNFN5a3E4RVNfVm1YRTM0cjE2bVNBdXRwZjR0VXJCSjdTcU1DOEpJVERPdW9FYzJKQjFjdGQxbktjUFlZVEE2SG9teS1xaXlhZUFmUHZ6WXVydHlaLW1wQg?oc=5"
     },
     {
       "name": "Chamath Palihapitiya",
       "role": "Investor",
       "org": "Social Capital",
       "cat": "Investor",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 08:22:29 GMT",
-      "source_name": "TradingView",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 03:38:55 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
       "themes": [
@@ -103,11 +104,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): ‘This Is Not WallStreetBets’: Chamath Palihapitiya, Trump’s ex-AI Czar David Sacks Warn of AI Debt Crisis as SoftBank Credit Swaps Go ‘Parabolic’ - TradingView",
+          "t": "Headline signal (not a direct quote): Opinion: AI Borrowers Will Pay “11%, 12%, 13%, 14%, 15%,” per Chamath Palihapitiya. CoreWeave’s Bonds Already Do - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNUXFtdGtMQWMwRkV5X2pCdEs3SE5xYmZObW9jNjJfZkU4OVhIQjRoUUFxM3FxRm5PZ3FNOGJtS212TlBST3hsa2Y1eUhwLVFzUERQNzNHaERjVE15aTh3cF9vcWlWaWlSZlY4bVZCVk5KS1c1QWhfRGNXcnRSUThIUHZjWlA2WEJtYnJVTHlCTllrYlV1cDE0QkZZQjhSR3Z5VlpvQXhRQ2VBZ2hjRGZMRGRMS1MteUFzWnR3azRKM054N3FrRkM1RVJBcUF4X3RldEJlXzJIaTNDb0s2X0w2UVlRdjN3RV91cHd0NFpFQWFDbHhkN3hrX2FqYW92WndnVTVSbkpZc1kxb0xEZjFsQlJNNFZWQl9iMEFOR1F4ejY3d1lr?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSFRMNElLLWhZWEk0bURnNlZHb3VRLTFVYk4ydDhjejVDZ1BuRlZycG9heGVBa25aai1UbXJOd0hBZW8xbmpkcmx5LTZWQmRtOGlDd09UQm0tcGRhb3dNb2JpSEpINTNDSGI1Z0g2V2h5eVRBZ0FBdURxTEpSejhscnVXcWVtWUk2RzRybUVZMkRhRGUyOWpZWVdIeVFzQ29WZFhNRWtsMUtvMWNPS3Z5TGFjb05zNU43b0lvNEJlTWY?oc=5"
     },
     {
       "name": "Alex Karp",
@@ -222,9 +223,9 @@
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 02:40:51 GMT",
-      "source_name": "Benzinga",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 01:09:50 GMT",
+      "source_name": "Investing.com",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -233,33 +234,33 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Anoth - Benzinga",
+          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK sells Nvidia stock, buys Absci and Circle Internet - Investing.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdXN1dWlicDZGSEJIVG5kRkpOZ1FPSDh4Y09VaGd4VzVrTGdaZF9lZVlwVEhZaUU2ZFJnakNSNGZrMGlseHM1ZUZtZmt1TmZrTm95NDhBNVNLSjFwNFlkWjBaWUlUVlpYTHFtN3BWeDZ6dXMyNWtSWVBEYmswQ1F3SUIzYUthZFUtMnBPTFVEcThMMmtTNG5uOEFyU29ET3VncHQtQWs5LVRlcG5Zb01CN3lZR3pCcHM?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEo1SHZhNTFvNHk1dWEtaGhWRUZPa05EYmx4bE5hUHJ6SkhpYk9BeG9ncjJYNW8tdkpGUks1MmFmdDkxRHZfaTMtYWt2SEh6c3o2d202eGRJenpyNXo0NVdKQXA0QnBwY1Nmc3pDTmw4VkFHRGxiS1l5RHhoZWRjTjBKWlphM2t3M0xaQzVZWUFmbVhSUGZib2VWOXpNY28yTjVzUTRmTEd0ZFo5YTVHVWJ4NjlvOHZmelctZWVWQzQ?oc=5"
     },
     {
       "name": "Jim Cramer",
       "role": "Host",
       "org": "CNBC",
       "cat": "Analyst",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 16:49:18 GMT",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 01:34:53 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 17,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#BE"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low - CNBC",
+          "t": "Headline signal (not a direct quote): Don't be aggressive in a terrible market, says Jim Cramer - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaU9ySkxuNERmcXBYSngwclotSWNCajJNYTVmOWxzaE91N1JRSDBycVA1TDE0WUtBLUV1NGhSRTNGd1RFNkFGQTEzUm1GRXBtVzJfY0VWM0lqVjJibDZ3NDkwWXdfUE9nTURCSm9YdmJiTGl6RzJtYnk5NTNRd1VybUxOdWRTb1dlNHhCUGZXNHpVTGt2ZE9HamM2SmFuYWc?oc=5"
     },
     {
       "name": "Gene Munster",
@@ -267,7 +268,7 @@
       "org": "Deepwater Asset Management",
       "cat": "Investor",
       "date": "2026-12-16",
-      "published": "Tue, 15 Dec 2026 23:07:26 GMT",
+      "published": "Tue, 15 Dec 2026 23:07:00 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -308,5 +309,8 @@
   "fresh_window_hours": 24,
   "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
