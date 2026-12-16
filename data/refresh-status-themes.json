@@ -1,8 +1,8 @@
 {
   "feed": "themes",
   "status": "degraded",
-  "last_attempt_at": "2026-12-16T12:17:09.327955+05:30",
-  "last_success_at": "2026-12-16T12:17:12.217446+05:30",
+  "last_attempt_at": "2026-12-16T13:40:04.049998+05:30",
+  "last_success_at": "2026-12-16T13:40:07.072447+05:30",
   "error": {
     "code": "daily_research_limit",
     "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
@@ -11,5 +11,5 @@
   "outputs": [
     "themes.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/49737843780"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/49750496084"
 }
