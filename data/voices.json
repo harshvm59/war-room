@@ -1,50 +1,69 @@
 {
-  "updated_at": "2026-12-16T20:15:00.817295+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-17T03:24:11.034448+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
-      "cat": "CEO",
+      "cat": "AI semiconductors/export controls",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 14:02:00 GMT",
-      "source_name": "The Guardian",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "published": "2026-12-16T04:28:00Z",
       "themes": [
-        "#AI",
-        "#NVDA"
+        "AI-chip stocks",
+        "China export controls",
+        "national security"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’ - The Guardian",
+          "t": "Source-linked summary (not a direct quote): AP reported that Nvidia and CEO Jensen Huang faced scrutiny over advanced chips reaching China despite U.S. export controls.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTElmd19RRWx6eHZTYV9BdzczT2hweEtUS0tEYUdjOE9IRXBGeHFoOGlRMWpJVGFqUXRKTThqbEFwQU0yTDVGWXkycDZYam02VkprcjlVTlhZemw3aUJxelVVd09FdzVBd051cGM2TnkxSHNxTm5sZ3IxT1lwUjljdGtOT3RKZGRXYlhRQmRBOWFWOTY0Q1RyTHE3ZXpBbXZfdVN1aTlReGRBYVpPYjhzWlVDZlo4WW8?oc=5"
+      "src": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf",
+      "signal_type": "source-linked signal"
+    },
+    {
+      "name": "Brian Moynihan",
+      "role": "Chair and CEO",
+      "org": "Bank of America",
+      "cat": "Economic outlook",
+      "date": "2026-12-17",
+      "published": "2026-12-16T19:03:42Z",
+      "themes": [
+        "AI economy",
+        "business confidence",
+        "economic outlook"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Axios reported that Brian Moynihan was monitoring household finances while saying the outlook appeared generally okay.",
+          "k": true
+        }
+      ],
+      "src": "https://www.axios.com/local/charlotte/2026/12/16/economic-outlook-2027-job-growth-charlotte",
+      "signal_type": "source-linked signal"
     },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
-      "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 12:12:00 GMT",
-      "source_name": "The Cool Down",
+      "date": "2026-12-17",
+      "published": "Wed, 16 Dec 2026 19:02:05 GMT",
+      "source_name": "Facebook",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 12,
       "themes": [
-        "#AI",
-        "#BE"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman predicts an AI future where colds and flu 'will just be over' - The Cool Down",
+          "t": "Headline signal (not a direct quote): Andrew Garfield reflects on how ‘The Social Network’ led him to portray OpenAI CEO Sam Altman in ‘Artificial’ \n\nWatch the full episode of The Actor’s Side here: https://deadline.com/video/andrew-garfield-video-interview-artificial/ - Facebook",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3azc2cW5SZmJiX0J1QTBUZXg4MjVVWmRsbFZBQ0JrOEtoYmUzWW1JUThBXzl1bE1HUXN3VnFFdkFpaGNEQlJxMUJHclZXUVlKSk91dmt4Vy1Oc1ZELV9hTlRrRTFpN0dNcGlfLWxxV0s4enpIeFRNWmhha044UQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY2xoZGszSzN5NFNpNE5lVDhnMXl1c19MMjFwOXk5WTNXNm1FYm8zRVIxN2R3SlEwN1I4UkgxNXY4LWhkSTc4anJiVld5aGt0aW5iNTNkSmFwMWpKdlNZcndoZDZPNTFlbjRURXdsZ2w2ZDZzZWxjN3VZNEV4OHdUb2x5Wkp1UXJpX3p5c0gyMDJReDhVSm4wRklOeW9TZ1Z5cFF1clNPc1lTSEZzckNpeTlJQnZnUVZhRS1OSFJsYnpCOU1rZG1yTEROSHBraVBtSm9KTw?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -52,21 +71,64 @@
       "org": "Wedbush",
       "cat": "Analyst",
       "date": "2026-12-16",
-      "published": "Tue, 15 Dec 2026 22:31:07 GMT",
-      "source_name": "TradingView",
+      "published": "Wed, 16 Dec 2026 17:13:59 GMT",
+      "source_name": "Yahoo Finance UK",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 14,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Congressman Sells Nvidia Stock in November, Loads Up on Dan Ives-Recommended Cybersecurity Stock - TradingView",
+          "t": "Headline signal (not a direct quote): Dan IVES Wedbush AI Revolution UCITS ETF USD Acc (IVES.MI) latest stock news and headlines - Yahoo Finance UK",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOajg2ODlQanVtUFNJU2VOay1wYnBJc01fYW9MOHZKYzY2b1NSOV9Ub1Y1cmo2bkp4Sm8tcnZobC1TQ3FDX21lUlkyX3M1WG5Xa01NcEJiZHQxUDAwUHJrblh0TGlIZGo5SWVhRTZDZGJXQ2UwUzJPQ18zVVdWekFIQ0NjTU5MSHZiZFBQWVQ2b1VqdUdLemtqTlMzZHhVcUZZejNiZmJfcUlKZ3dEZWV2TDVxdzVnRV9DdmJZcjBlbWR6bXNuTW9UMnhUWk96cmN5X2lVLXZza0R6NTRKbkNEejFFTXBDaWpoQnc?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtYW1IUlpDVUc4S0t0eHVWX2hEVjJEeUpGN05BdHZzcXZzWlNaQmhnd0xsQTZmUmdTQlZUWWpjNFRXRURaZFhuSkNOZmJzVnhqUFduWWxYUnRUV0o4?oc=5"
+    },
+    {
+      "name": "Satya Nadella",
+      "role": "CEO",
+      "org": "Microsoft",
+      "cat": "CEO",
+      "date": "2026-12-17",
+      "published": "Wed, 16 Dec 2026 20:10:00 GMT",
+      "source_name": "24/7 Wall St.",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#MSFT"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5"
+    },
+    {
+      "name": "Lisa Su",
+      "role": "CEO",
+      "org": "AMD",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 14:29:41 GMT",
+      "source_name": "Billionaires.Africa",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#AMD"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): American chip billionaire Lisa Su plans to sell $16.3 million of AMD shares - Billionaires.Africa",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjlCeXIyWUdFMWJhdUdMYmxZbnhwQi0zQ2hSUVZ2akIxY25HSE8xQXZTLUdqenZnQ0g5R0hua3JOZk5ESjlVZmk2LThXazRQV2NtVGZGTlJtem5JRGo0YnhnOUZrelJ4dmU1RktNUTVZZklWNkM3RWFMQjltZU0wTWNidzRCdjR1UFhuRUZsdWw1Rm1zVWdDVkh6aFZrNTB5WDA5WHp0SGhZOTc3YTlOMHBhWGN0cDV6M0E?oc=5"
     },
     {
       "name": "Chamath Palihapitiya",
@@ -94,8 +156,8 @@
       "role": "CEO",
       "org": "Palantir",
       "cat": "CEO",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 16:30:05 GMT",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 15:54:18 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 17,
@@ -105,11 +167,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Palantir CEO Alex Karp Calls Anthropic’s Dario Amodei ‘Absolute Titan’, But Warns Against One AI Giant Ruling Them All - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the ‘unusually jagged’ talent that often gets fired elsewhere - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmpQLW51aW5vMGI5QWxpMkstYndLSGpiVkJIZkxwZnhSc1VUQ19nRC1OWEFLS2NSYVhITGlaMlJaVFRUbmF5dXRlcmtaYTRUNlozbVFwclZfdXViNGJ4QmtoODFNV3JDeU9jaTZOOTA3dktvMUViSkdZVmtfRm1oaTNjN19TQnNfZ3k5VUtYbkNISmJVRFNN?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQam1ZbTFpSUxhaktiMkZ4aVROeHdNTGFIam5qZG84YlVhbnByNXZMTUxPdmhnVWNBYnpiTTM4bDljaS1zSUJ6WXJ0Rk1paXB0Ym9wa29GdUNYWlpvbG16MHowTkZTNW1PLTZoWXlHVm5fSkxrRGtoUG84WUt5UEFNcXRDUHpVREJhRHpFQjRYaExZTVlzcUtfU1ln?oc=5"
     },
     {
       "name": "Elon Musk",
@@ -134,35 +196,13 @@
       "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mRW83dFhXQ1JSMl9zOVJLYWJaeXpXcjVyWHlPQUhvU3ExS3k1X19xc1FhYTFteERnZ0VLb3phLXN0S2VNT0w3cE5KUTJfRzVONmxyTUNtQ1BTOVVIQ3l6TUpUWVR2S2tuUWIzQi11UFZnVmhGcUE?oc=5"
     },
     {
-      "name": "Mark Zuckerberg",
-      "role": "CEO",
-      "org": "Meta",
-      "cat": "CEO",
-      "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 05:42:02 GMT",
-      "source_name": "Mashable India",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#META"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Meta’s Muse AI Agent Launches in India on iOS, Mark Zuckerberg Says It Knows ‘Chai’ Is Not ‘Chai Tea’ - Mashable India",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEZDMGFmekZIYU5mVkdDWHBkdktKaXgyOVktV1gwb2RhOXRrdTktd3VBdUktRldYVU9QUFJaRFQzYnNZVHBkUGhDSndyMU5WMlZsUjJ4THZ5MXkwZXBDeGoxeGIzQ2lsTkVXcjAxT3cwa0tjdV94dU4wUmw4bDRqNWhxMmNKUTg3OTI0R3VKakFyNExJUExFNkV4VlhOejRUREViYjYwd1hPWWY0VXFIdFEwdHRsSEJBMm4yeU5RczMyWWR3ZGI2TnVuVQ?oc=5"
-    },
-    {
       "name": "Sundar Pichai",
       "role": "CEO",
       "org": "Alphabet",
       "cat": "CEO",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 17:17:53 GMT",
-      "source_name": "Whispers in the Corridors",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 16:31:42 GMT",
+      "source_name": "Traders Union",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -171,11 +211,55 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): PM Modi meets Sundar Pichai, CEO Google & Alphabet - Whispers in the Corridors",
+          "t": "Headline signal (not a direct quote): Alphabet consolidates near lows while Sundar Pichai highlights product advances - Traders Union",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3dncENwZ3NPMk9fRk5tTXIwTDVfazAxY2NCR19ZazBMV09hZ0lCc25OajBPSkNTQkZBS2JzQm8zSi1Vc2ZPcmEtNXk4cjh6OTA4Y1E2SU0zQy14QnJKUkNyNlNWSUFRTDZpa2lHSjFIWHRDeUNKSVlSdUcwVlY3RVN6eDg5Q0w5YkJUa2xsMA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYXJRUFpqdENSMGRDeEhEV2xNU2ZrRnpGbkhTS3h4bHpGZXMwSENRSVBiR2dndmJzeEcxSWRSaVVKN0M1MlV1VllWYzRRbHB3OFVYTDNaWU1yQXM0dmZHTHlFVXc0SGR6aUFJV25iVktoQWtISnkwRTVUOXlzcGZNc3hBRWs3aUhwY190QlZvVQ?oc=5"
+    },
+    {
+      "name": "Andy Jassy",
+      "role": "CEO",
+      "org": "Amazon",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 17:16:16 GMT",
+      "source_name": "finance.biggo.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#AMZN"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight - finance.biggo.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oMk04cWo1UEdVaEpJRjZ5NlNJX0tkSllYeE5ZRW56bDd5enhQZGZoeE9aeDJzWGRWMERrSDB1eDNpWl90Z09YNUh5RUFXSS1YZFp4Y21LNEp0X1dScTZj?oc=5"
+    },
+    {
+      "name": "Hock Tan",
+      "role": "CEO",
+      "org": "Broadcom",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 16:42:00 GMT",
+      "source_name": "Nasdaq",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#AMD"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders - Nasdaq",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPazlraGRBelI3dXhWXzNBcHppZ3ZHNVBUc1g2SnhlN1V1bWhrTUt6ZC1scGI4LUN6QVlvZDJwbHJuY1F3MmoxRC1jam1HZDN5aXdmVXl3czNWTHVXcEhSLWRmeWVzZ2h4WUxQNzdobU1iWXgtOHhJY3ZWODZ4am9pam1RbUI4Z3R4dWFpdFZKMnQ1aDFlcGU5ME50YkNMZzZIRk93RQ?oc=5"
     },
     {
       "name": "C. C. Wei",
@@ -183,8 +267,8 @@
       "org": "TSMC",
       "cat": "CEO",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 11:27:07 GMT",
-      "source_name": "TradingView",
+      "published": "Wed, 16 Dec 2026 14:57:00 GMT",
+      "source_name": "24/7 Wall St.",
       "signal_type": "source-linked headline",
       "relevance_score": 10,
       "themes": [
@@ -193,11 +277,32 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): TSMC Selects Texas For $22.6B Chip Campus — CEO Wei Cites ‘Immense Market Demand’ For Advanced Silicon - TradingView",
+          "t": "Headline signal (not a direct quote): 'Immense Market Demand for Advanced Silicon,' Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700 - 24/7 Wall St.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2hJSnA3TG5fOWJxWTd4NTZ5OUxRdHJHVkdyRGdRSjNJVG1RQ0VXRUdwb1FNZFZMaHV4UktmRlljdXo1MEVtM18tSERtSDQ3Rk1GX3lvMmpUa1UwcXBIV1FLcklmNGlURTQ3R3N0TmpPRktsaC1iTmFDeUF6bXBja0Z5bUhiNmIyZ2dTMVpQNnBXWFhuMUJYMDZtNlBnelRheWVmbGY1YWpKdmxObTE2ZXJYTUVWelRQQWZXMG9RekZZSFU3bWtVa2JRbmJjV0NkUlZkNEpvN3NwNVdPWklMbXJjOXRBd2dQelprbUJIWQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORFFqd0pIcFJ6VFdrZ2UxZ0VCTzV5LTdtTk5XZ3U1WWlRUVY3NTJjUGRWdnlaSFF5el9PQXZmTEdLYURWaTBLanpXbXlncmlxOXcwODdZVXlBc3dTbExqcElacVlvb3FQWHFEWEpJQVZsZU0xQUtzUkh2d1FpLUlKb1cwMHpvQ2lHWVViSlQ0cGtZMkhaZ0NNSnZ6THRMb05tUjlWc2Z5QmI2U0poLS02Y0U4UGdadk5haUtEQ1hwc0JhejNsUjF6ajdROHBFWW5kd2Z2bGkwMTdwMmFKYk9ic29KbDBLa1JYa0pNY1RBdnNEaFJDaTRKUWdtbWVaNGVCQmRYMGZXWUlxNXNxN1E0?oc=5"
+    },
+    {
+      "name": "Arvind Krishna",
+      "role": "CEO",
+      "org": "IBM",
+      "cat": "CEO",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 11:26:06 GMT",
+      "source_name": "The Economic Times",
+      "signal_type": "source-linked headline",
+      "relevance_score": 8,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): ET Awards for Corporate Excellence: IBM CEO Arvind Krishna named Global Indian of the Year - The Economic Times",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeFAtU0ZZUE1Uc29vaTFURmplaTgxalEtQnpCVFJrRzdMQzRQaFNLLWItTDFSLXVtNVgzYVIyUFRRRF9QVDJmc2xaMG9ZSjB2dzdld3pQM2xCeWE4M21SRVJFUTdtMDJEZUc2Qk84R0FkX0hRMUNLWWJGUV9KVHVaaHlXSkxBLWVNN0J3cWVMUk5rQjdQU21aaUdYRUV3eEQtUWRMZXFFNkdVZV9WMFJYd0k5T242ZnVMUERSbGdBMUo1OTJHXzBvRjFMWV9mZDNOdE1oQl9zbktyM3JyUFVaQ1hrTm1KcHBTLUhoa0RNMm3SAfYBQVVfeXFMT3hEVzFKLWMyMVRaMFJNWHljVTFFTklXMjNfMThPV0JsSlRsb2VIakZEc3RNeUIxeVNkdmpOcWZvUEVaMGQtSTlyUWxKYTdKYmpzQ0FDaGFPZHVqYVpudFprLTVZdjRlX05WbEpWLTFiLUotNFNBMlUxcU5wNU1Hd3o4Zm9TU05XdUtLVWF3dUcxSEFaZFVFQjktUFJCYlpOYWR5QlZJOEJFNGZXQUFUT3BFeGw3a21GOHcyVW10Y2M1ZFo4VDZNNHVNTHB3Q0RPOEw3YW9YejBYcnZJbXF0anJQZGlQbmhZN1BoaGd3ckxJMFJ1RERn?oc=5"
     },
     {
       "name": "Larry Ellison",
@@ -205,8 +310,8 @@
       "org": "Oracle",
       "cat": "CEO",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 08:57:40 GMT",
-      "source_name": "The Observer",
+      "published": "Wed, 16 Dec 2026 15:54:06 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -214,19 +319,19 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Oracle’s Larry Ellison has a 100,000 chips-for-China question - The Observer",
+          "t": "Headline signal (not a direct quote): Larry Ellison Jumps Back into Top 10 Richest in the World Thanks to Oracle Stock Surge - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXRnMEgxOURPSDgta1FEVnJad3l4YkZWa0VQQVBUZm1icG9hZVBicXptWmlEdVZNc1EySDJWYTRRblBoVXJMb29nSVRqUWhidzlYLXd6NTF1MlJPWkxBN0VmaXM4b1ptbHBrQW9vSUdWR1hpcXRyajRqZ1Vtb28wb1h2MHdQUnlXd0xYTmYyaXRiaHVaUkJyVzFzZGZpN2NOVHpFM2tMUQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLU15ZGVHY2FRaWNreWlJdTA0MmhuU19udFlhNmxJUGpLQkFmQVQxU3RpTXZBSEppcmJFS1hNa1RIaWF6OHdINl9RU1Jwc3ZyRzBiZnJnUTctZDc3RV9DaEhTUGxOUjNCbldwazNOWkgyRkVkM0VBbzFPTlE2QV9SODduelNiLTAzVzAyWW1ITUhIOU5fM0xXR0FGaWV6Yzk1UzFGYUY0TmFLdjJQZ3BQRmQ1TkRTcHpFYmd6b19n?oc=5"
     },
     {
       "name": "Cathie Wood",
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 03:26:00 GMT",
+      "date": "2026-12-17",
+      "published": "Wed, 16 Dec 2026 19:17:12 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -235,11 +340,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood’s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmo1VnBuZk5SWGpRV3NBWGFOcjR5cUlLMnFzSU1MRTlnd0ZjZHpoLWlidTZVaUxKN1lnZ1VUcW1SUmlhdXVGOWhvYTNSWklUTnZBcHJzME5kck5pam1NOGRWQldYRDhkNDZXcFFQWllpWndUNFZmY3RvdWszSHE0d0YxTG9IdE91dExtNEUxTFZraEdiTmNPZUFRcEFZeUlKeW5V?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzdac0U2N1licFNTZVdaaThnQzl6RzFORk9XT0JzQjkyTjE4aUJTOVpVLWlMZmFYczVxMGtTdHN3LXZRa2kxZkhSVlp2ZFg2Qlo3TTBSWEdUMFVNR3NZS2k5OS1icGV3Wk1DLU5vNmN1WjR3bjRHZkhyYjdSTmNpT1RrUkh2Xzd4WmVfdlhjaUdyUE1CNlE?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -247,21 +352,20 @@
       "org": "CNBC",
       "cat": "Analyst",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 01:34:53 GMT",
+      "published": "Wed, 16 Dec 2026 16:27:45 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 14,
       "themes": [
-        "#AI",
-        "#BE"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Don't be aggressive in a terrible market, says Jim Cramer - CNBC",
+          "t": "Headline signal (not a direct quote): Jim Cramer's key to this oversold market and the chip stock 'you want to own' - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaU9ySkxuNERmcXBYSngwclotSWNCajJNYTVmOWxzaE91N1JRSDBycVA1TDE0WUtBLUV1NGhSRTNGd1RFNkFGQTEzUm1GRXBtVzJfY0VWM0lqVjJibDZ3NDkwWXdfUE9nTURCSm9YdmJiTGl6RzJtYnk5NTNRd1VybUxOdWRTb1dlNHhCUGZXNHpVTGt2ZE9HamM2SmFuYWc?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEgxeHhReWlWeWVxQU85dElGWUNGMlozclo4ZnlmY05TNDctTVZHTzBNbElPd1NYM0FheHVPQm5UQkRPbDZTbmhIQnJrLURuRDg5N0w1bmRNWmJxYjdBTmREZFYtb29OMFl2ZXRFVmdnNFlsWWUteU9fQTNDQ21xMmJFWVdwb01sdHhEd09ZY1h2eFpIZTBqWmI5eFJBTmJiV1c3dnZMOWpfMTFQT2xJc1RiSzA5M1k?oc=5"
     },
     {
       "name": "Gene Munster",
@@ -285,33 +389,53 @@
       "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTm9YcWEzRE1vcklFNjg4dzlMZG9mRk90SWZBbFE3N0FsaHlobktmTmMzbjhvMXFRQUMzRkc5WXNrbVA0UlpwbXphbHB6X3dPajlyaE9aX0dLVGhEOEttNDhNa25xb0IxSXB0eWZuNnlnZGJ1aXVmSDVPMmcwZzhfaXV6aS0tUW1NZDB1eTAzR0tmcjA0bktGNVI5V0hzNXExWFhaTVRLNA?oc=5"
     },
     {
-      "name": "Patrick Moorhead",
-      "role": "CEO and Chief Analyst",
-      "org": "Moor Insights and Strategy",
+      "name": "Stacy Rasgon",
+      "role": "Senior Analyst",
+      "org": "Bernstein",
       "cat": "Analyst",
-      "date": "2026-12-15",
-      "published": "Tue, 15 Dec 2026 16:34:28 GMT",
-      "source_name": "CNBC",
+      "date": "2026-12-17",
+      "published": "Wed, 16 Dec 2026 21:34:28 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 8,
       "themes": [
-        "#AI"
+        "#AI",
+        "#MU"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Moor Insights' Patrick Moorhead on Oracle earnings: The pressure is still on for cash - CNBC",
+          "t": "Headline signal (not a direct quote): Semis Need “Clarity on What ’28 Looks Like,” per Stacy Rasgon. Micron’s Report Is Where That Starts - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWVxVmlWUFJ1YmJ4M3VJRndMd0pTUGRuTzdxOHg0UmZ0Unc5X1gtcHNiRmlvb3U3YUYxT2lvZTRPb0xkMFBHTjZscXVyaHRwX0IwZDVCWjdoTEd4TVlya2VkbnFzaVd1bVpUVDRDTjRHWlotNF9qdHVITFZEal9TNnFzdHZ1ejk1ZlVuSEFxak9PeFNXVVhKQ0hKQndQcWZPS3V0RHRJemxxd2JDTnV0YjhWeHdNYUI1elFDTVM0M2lvR3dl?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNXNReUpTMjNWNXVxZmJLNU9OUm9Ncm5mSTVod1dkNFd0N2IxOHpTS2tVMWhUSWNoSlpSNUZLNVY5WC12ZUIySTBKUlJDSjQ3ajZZVEhPZkpMSVhkUERqaElRdDUzUlU4WmdkUWpEZzRLa1JsVnhZaC00MnN4WVRKZTVDZW14T0daNkdXaklhSGtnNkZGbklWdUFyWDhjRHhBQy1Ick85ZU9ZRW9DUjdrc0VTUEdxckNQdHpUcUJ2SWg3WjVNWmNCSk02Y1YzcXlaNlRlN1lubVFWdUo0TDVnZUJ5cmZsck1QYTFRQW9jbU5RZw?oc=5"
+    },
+    {
+      "name": "Pierre Ferragu",
+      "role": "Senior Analyst",
+      "org": "New Street Research",
+      "cat": "Analyst",
+      "date": "2026-12-16",
+      "published": "Wed, 16 Dec 2026 15:02:39 GMT",
+      "source_name": "Bloomberg",
+      "signal_type": "source-linked headline",
+      "relevance_score": 9,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Watch Nvidia Would Remain ‘Exceptional Company’ Without Huang, Ferragu Says - Bloomberg",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHZXUEFMaUpVRDU4TG5mWjA5WFpKQVNXSTRkT2I2WnVfa0JJZDZKMk5KQ2l5Q0FGdkt3bk8tZ3VSdkNaUGNhX3RVa1Fva0ZXdTdWYWJSaFRjdjRWTl8wakdCRUF6b0FJNnRkOEpua3BjS2stNzhPZEpNZjFFbXJONWQ0RldnUGxENTUwTTNLSERXZG8zbmhpdU9CU2ZXYjRfVU1kZUtIWC1rZ195?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 14,
+  "fresh_signal_count": 20,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
