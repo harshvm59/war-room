@@ -1,48 +1,28 @@
 {
-  "updated_at": "2026-12-17T03:24:11.034448+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-17T05:00:49.591124+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
-      "cat": "AI semiconductors/export controls",
-      "date": "2026-12-16",
-      "published": "2026-12-16T04:28:00Z",
-      "themes": [
-        "AI-chip stocks",
-        "China export controls",
-        "national security"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): AP reported that Nvidia and CEO Jensen Huang faced scrutiny over advanced chips reaching China despite U.S. export controls.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Brian Moynihan",
-      "role": "Chair and CEO",
-      "org": "Bank of America",
-      "cat": "Economic outlook",
+      "cat": "CEO",
       "date": "2026-12-17",
-      "published": "2026-12-16T19:03:42Z",
+      "published": "Wed, 16 Dec 2026 19:23:00 GMT",
+      "source_name": "Fortune",
+      "signal_type": "source-linked headline",
+      "relevance_score": 17,
       "themes": [
-        "AI economy",
-        "business confidence",
-        "economic outlook"
+        "#AI",
+        "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Source-linked summary (not a direct quote): Axios reported that Brian Moynihan was monitoring household finances while saying the outlook appeared generally okay.",
+          "t": "Headline signal (not a direct quote): ‘Let him go back to making his chips’: Trump defends Nvidia’s Jensen Huang after G20 summit - Fortune",
           "k": true
         }
       ],
-      "src": "https://www.axios.com/local/charlotte/2026/12/16/economic-outlook-2027-job-growth-charlotte",
-      "signal_type": "source-linked signal"
+      "src": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ0FSXzBwRU5HSG0yTi02UzVRbkxrS2U2a0QwQWdIWGN3bmxQT2R2MHlSSTdXTmVVamtieHdTdjAzWFBHUEJCSTZSZlV2UXdfSFFVaGZRRmsteFBnOWlUV1ZRenFRbW1ZTE91d3VBRjA5Nkl5QWRadXJzSnBhcHpxN1dGd1k0ZXhENzVDTVgxRjVLbUp2eVAzNml3RmpPanNtMHEtS1BEUWMwTkJ5TVo1cmdRajNQaFN3ZDhIN3JiVk1xS05wbW5yanFYbDllSV9SYnkyXzJja293T0RiRWRYcXpIbHFsZw?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -70,21 +50,22 @@
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 17:13:59 GMT",
-      "source_name": "Yahoo Finance UK",
+      "date": "2026-12-17",
+      "published": "Wed, 16 Dec 2026 20:33:26 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 10,
       "themes": [
-        "#AI"
+        "#AI",
+        "#MU"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan IVES Wedbush AI Revolution UCITS ETF USD Acc (IVES.MI) latest stock news and headlines - Yahoo Finance UK",
+          "t": "Headline signal (not a direct quote): ‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtYW1IUlpDVUc4S0t0eHVWX2hEVjJEeUpGN05BdHZzcXZzWlNaQmhnd0xsQTZmUmdTQlZUWWpjNFRXRURaZFhuSkNOZmJzVnhqUFduWWxYUnRUV0o4?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUFYUDFVNXdhclg3c2J3M0JCZThER2VGX2ZEZGVJcGRveEE1RXotRmE4ZUtqbnBCYnNtWHFxU1AtTXNXa0FOa3FmUVZCQWJPSVpnelB4TF9zaEtweHMyZFNNQm9jRk9ZbU42Mmg5bnBENXhjWG5xTFhnZ0xlaHY5ZGVFZTNacXFtQkNBRy04RzRBbEtIbDJWemlpeFlQOEZzT2NJ?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -157,21 +138,21 @@
       "org": "Palantir",
       "cat": "CEO",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 15:54:18 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Wed, 16 Dec 2026 17:53:52 GMT",
+      "source_name": "Barchart.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#PLTR"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the ‘unusually jagged’ talent that often gets fired elsewhere - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock. - Barchart.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQam1ZbTFpSUxhaktiMkZ4aVROeHdNTGFIam5qZG84YlVhbnByNXZMTUxPdmhnVWNBYnpiTTM4bDljaS1zSUJ6WXJ0Rk1paXB0Ym9wa29GdUNYWlpvbG16MHowTkZTNW1PLTZoWXlHVm5fSkxrRGtoUG84WUt5UEFNcXRDUHpVREJhRHpFQjRYaExZTVlzcUtfU1ln?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcXFwZkdxaU55eGFDOVdDdldjS09qQTNkU3NqZ3RtWnhyb0tQeC1LSktuTXJkTW5Zd0hvay1NOHo0Z0NoSF9LcGlsdlRfcnZoQ05BM3dHbGsxXzFhYmIwOGU2Q09yZXNKZ004My1oa281MlhZTHp1TWVlbGNvOU5XRE5BR3ZhMTY1cjQzdnJ6YUdjYjgxRG4xMF8yOThjSExXdE9nSjRaTGo4UTZGcktKa3Z5VXY4VldpZGpfWlJmVUJIU0dWU2J5bllibjc0NWVOdFgyQXNsWWlMSzQ4T3J2b3pNRTRveHQ4dXFDbW5xVzk3cWJ5NTFQSU1Ba2c5aDhSTjNQRw?oc=5"
     },
     {
       "name": "Elon Musk",
@@ -368,47 +349,26 @@
       "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEgxeHhReWlWeWVxQU85dElGWUNGMlozclo4ZnlmY05TNDctTVZHTzBNbElPd1NYM0FheHVPQm5UQkRPbDZTbmhIQnJrLURuRDg5N0w1bmRNWmJxYjdBTmREZFYtb29OMFl2ZXRFVmdnNFlsWWUteU9fQTNDQ21xMmJFWVdwb01sdHhEd09ZY1h2eFpIZTBqWmI5eFJBTmJiV1c3dnZMOWpfMTFQT2xJc1RiSzA5M1k?oc=5"
     },
     {
-      "name": "Gene Munster",
-      "role": "Managing Partner",
-      "org": "Deepwater Asset Management",
-      "cat": "Investor",
-      "date": "2026-12-16",
-      "published": "Tue, 15 Dec 2026 23:07:00 GMT",
-      "source_name": "CNBC",
-      "signal_type": "source-linked headline",
-      "relevance_score": 14,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): AI trade sell-off looks overdone, says Deepwater's Gene Munster - CNBC",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTm9YcWEzRE1vcklFNjg4dzlMZG9mRk90SWZBbFE3N0FsaHlobktmTmMzbjhvMXFRQUMzRkc5WXNrbVA0UlpwbXphbHB6X3dPajlyaE9aX0dLVGhEOEttNDhNa25xb0IxSXB0eWZuNnlnZGJ1aXVmSDVPMmcwZzhfaXV6aS0tUW1NZDB1eTAzR0tmcjA0bktGNVI5V0hzNXExWFhaTVRLNA?oc=5"
-    },
-    {
       "name": "Stacy Rasgon",
       "role": "Senior Analyst",
       "org": "Bernstein",
       "cat": "Analyst",
       "date": "2026-12-17",
-      "published": "Wed, 16 Dec 2026 21:34:28 GMT",
-      "source_name": "TIKR.com",
+      "published": "Wed, 16 Dec 2026 21:20:46 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 8,
+      "relevance_score": 10,
       "themes": [
         "#AI",
         "#MU"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Semis Need “Clarity on What ’28 Looks Like,” per Stacy Rasgon. Micron’s Report Is Where That Starts - TIKR.com",
+          "t": "Headline signal (not a direct quote): Semis Need “Clarity on What ’28 Looks Like,” per Stacy Rasgon. Micron’s Report Is Where That Starts - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNXNReUpTMjNWNXVxZmJLNU9OUm9Ncm5mSTVod1dkNFd0N2IxOHpTS2tVMWhUSWNoSlpSNUZLNVY5WC12ZUIySTBKUlJDSjQ3ajZZVEhPZkpMSVhkUERqaElRdDUzUlU4WmdkUWpEZzRLa1JsVnhZaC00MnN4WVRKZTVDZW14T0daNkdXaklhSGtnNkZGbklWdUFyWDhjRHhBQy1Ick85ZU9ZRW9DUjdrc0VTUEdxckNQdHpUcUJ2SWg3WjVNWmNCSk02Y1YzcXlaNlRlN1lubVFWdUo0TDVnZUJ5cmZsck1QYTFRQW9jbU5RZw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnQzT3JqOThreng3VjBySUNObklRMmp0OXY1MERkUE5IWVVYVjlnT1pISFVVUkdjNGY4ZTN2Sjd2OHo2QWg0NlN2MDBwcFRxMnVyaXRlbWZXTENBQmF4ajYwd0ljSTIzXzMzSDlkdXAwWnM2Mml0XzNzMWRLcmNIemdGbkZETmtRYXg2VWtxWEwzbkgyS2c?oc=5"
     },
     {
       "name": "Pierre Ferragu",
@@ -416,7 +376,7 @@
       "org": "New Street Research",
       "cat": "Analyst",
       "date": "2026-12-16",
-      "published": "Wed, 16 Dec 2026 15:02:39 GMT",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
       "source_name": "Bloomberg",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
@@ -435,7 +395,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 20,
+  "fresh_signal_count": 18,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
