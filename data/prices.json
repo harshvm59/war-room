@@ -1,176 +1,176 @@
 {
-  "updated_at": "2026-12-17T03:28:46.488948+05:30",
+  "updated_at": "2026-12-17T07:20:52.095342+05:30",
   "source": "yahoo",
   "prices": {
     "NVDA": {
-      "price": 123.28,
-      "prevClose": 119.22,
-      "change": 4.06,
-      "changePct": 3.41,
+      "price": 119.22,
+      "prevClose": 123.62,
+      "change": -4.4,
+      "changePct": -3.56,
       "volume": 0.93,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:00+00:00",
-      "retrieved_at": "2026-12-17T03:28:44.520902+05:30"
+      "retrieved_at": "2026-12-17T07:20:50.643737+05:30"
     },
     "TSM": {
-      "price": 333.4,
-      "prevClose": 317.41,
-      "change": 15.99,
-      "changePct": 5.04,
-      "volume": 0.8,
+      "price": 317.41,
+      "prevClose": 323.2,
+      "change": -5.79,
+      "changePct": -1.79,
+      "volume": 0.81,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:02+00:00",
-      "retrieved_at": "2026-12-17T03:28:44.616907+05:30"
+      "retrieved_at": "2026-12-17T07:20:50.732950+05:30"
     },
     "TSLA": {
-      "price": 363.56,
-      "prevClose": 366.18,
-      "change": -2.62,
-      "changePct": -0.72,
-      "volume": 0.74,
+      "price": 366.18,
+      "prevClose": 362.57,
+      "change": 3.61,
+      "changePct": 1.0,
+      "volume": 0.75,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:44.698413+05:30"
+      "retrieved_at": "2026-12-17T07:20:50.800693+05:30"
     },
     "META": {
-      "price": 677.91,
-      "prevClose": 657.72,
-      "change": 20.19,
-      "changePct": 3.07,
+      "price": 657.72,
+      "prevClose": 659.14,
+      "change": -1.42,
+      "changePct": -0.22,
       "volume": 0.86,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:44.828822+05:30"
+      "retrieved_at": "2026-12-17T07:20:50.947805+05:30"
     },
     "GOOGL": {
-      "price": 266.0,
-      "prevClose": 262.57,
-      "change": 3.43,
-      "changePct": 1.31,
+      "price": 262.57,
+      "prevClose": 266.59,
+      "change": -4.02,
+      "changePct": -1.51,
       "volume": 0.9,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:44.927459+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.043094+05:30"
     },
     "AMZN": {
-      "price": 250.29,
-      "prevClose": 250.87,
-      "change": -0.58,
-      "changePct": -0.23,
+      "price": 250.87,
+      "prevClose": 253.28,
+      "change": -2.41,
+      "changePct": -0.95,
       "volume": 1.14,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:00+00:00",
-      "retrieved_at": "2026-12-17T03:28:45.062021+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.116703+05:30"
     },
     "PLTR": {
-      "price": 182.96,
-      "prevClose": 177.96,
-      "change": 5.0,
-      "changePct": 2.81,
-      "volume": 0.86,
+      "price": 177.96,
+      "prevClose": 175.89,
+      "change": 2.07,
+      "changePct": 1.18,
+      "volume": 0.87,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:45.190583+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.227538+05:30"
     },
     "MSFT": {
-      "price": 422.29,
-      "prevClose": 422.28,
-      "change": 0.01,
-      "changePct": 0.0,
-      "volume": 1.1,
+      "price": 422.28,
+      "prevClose": 428.19,
+      "change": -5.91,
+      "changePct": -1.38,
+      "volume": 1.11,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:00+00:00",
-      "retrieved_at": "2026-12-17T03:28:45.332304+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.325843+05:30"
     },
     "AMD": {
-      "price": 454.45,
-      "prevClose": 415.79,
-      "change": 38.66,
-      "changePct": 9.3,
-      "volume": 0.86,
+      "price": 415.79,
+      "prevClose": 408.5,
+      "change": 7.29,
+      "changePct": 1.78,
+      "volume": 0.87,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:45.483987+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.396275+05:30"
     },
     "CRWD": {
-      "price": 235.13,
-      "prevClose": 231.75,
-      "change": 3.38,
-      "changePct": 1.46,
+      "price": 231.75,
+      "prevClose": 227.34,
+      "change": 4.41,
+      "changePct": 1.94,
       "volume": 0.64,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:45.629000+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.509505+05:30"
     },
     "MU": {
-      "price": 801.79,
-      "prevClose": 743.26,
-      "change": 58.53,
-      "changePct": 7.87,
-      "volume": 1.05,
+      "price": 743.26,
+      "prevClose": 739.65,
+      "change": 3.61,
+      "changePct": 0.49,
+      "volume": 1.06,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:45.765120+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.619387+05:30"
     },
     "VRT": {
-      "price": 181.13,
-      "prevClose": 168.22,
-      "change": 12.91,
-      "changePct": 7.67,
+      "price": 168.22,
+      "prevClose": 170.58,
+      "change": -2.36,
+      "changePct": -1.38,
       "volume": 1.12,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:03+00:00",
-      "retrieved_at": "2026-12-17T03:28:45.887589+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.702482+05:30"
     },
     "AVGO": {
-      "price": 360.68,
-      "prevClose": 349.95,
-      "change": 10.73,
-      "changePct": 3.07,
-      "volume": 1.08,
+      "price": 349.95,
+      "prevClose": 348.12,
+      "change": 1.83,
+      "changePct": 0.53,
+      "volume": 1.09,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:46.049641+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.788555+05:30"
     },
     "ASML": {
-      "price": 1329.46,
-      "prevClose": 1271.99,
-      "change": 57.47,
-      "changePct": 4.52,
+      "price": 1271.99,
+      "prevClose": 1271.57,
+      "change": 0.42,
+      "changePct": 0.03,
       "volume": 0.86,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:01+00:00",
-      "retrieved_at": "2026-12-17T03:28:46.160752+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.873059+05:30"
     },
     "CEG": {
-      "price": 252.0,
-      "prevClose": 242.28,
-      "change": 9.72,
-      "changePct": 4.01,
+      "price": 242.28,
+      "prevClose": 235.7,
+      "change": 6.58,
+      "changePct": 2.79,
       "volume": 1.2,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:00+00:00",
-      "retrieved_at": "2026-12-17T03:28:46.253335+05:30"
+      "retrieved_at": "2026-12-17T07:20:51.952822+05:30"
     },
     "BE": {
-      "price": 192.02,
-      "prevClose": 178.16,
-      "change": 13.86,
-      "changePct": 7.78,
+      "price": 178.16,
+      "prevClose": 176.65,
+      "change": 1.51,
+      "changePct": 0.85,
       "volume": 0.75,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:02+00:00",
-      "retrieved_at": "2026-12-17T03:28:46.382736+05:30"
+      "retrieved_at": "2026-12-17T07:20:52.023856+05:30"
     },
     "ANET": {
-      "price": 204.11,
-      "prevClose": 190.48,
-      "change": 13.63,
-      "changePct": 7.16,
+      "price": 190.48,
+      "prevClose": 189.23,
+      "change": 1.25,
+      "changePct": 0.66,
       "volume": 1.02,
       "marketCap": null,
       "as_of": "2026-12-16T21:00:02+00:00",
-      "retrieved_at": "2026-12-17T03:28:46.487738+05:30"
+      "retrieved_at": "2026-12-17T07:20:52.093827+05:30"
     }
   }
 }
