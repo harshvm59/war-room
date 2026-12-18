@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:09:02.856680+05:30",
+  "updated_at": "2026-12-18T07:07:15.925904+05:30",
   "source": "openai+web_search+yahoo-chart+tom-7q",
   "items": [
     {
@@ -7,25 +7,23 @@
       "company": "Nvidia Corporation",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
-      "score": 3,
+      "score": 0,
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/",
-          "title": "NVIDIA Announces Financial Results for Second Quarter Fiscal 2027",
-          "published": "2026-08-26",
-          "reporting_period": "Fiscal Q2 2027 ended 2026-07-26"
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "title": "NVIDIA Corporation Form 10-Q",
+          "published": null,
+          "reporting_period": "Quarter ended October 25, 2026"
         }
       ],
       "questions": {
         "growing": {
-          "verdict": "PASS",
-          "note": "Fiscal Q2 2027 revenue was $96.2 billion, up 106% year over year; data-center revenue was $89.0 billion, up 117%.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/"
-          ],
-          "reporting_period": "Fiscal Q2 2027 ended 2026-07-26"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "moat": {
           "verdict": "CAUTION",
@@ -42,13 +40,11 @@
           "reporting_period": null
         },
         "margins": {
-          "verdict": "PASS",
-          "note": "Fiscal Q2 2027 GAAP and non-GAAP gross margins were both 75.0%.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/"
-          ],
-          "reporting_period": "Fiscal Q2 2027 ended 2026-07-26"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "cash": {
           "verdict": "CAUTION",
@@ -58,13 +54,11 @@
           "reporting_period": null
         },
         "risk": {
-          "verdict": "PASS",
-          "note": "The disclosure identifies material risks including third-party manufacturing dependence, competition, product defects, demand changes, and regulatory developments.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/"
-          ],
-          "reporting_period": "Fiscal Q2 2027 ended 2026-07-26"
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
         },
         "timing": {
           "verdict": "CAUTION",
@@ -78,229 +72,6 @@
     {
       "ticker": "TSM",
       "company": "Taiwan Semiconductor",
-      "overall": "REVIEW",
-      "overall_color": "#c9a84c",
-      "score": 2,
-      "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
-      "sources": [
-        {
-          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
-          "title": "TSMC 3Q26 Earnings Release",
-          "published": "2026-10-15",
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        }
-      ],
-      "questions": {
-        "growing": {
-          "verdict": "PASS",
-          "note": "Third-quarter 2026 consolidated revenue was NT$1,494.24 billion and net income was NT$763.06 billion, supported by strong leading-edge demand.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        "moat": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "management": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "margins": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "cash": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "risk": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "timing": {
-          "verdict": "PASS",
-          "note": "The dated third-quarter 2026 release provides a current operating catalyst through reported leading-edge demand, but valuation evidence remains absent.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        }
-      }
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla Inc",
-      "overall": "REVIEW",
-      "overall_color": "#c9a84c",
-      "score": 2,
-      "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
-      "sources": [
-        {
-          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf",
-          "title": "Tesla Q3 2026 Quarterly Disclosure",
-          "published": "2026-10-21",
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        {
-          "url": "https://ir.tesla.com/",
-          "title": "Tesla Investor Relations",
-          "published": null,
-          "reporting_period": "2026 quarterly disclosures"
-        }
-      ],
-      "questions": {
-        "growing": {
-          "verdict": "CAUTION",
-          "note": "The reviewed materials state trailing-twelve-month revenue exceeded $100 billion, but a complete revenue-trajectory assessment is not established here.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        "moat": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "management": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "margins": {
-          "verdict": "PASS",
-          "note": "Third-quarter 2026 total GAAP gross margin was 19.6%, versus 18.0% in the year-earlier quarter shown in the company summary.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        "cash": {
-          "verdict": "PASS",
-          "note": "Third-quarter 2026 operating cash flow was $6.3 billion, free cash flow was $1.5 billion, and quarter-end cash, cash equivalents, and short-term investments were $45.4 billion.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        "risk": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "timing": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        }
-      }
-    },
-    {
-      "ticker": "META",
-      "company": "Meta Platforms",
-      "overall": "REVIEW",
-      "overall_color": "#c9a84c",
-      "score": 1,
-      "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
-      "sources": [
-        {
-          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
-          "title": "Meta Reports Third Quarter 2026 Results",
-          "published": "2026-10-21",
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        }
-      ],
-      "questions": {
-        "growing": {
-          "verdict": "PASS",
-          "note": "Third-quarter 2026 revenue was $64.601 billion, up 26% from $51.242 billion in the year-earlier quarter.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        "moat": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "management": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "margins": {
-          "verdict": "FAIL",
-          "note": "Third-quarter 2026 operating income was $12.988 billion versus $20.535 billion year over year, while costs and expenses rose 68%.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        "cash": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        },
-        "risk": {
-          "verdict": "CAUTION",
-          "note": "The release notes youth-related scrutiny and scheduled U.S. trials, but a complete material-risk assessment was not performed.",
-          "evidence_status": "supported",
-          "source_urls": [
-            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
-          ],
-          "reporting_period": "Third quarter 2026 ended 2026-09-30"
-        },
-        "timing": {
-          "verdict": "CAUTION",
-          "note": "Evidence unavailable or insufficient for this question; review required.",
-          "evidence_status": "unknown",
-          "source_urls": [],
-          "reporting_period": null
-        }
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet Inc",
       "overall": "REVIEW",
       "overall_color": "#c9a84c",
       "score": 0,
@@ -348,6 +119,213 @@
           "evidence_status": "unknown",
           "source_urls": [],
           "reporting_period": null
+        },
+        "timing": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        }
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla Inc",
+      "overall": "REVIEW",
+      "overall_color": "#c9a84c",
+      "score": 0,
+      "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+          "title": "Tesla, Inc. Form 10-Q",
+          "published": "2026-10-22",
+          "reporting_period": "Quarter ended September 30, 2026"
+        }
+      ],
+      "questions": {
+        "growing": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "moat": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "management": {
+          "verdict": "CAUTION",
+          "note": "The filing identifies substantial 2026 investment commitments, but overall capital allocation was not fully assessed.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+          ],
+          "reporting_period": "Quarter ended September 30, 2026"
+        },
+        "margins": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "cash": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "risk": {
+          "verdict": "CAUTION",
+          "note": "The filing identifies major execution and capital-intensity exposure, but a complete downside assessment was not performed.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+          ],
+          "reporting_period": "Quarter ended September 30, 2026"
+        },
+        "timing": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        }
+      }
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms",
+      "overall": "REVIEW",
+      "overall_color": "#c9a84c",
+      "score": 0,
+      "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+          "title": "Meta Platforms, Inc. Form 10-Q",
+          "published": null,
+          "reporting_period": "Quarter ended September 30, 2026"
+        }
+      ],
+      "questions": {
+        "growing": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "moat": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "management": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "margins": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "cash": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "risk": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "timing": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        }
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc",
+      "overall": "REVIEW",
+      "overall_color": "#c9a84c",
+      "score": 0,
+      "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+          "title": "Alphabet Inc. Form 10-Q",
+          "published": "2026-10-28",
+          "reporting_period": "Quarter ended September 30, 2026"
+        }
+      ],
+      "questions": {
+        "growing": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "moat": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "management": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "margins": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "cash": {
+          "verdict": "CAUTION",
+          "note": "Evidence unavailable or insufficient for this question; review required.",
+          "evidence_status": "unknown",
+          "source_urls": [],
+          "reporting_period": null
+        },
+        "risk": {
+          "verdict": "CAUTION",
+          "note": "The filing discloses substantial future data-center and energy-infrastructure lease commitments, but total downside was not assessed.",
+          "evidence_status": "supported",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+          ],
+          "reporting_period": "As of September 30, 2026"
         },
         "timing": {
           "verdict": "CAUTION",
