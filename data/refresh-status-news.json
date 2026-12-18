@@ -1,11 +1,11 @@
 {
   "feed": "news",
-  "status": "degraded",
-  "last_attempt_at": "2026-12-18T02:57:23.334113+05:30",
+  "status": "failed",
+  "last_attempt_at": "2026-12-18T15:27:45.732165+05:30",
   "last_success_at": "2026-12-18T02:57:25.332323+05:30",
   "error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+    "code": "refresh_failed",
+    "message": "Refresh failed (HTTPError). See the linked workflow logs."
   },
   "source": "google-news-rss-fallback; google-news-rss-fallback+30-leader-monitor",
   "outputs": [
@@ -13,5 +13,5 @@
     "youtube.json",
     "voices.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/50161647453"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/50271137330"
 }
