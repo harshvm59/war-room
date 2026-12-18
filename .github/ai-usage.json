@@ -4839,14 +4839,20 @@
           }
         },
         "2026-12-18:framework": {
-          "billing_status": "provisional_estimate",
+          "billing_status": "usage_estimate",
           "error_code": null,
-          "estimated_usd": 0.25,
+          "estimated_usd": 0.02387995,
+          "finished_at": "2026-12-18T07:07:14.375558+05:30",
           "id": "1f8146a817604032a78944cf5bde6b66",
           "model": "gpt-5.6-luna",
           "reserved_at": "2026-12-18T07:06:10.691369+05:30",
-          "status": "reserved",
-          "usage": null
+          "status": "completed",
+          "usage": {
+            "cached_input_tokens": 0,
+            "input_tokens": 12051,
+            "output_tokens": 9056,
+            "web_search_calls": 1
+          }
         },
         "2026-12-18:news": {
           "billing_status": "usage_estimate",
@@ -4881,13 +4887,13 @@
           }
         }
       },
-      "estimated_usd": 3.75827205,
-      "unreconciled_attempts": 4,
+      "estimated_usd": 3.532152,
+      "unreconciled_attempts": 3,
       "usage_totals": {
         "cached_input_tokens": 21940,
-        "input_tokens": 900089,
-        "output_tokens": 173580,
-        "web_search_calls": 83
+        "input_tokens": 912140,
+        "output_tokens": 182636,
+        "web_search_calls": 84
       }
     }
   },
