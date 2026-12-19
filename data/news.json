@@ -1,35 +1,83 @@
 {
-  "updated_at": "2026-12-19T02:47:13.196389+05:30",
-  "source": "openai+web_search",
+  "updated_at": "2026-12-19T15:03:05.823926+05:30",
+  "source": "google-news-rss-fallback",
   "items": [
     {
+      "ticker": "META",
+      "headline": "META_TITLE_QUOTE - Yahoo Finance",
+      "date": "2026-12-19",
+      "published": "Fri, 18 Dec 2026 21:56:34 GMT",
+      "summary": "Automated RSS market signal from Yahoo Finance. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+    },
+    {
+      "ticker": "AI",
+      "headline": "Is VGT an AI Bubble Waiting to Pop? Look at Its Top 3 Holdings. - The Globe and Mail",
+      "date": "2026-12-19",
+      "published": "Sat, 19 Dec 2026 04:24:29 GMT",
+      "summary": "Automated RSS market signal from The Globe and Mail. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYVkteWcwMkVZM2NRSzk4UWZVVktZRXVZajVLYWVZb1VsdE9PbDhLN0EyRmVFS3RickZrZWJfb0tvLVdKRFNmVUZoSVVJd09uSVdSaWgzc3hUOF9VaVdTbmFqUFZlMWFKOWJ5aU11NG5PYTFJMUNyQ0ZVMnA4SlJkTHhRXzVQSkxPT2NoY3ItZmgyWmo3c3RUMUxHdXJDLUZuczRNNlhuaUpwSnFzQ0tPYkxtYTFIYnc4YUFESlhMcmN1NWgxZlhDLVlKZWpWVHdtZEVQMEkzdEdiR09CX01TVGt3?oc=5"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027 - 24/7 Wall St.",
+      "date": "2026-12-18",
+      "published": "Fri, 18 Dec 2026 14:47:00 GMT",
+      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkFheWVsanp1NDdHUFBWRlpwWGtJUDY5MGk0SUlkZGI5Y29XMnB2dDFVemJQY0RBWXY3X2FKdjNoQllzeDljVVQ0ZXhyNjJEcUgtZTZyR0tNbDROdFk3VWZyNHl0OWgyZTFXUldTdktPb2ljYVRZeVdiLThiSkhYRUoxcnh0QXRUNTdtSGc5b1h2S1JRd2Z4NUtoeEIwRFhDdXQ4Q3FoVVk0eUpUTEJnUWhneDMwS1VGU1NfaGthYw?oc=5"
+    },
+    {
+      "ticker": "AI",
+      "headline": "Who Owns ChatGPT? Largest Shareholders & More - The Motley Fool",
+      "date": "2026-12-19",
+      "published": "Sat, 19 Dec 2026 03:37:00 GMT",
+      "summary": "Automated RSS market signal from The Motley Fool. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rQUhDRTZKSkpBbkwzbllSdm5KMEkzRXZ1QWxCZWRtUmVrX3UzTUl0bDJURW9PRFBiMVN3MVdsb3Z1UFNtaDA2UW56amdRalhIM29zcUdiV3BIdVE4dGNRWlRCeGVfOTA3YXZQdjZfMkd0OUpzal9GaA?oc=5"
+    },
+    {
+      "ticker": "AI",
+      "headline": "AI News: Artificial Intelligence Trends And Top AI Stocks To Watch - Investor's Business Daily",
+      "date": "2026-12-18",
+      "published": "Fri, 18 Dec 2026 17:16:00 GMT",
+      "summary": "Automated RSS market signal from Investor's Business Daily. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMTVTWnJlZkpsVU9ZV0g1WHdKQVBKOFFvcUpPeTJuMW9iT2FTMWI1N2hMYk1ud1cwQlBEVlJObDFVTnpoNnBhejJrZnVFelQ5V3NNRklrM2RlaHUtc2NsbmxWcVV1MWVzd082RUdTYmtJVW9MUmJRTG5sV1dJN3JCd1JNX2Z4VnZtV3VpbzdrNXdKNTVSc3FB?oc=5"
+    },
+    {
+      "ticker": "AI",
+      "headline": "IREN Has $20 Billion in AI Backlog. Then I Found the Bill. - Simply Wall St",
+      "date": "2026-12-19",
+      "published": "Sat, 19 Dec 2026 08:52:09 GMT",
+      "summary": "Automated RSS market signal from Simply Wall St. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQUUpnaUZ0U1lteC1YTEM4cWtONjRFQnJ4bHI5N1RGYkZYbHYxYl9UM3E2UlQ5TF9RbnJRUVdjbG45VGw3LUlhZnNOdWQxX3NVRnpDRHFXSFRwd19XUjdXakFRNm41QjBJWFRpMmVpYl9nV2RqWlhaeWxjX01ZMVlkUXY5OFkyOGFmeTdQY0Vtc3RTODhMWEltZmhaaTc4R2E1aGxnU3VGUHFrSUtTYVVZdHNDOFJ3WUNhNGhIZXRYNGpIbjhSZmZrQ0hTY3FOcGNOakh6cjFMbjlsX1hid0NYVTBxQnZwTXR1ZGtnR0ZyYVdQWGd5MDFaSzBKaVZvMEh5OW9wZ0pPZHdVREs1VDAtbVMwQ2RHRVdXMWlHSkJIZmJsRGxmRGxFeGFLaXBYS1NWemV3d1JLbFRtc3pfMUY5OGpOdjFTZ0VOVk9n?oc=5"
+    },
+    {
       "ticker": "NVDA",
-      "headline": "3 AI Infrastructure Stocks Beyond NVIDIA Stock After Anthropic IPO",
-      "date": "2026-12-18",
-      "published": "2026-12-18T14:14:00Z",
-      "summary": "The article identifies NVIDIA as a central AI data-center infrastructure company whose GPU and accelerated-computing platform is tied to continued cloud-provider and enterprise compute demand, while noting capacity and deployment-economics risks.",
-      "tag": "AI infrastructure",
-      "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-nvda/nvidia/news/3-ai-infrastructure-stocks-beyond-nvidia-stock-after-anthrop"
+      "headline": "Opinion: A Watched AI Bubble “Never Pops.” All the Worry May Keep Nvidia and Microsoft Afloat - TIKR.com",
+      "date": "2026-12-19",
+      "published": "Fri, 18 Dec 2026 20:24:31 GMT",
+      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzJJNDRIel9lOWJ5Vk1WZXh5d29sck9ua2MxSzFwRmtRVFc1Y0dJS0QxcEVyZlZZdi1hS3hEY3FGckh1bHZEckYwZDBkbkR2Smg4R25lRnBMZ2EtbVFReS1sNDkzNVQ0RG1PbklCbkctNmNYMmtiWExzNWtRSjJuQ2J1VVhnZDdjMzhYWFk0N0JJWnM0NlA2VXF5OXoyQk12Rjg1UlNqVDJvQU05endjd0Z2SENKdHc?oc=5"
     },
     {
-      "ticker": "MU",
-      "headline": "3 AI Infrastructure Stocks Beyond NVIDIA Stock After Anthropic IPO",
-      "date": "2026-12-18",
-      "published": "2026-12-18T14:14:00Z",
-      "summary": "The article presents Micron as a memory supplier exposed to AI data-center demand through DRAM and NAND, while highlighting potential risks from changes in supply, pricing pressure and deployment economics.",
-      "tag": "AI memory",
-      "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-nvda/nvidia/news/3-ai-infrastructure-stocks-beyond-nvidia-stock-after-anthrop"
-    },
-    {
-      "ticker": "000660",
-      "headline": "3 AI Infrastructure Stocks Beyond NVIDIA Stock After Anthropic IPO",
-      "date": "2026-12-18",
-      "published": "2026-12-18T14:14:00Z",
-      "summary": "The article describes SK hynix as an AI data-center memory supplier focused on HBM and next-generation DRAM, citing management’s outlook for more than 20% DRAM demand growth in 2026 and associated pricing and earnings potential.",
-      "tag": "AI memory",
-      "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-nvda/nvidia/news/3-ai-infrastructure-stocks-beyond-anthrop"
+      "ticker": "AI",
+      "headline": "Investing.com’s stocks of the week - StreetInsider",
+      "date": "2026-12-19",
+      "published": "Fri, 18 Dec 2026 19:46:31 GMT",
+      "summary": "Automated RSS market signal from StreetInsider. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2t6TDFuWnF6ZFNPZGl1cGFOSkRrTlFWS1ZUZE8wT1BWLXZSbmdpV01JZzJWWGZlMkNBdEhNZ21EdTYzUUpVS1ZYVnlTM0c1cFpwOUlyQmk4dnBaMnJmVXROZGZOUm81cERPMDZLZGllUURYelJtakJkelRZUFgzNlliTXNnX1pVc2w1WVMtT3BCRzdaNzVVVjlRNGgzc3lM?oc=5"
     }
   ],
-  "provider_error": null,
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  },
   "fresh_window_hours": 24
 }
