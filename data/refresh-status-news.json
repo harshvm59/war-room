@@ -1,8 +1,8 @@
 {
   "feed": "news",
   "status": "ok",
-  "last_attempt_at": "2026-12-20T15:10:21.139692+05:30",
-  "last_success_at": "2026-12-20T15:10:37.742774+05:30",
+  "last_attempt_at": "2026-12-21T16:33:06.041637+05:30",
+  "last_success_at": "2026-12-21T16:33:29.645846+05:30",
   "error": null,
   "source": "openai+web_search; openai+web_search+30-leader-monitor",
   "outputs": [
@@ -10,5 +10,5 @@
     "youtube.json",
     "voices.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/50608775074"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/50786158550"
 }

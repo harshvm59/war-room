@@ -1,24 +1,42 @@
 {
-  "updated_at": "2026-12-20T15:10:37.743401+05:30",
+  "updated_at": "2026-12-21T16:33:29.646481+05:30",
   "source": "openai+web_search",
   "items": [
     {
       "ticker": "NVDA",
-      "headline": "AI-safety researcher exodus raises governance and valuation risks for frontier-AI companies",
-      "date": "2026-12-19",
-      "published": "2026-12-19T15:05:51Z",
-      "summary": "Axios reported that roughly two dozen senior safety researchers, engineers and ethics leaders have left major U.S. AI companies since June, citing safety, governance or development-speed concerns. The report is relevant to AI-platform, semiconductor and infrastructure exposures because it could increase regulatory, reputational and product-release risk.",
-      "tag": "AI governance risk",
-      "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"
+      "headline": "World shares advance as Nvidia rebounds while AI and export-control risks remain in focus",
+      "date": "2026-12-21",
+      "published": "2026-12-21T05:20:55Z",
+      "summary": "Global equities advanced after U.S. stocks posted their strongest three-day stretch since April 2025. Nvidia rose 2.5%, while lawmakers continued examining whether advanced Nvidia chips reached China; investors also remained concerned that potential AI-data-center regulation and high borrowing costs could weaken chip demand.",
+      "tag": "AI semiconductors; policy risk",
+      "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
+    },
+    {
+      "ticker": "MU",
+      "headline": "Micron falls despite stronger-than-expected quarterly results as AI expectations rise",
+      "date": "2026-12-21",
+      "published": "2026-12-21T05:20:55Z",
+      "summary": "Micron declined 6.2% despite beating analyst expectations for profit and revenue. The report said the stock faces unusually high expectations after more than tripling during the year amid AI-driven demand.",
+      "tag": "AI memory; valuation risk",
+      "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
     },
     {
       "ticker": "NVDA",
-      "headline": "Norwegian fund managers expect selected AI-related stocks to rebound in 2027",
-      "date": "2026-12-20",
-      "published": "2026-12-20T06:39:22Z",
-      "summary": "E24 reported that fund managers highlighted high-upside opportunities for 2027 and attributed some recent declines to excessive AI-related fear. The article presents manager views rather than company fundamentals or consensus estimates.",
-      "tag": "AI-investing sentiment",
-      "url": "https://e24.no/boers-og-finans/i/g30vx1/forvalternes-nyttaarsraketter-for-2027-hoey-oppside"
+      "headline": "Congress moves toward tighter controls on advanced AI-chip exports",
+      "date": "2026-12-21",
+      "published": "2026-12-20T19:46:38Z",
+      "summary": "A package of bills would tighten export controls for advanced AI chips, require tracking or location-verification technologies for certain exports, and increase coordination with U.S. allies. The legislation follows congressional scrutiny of Nvidia-related chip diversion concerns.",
+      "tag": "Semiconductors; geopolitical risk",
+      "url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Pre-market AI shares weaken ahead of Nvidia filing and Broadcom results",
+      "date": "2026-12-21",
+      "published": "2026-12-21T00:00:00Z",
+      "summary": "Nvidia and other AI-infrastructure stocks came under pressure before the market open as investors awaited Nvidia’s delayed quarterly filing and Broadcom’s earnings outlook for custom AI chips and networking equipment. The report identified Nvidia, AMD, Microchip Technology, Sandisk, Intel and Marvell among affected chip names.",
+      "tag": "AI infrastructure; event risk",
+      "url": "https://www.assetmarketnews.com/forex/u-s-stock-futures-slip-with-focus-on-nvidia-filing-and-fed-decision/"
     }
   ],
   "provider_error": null,
