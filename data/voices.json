@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:19:23.548343+05:30",
+  "updated_at": "2026-12-22T05:16:11.354990+05:30",
   "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
     {
@@ -200,28 +200,6 @@
       "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXdCVDdEREFNTDN3MHV1Z21TV2tpc3VlbjE2aVZoMWphVW5LTFhaWExuTEctVDNpT0lyTDlkeTFiWl9iMk85VUpZdkh4Mm1lN3hkM2Zham1KaHVrb3lKY0h1S2xGOU9FSEsxc3VUQS00Mk5GcmVKbXZEN0tTaTJIMGVfa05peE9mY2dKRlR6ZVRfRGZ5SG5rRl9EVVFGSnZucGZtbDQyRWNlbXdLbG5ISUdkbDNiTFBsTHo5Wg?oc=5"
     },
     {
-      "name": "Andy Jassy",
-      "role": "CEO",
-      "org": "Amazon",
-      "cat": "CEO",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 08:42:20 GMT",
-      "source_name": "FourWeekMBA",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI",
-        "#AMZN"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Amazon CEO Andy Jassy Sold $5.1M of AMZN; $36.2M in 2026 - FourWeekMBA",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkdnSk1STnJuREdCTDlFUFE5TFpmZHM4aUQ2a3FKUlpYYW1CZlpScFFsR2ZxLUZtenJNZ0F5Y0Q0TldpM3g5UFpaUkFNN1cwX2luZ3RMT1RqWG5fZ3h0S3ZMUk1LQlpZM3JmRm83ejRQd1JQdGpkbU90eFdTYTJqZ2VkcUNocnlL?oc=5"
-    },
-    {
       "name": "Lip-Bu Tan",
       "role": "CEO",
       "org": "Intel",
@@ -291,8 +269,8 @@
       "role": "Managing Partner",
       "org": "Deepwater Asset Management",
       "cat": "Investor",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 18:25:10 GMT",
+      "date": "2026-12-22",
+      "published": "Mon, 21 Dec 2026 18:31:22 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 13,
@@ -333,10 +311,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
   "provider_error": {
-    "code": "refresh_failed",
-    "message": "Refresh failed (ValueError). See the linked workflow logs."
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
   }
 }

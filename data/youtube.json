@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:19:23.547988+05:30",
+  "updated_at": "2026-12-22T05:16:11.354598+05:30",
   "source": "google-news-rss-fallback",
   "items": [
     {
@@ -90,19 +90,19 @@
     {
       "ch": "24/7 Wall St.",
       "c": "#4a9eff",
-      "theme": "Energy",
-      "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6% - 24/7 Wall St.",
+      "theme": "AI Compute",
+      "title": "Arista Networks Stock Just Had Its Best Week Since 2023. Time to Take Profits? - 24/7 Wall St.",
       "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 17:30:00 GMT",
+      "published": "Mon, 21 Dec 2026 15:38:00 GMT",
       "views": "RSS source",
       "tags": [
-        "#NVDA",
+        "#ANET",
         "#AI"
       ],
       "verd": "SOURCE-LINKED MARKET SIGNAL",
       "vc": "var(--blue)",
       "body": "Automated daily research feed. Read the linked source for the original reporting and context.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkVScGxGZGtnR0RBcFRIUk9TRTRPNWFBSkxtdThIbWNKNkNYSk9fNUJHb2szekNXUW1TWWlTTGRxcm85cUVWblc0N1U2ckM5SVN1WlRjVFpmcHNYWDVqRVcwQkp1Nm5NR2JmR1ExYzY3NXpVRG1hRWpiZUtON0x1ZjJ3SzktV09ndGxoYmIwQkliYjljaC13X00yckJFbzVONElqR1k0ZXRleHpiNExkTW1RdE9EQl9qMmNr?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORTZPTl9CLXFPTURWTW5yR3FZaTFqQXpyTENIN3pQTVJ6VTY0SFJjdnJ3UGZGQW15ZnVqeURwdGhrVmpiUUVWQVF1ZHNwMDY4MGlQOWlKOUFsSTlRYTFDSXlvODc5VmUxVVBQSmJVR0NVSVBSY3lUTmdPWU5OOVlvTWtZZWE4TTZCSmtoZW1HRzRIdTQ5RWFHOXItMU5MSW1MR21nYWdnOEhpbEdiYlUwcEU5Vi1SZk80ZURhTQ?oc=5"
     },
     {
       "ch": "Ynetnews",
@@ -125,23 +125,23 @@
       "ch": "TIKR.com",
       "c": "#4a9eff",
       "theme": "AI Compute",
-      "title": "Every “$50 Billion of AI CapEx” Adds About a Point to S&P Earnings, Goldman Says. Each Hyperscaler Cut Hits Index - TIKR.com",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 17:48:45 GMT",
+      "title": "OpenAI Grew 1% in November, Bloomberg’s Singh Says: “Pressure Even on the Frontier Labs.” Micron and Nvidia Should Worry - TIKR.com",
+      "date": "2026-12-22",
+      "published": "Mon, 21 Dec 2026 21:20:30 GMT",
       "views": "RSS source",
       "tags": [
-        "#AI",
+        "#NVDA",
         "#AI"
       ],
       "verd": "SOURCE-LINKED MARKET SIGNAL",
       "vc": "var(--blue)",
       "body": "Automated daily research feed. Read the linked source for the original reporting and context.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjg2YnBTdmJuS2gteXpOZVBIQ19sUzQzNUc0d3ZvMFBjQ2xfNFdQb2RBb2FsenpiYzFhZkhnM2lSMVFmdE1uYktwZ0JwWG5sUXhITVFjZ3BPdTBPNUlKTm5qYWtkLW5yUmlVNDY4LTBvbXdmOHl5QkowVjItU2kwQU5Rb0ZITEVReG5BZ3UzaWUxd1pzeFNiX1U1ZUNtV3ZCWk9ET1hGTXBUV2FKcllMeEZuRnlUTlIwZ1dLZXF3ZnMtN0xtTXd5aFB1VXV2QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaG5aY2dRMEhiSkllSUJWSDY0S3V4REs5NzNiZ1pQNWE5dTdCOUltM3dveUp0Qi14Y3lDalZ0bU9mWDE2ZGtOR3dwMHpGRTN4bHJ1VHhGWTJVWW4zOXhndnVncHhtQkJ6VG9pQXhqS3czYzdOR2ttOGVURm02QzZGbFlDZnp6VG4ydEswR0pBSXJ0THdYSndXVmJjbmg0RkFDYUh6ZFRQNnVpWE1pX0RFeEZHZHJ6dGlTZWRKb1JNSjdXT1FaX3lrRFBTRmNPQjBCMjhvWmMyN0NDSjBPT2taOXB0YjN2WnhUT3Vocnp6VThwX2lQd1VZaGJpa2p3MGsyTlhudU5QWVl5ZG13?oc=5"
     }
   ],
   "provider_error": {
-    "code": "refresh_failed",
-    "message": "Refresh failed (ValueError). See the linked workflow logs."
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
   },
   "fresh_window_hours": 24
 }
