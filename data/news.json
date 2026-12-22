@@ -1,83 +1,62 @@
 {
-  "updated_at": "2026-12-22T16:09:08.385513+05:30",
-  "source": "google-news-rss-fallback",
+  "updated_at": "2026-12-23T01:29:56.424512+05:30",
+  "source": "openai+web_search",
   "items": [
     {
-      "ticker": "META",
-      "headline": "META_TITLE_QUOTE - Yahoo Finance",
+      "ticker": "NVDA",
+      "headline": "Nvidia and chip stocks fall as Congress advances tighter AI-chip export controls to China",
       "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 06:48:19 GMT",
-      "summary": "Automated RSS market signal from Yahoo Finance. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
-    },
-    {
-      "ticker": "MSFT",
-      "headline": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? - The Globe and Mail",
-      "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 08:31:12 GMT",
-      "summary": "Automated RSS market signal from The Globe and Mail. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdnRJTUk4RXRxVzlieEdLeDdJU0dVOF9Ed3dDSFJwWUNma2pxd2FqZF92T2tIT1ZFNHA4NlFUUS16Zjh2SmpmUFlTSl9fcGZZeXdfaG9Wb1g0eXNoZWp5ZnNTTi1GRHlMUHdPblNwdkxKME9SakxTVW9MYU5HeENseEZxTmkwRjM0d2hrOVgzcER2TkZEVll4U3NvOC16Y1Jvajkyb2tlS3A1eE83YW1ib0tGZkd5VnNQUTdWRkZFV2FJQjg5MzNxdElTX0JQM0lDTnlia1BEbFhqYW05RjhTY3FaWQ?oc=5"
+      "published": "2026-12-22T04:18:23Z",
+      "summary": "Nvidia and other major chip companies came under pressure after the House approved legislation designed to restrict exports of the most advanced U.S. chips and chipmaking equipment to China.",
+      "tag": "Regulatory risk",
+      "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
     },
     {
       "ticker": "NVDA",
-      "headline": "Michael Burry Vs. Steve Eisman — What The ‘Big Short’ Investors Got Right And Wrong On Nvidia, Micron And Apple In 2026 - Stocktwits",
+      "headline": "NVIDIA CEO promises stronger tracking of chips moving through the supply chain",
       "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 06:19:52 GMT",
-      "summary": "Automated RSS market signal from Stocktwits. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOU1DMjdYblEtNGViNGE3NHk3QW5ZMUJaOHZPTzJTN01qV3BGcl9pTWRTbDJuX0NOd21nbm55SzI1VWRmbFo5TEU2bzhvYmhzcTR6c3FSV3NvZEFsRXVGMWtGVVg3eXF3T3ZTcXpBRUZZU1dRaXhic2hxYnpPa3o0X2RYWWZZZ2pvTFRhZU1uR1QtM3dQX1FwMDQ4OHhndVJ3ZkNzaTJyTERjNEVqV1NydjI0bmZVYVVwTXg3Uld1Sm5mLU44?oc=5"
+      "published": "2026-12-22T17:38:58Z",
+      "summary": "Jensen Huang said NVIDIA will make changes to improve visibility into where its AI chips go as the company responds to concerns about restricted technology reaching China.",
+      "tag": "Supply-chain and geopolitical risk",
+      "url": "https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7"
     },
     {
-      "ticker": "NVDA",
-      "headline": "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained - Livemint",
+      "ticker": "ANT",
+      "headline": "Anthropic shares experience volatility after Nasdaq-100 inclusion",
       "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 02:44:37 GMT",
-      "summary": "Automated RSS market signal from Livemint. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRkV6ZWhjejBGREk4MDM1SFlhM0YwWWVEVUFJUUtnUnZxZEJtRXNHdWhxT0I1TTVuMmlRU3hSdHhTR1NRWVNLMFA5ZFlybnpHc1F3WkVMTThzSG5vM2hSWm4tWVNNUGd0cEMzRld2aFF1UnE2Y1AzQ0c4QXMxUDdaMmItTERmclp5ZHRIQjR5LXg4S3hwNllBZTlfZGM1Tndmb3RZMUY3VldiXzJLUjFuSXgyVFJ4V01yVlcycGlxbDd2dW9RcGdCdHRXTjFwRFREOTlJV2JHTHl3MWNORXhxYlJJTTZRUFpzVzRGZ0ljR0NTdGxOMmI2a0lRY1FKaHJlRzFKMlBMYS1lSjjSAZACQVVfeXFMTnUyN3hzLTVNMkZxYjVDMTNmV1pmZDRlNnlJSnE1eENTdkN3UUw2V2hHTWNhOXQ5Z3FDeWs4MlBteEQxZUNJc2tXaEREaWI1N1lsb283RG1ELWowNXNkSlJjRi1RTGJPc3hJdHRLMG1GcnYtLUtVcmV6bUlWcmRUSXhibnN6Z0RNVEs4NjlSLUc1bWJ0UjJaR2ttbkN2c19xN1lsNk9jNDBXYTJxQ0d4VFVfMUZHa1VmNlJhZW1NUUJobkhDZlVfVGg1NGtUMUxlYk9UOEtlb2xWbVJ1Z01lS0tURGRuMzZRVHRWX3ZJbk9fSmRRYm14SENydk9JVGY0bmc4YmcySXBlbXhCN3p5bTI?oc=5"
+      "published": "2026-12-22T12:15:05Z",
+      "summary": "Anthropic shares moved sharply after joining the Nasdaq-100, with market commentary pointing to index-entry mechanics and further lockup-related share releases as potential volatility drivers.",
+      "tag": "AI valuation and market structure",
+      "url": "https://www.axios.com/2026/12/22/anthropic-nasdaq-100-stock"
     },
     {
-      "ticker": "AI",
-      "headline": "Only These 3 Magnificent 7 Stocks Are Up in 2026 - 24/7 Wall St.",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 13:52:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQy1CX3hzcjhzNEhGTDZLRmlnMWtVM2E2clN5VmVKYjAzUFJfUTlQSFQ4QkVrZkhKdVM2LUdZZHVjYTN3RW9VUm4tNVpHUGtzZWFJWXdMUzJ6MDZNOU44NGFoOFNWS3BIUnRRaktETEFSd2FZeHRGenJfcGtlU0tLeXh4OHF2ZVh0V2M0NmwwSUFPOWxCaVFj?oc=5"
-    },
-    {
-      "ticker": "MSFT",
-      "headline": "Microsoft Stock Investors Get Blunt Warning on AI Boom's Cost - TradingView",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 17:38:58 GMT",
-      "summary": "Automated RSS market signal from TradingView. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLXIwOEZXNTVTU0hfZUFocGx0bDhReUljazROdm1xdDFZOWpaTjVXeldyN2hCd0ZSN3NWNXJONzMtTlI5VXloend6b09QbFgxcE02R09iT0ZQcTNRelVReUVYX2tOMlY4MXdBTGppWW90NzdpanI1MEh0ckplU2dWTW8zZk9ZeUtteUJPWWxHWEFybndidzU1bE4zaXU2VHU5dTZaMnRCV0dHTWJaUHEtaUVOTjJBSmQ2UjhFTGNR?oc=5"
-    },
-    {
-      "ticker": "MSFT",
-      "headline": "Microsoft Stock Analysis: Azure Grows 48%, Order Backlog $677 Billion – how much AI investment can the cash flow handle? - AktienCheck.de",
+      "ticker": "LRCX",
+      "headline": "Chip-equipment shares weaken amid AI-chip export-control vote",
       "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 06:15:44 GMT",
-      "summary": "Automated RSS market signal from AktienCheck.de. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQREhUUmwxVmVzV0Y1N3E2MVZvMHgweTdNeTdoaVBnSFpGZGRHOUkxMTExWmlEMFVobWRhT2l4OHp4ZHgxbTNaMDdHaXhzenJuajRncmJvT1lLRU5iX1pQOC1WVU9TZ281WWEyZm54SnFLUi1qN1dMa1VYY2RLZGlaSlZwanZic19kcDYyWVVWU3d3R3R4V0lWN2lMMjRWbVJNTlJkOWN1REdEUURMZUU4dXJ3?oc=5"
+      "published": "2026-12-22T00:00:00Z",
+      "summary": "Lam Research was reported lower alongside Applied Materials and KLA as investors assessed legislation tightening sales of advanced AI chips and chipmaking tools to China.",
+      "tag": "Regulatory risk",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
     },
     {
-      "ticker": "META",
-      "headline": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk - TIKR.com",
+      "ticker": "AMAT",
+      "headline": "Chip-equipment shares weaken amid AI-chip export-control vote",
       "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 07:18:45 GMT",
-      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWVFFQS1ZUTY0WUxIYjk4MW14bHdhQzJWNFVSdlBtOExZRVN2M2x5dFJhNVVFbThBNnluTkdXa1ZhT1JqeWlyNmN4RGRDLTV1YlRvNEgtcXNEYkxidlFvWkhmMHVWV3V1NVAxTTN0akRVc2FmV2pFYWFkM1pqWkFMM003N0RxNmhFV2h3bTFjYUZROTdqVVUwNU9TQ2FSN2RJZUppaUNHRkxna0txSnc5UEVTdVd4cHlJU2ZpaUxuTFFPV1VoMmUyTw?oc=5"
+      "published": "2026-12-22T00:00:00Z",
+      "summary": "Applied Materials was reported lower alongside Lam Research and KLA as markets reacted to legislation tightening sales of advanced AI chips and chipmaking tools to China.",
+      "tag": "Regulatory risk",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+    },
+    {
+      "ticker": "KLAC",
+      "headline": "Chip-equipment shares weaken amid AI-chip export-control vote",
+      "date": "2026-12-22",
+      "published": "2026-12-22T00:00:00Z",
+      "summary": "KLA was reported lower alongside Lam Research and Applied Materials as investors assessed new restrictions on advanced AI-chip and chipmaking-tool exports to China.",
+      "tag": "Regulatory risk",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
     }
   ],
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  },
+  "provider_error": null,
   "fresh_window_hours": 24
 }

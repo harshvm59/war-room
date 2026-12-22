@@ -1,28 +1,48 @@
 {
-  "updated_at": "2026-12-22T16:09:08.385041+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-23T01:29:56.423973+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
     {
       "name": "Jensen Huang",
-      "role": "CEO",
-      "org": "Nvidia",
-      "cat": "CEO",
+      "role": "Chief Executive Officer",
+      "org": "NVIDIA",
+      "cat": "Company strategy and regulatory risk",
       "date": "2026-12-22",
-      "published": "Mon, 21 Dec 2026 19:54:06 GMT",
-      "source_name": "CNBC",
-      "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "published": "2026-12-22T17:38:58Z",
       "themes": [
-        "#AI",
-        "#NVDA"
+        "AI-chip export controls",
+        "supply-chain tracking",
+        "leadership continuity"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees - CNBC",
+          "t": "Source-linked summary (not a direct quote): Huang said NVIDIA will improve tracking of advanced AI chips through the supply chain and that he expects broader industry support for the effort.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGJjVm5GcTlEbmxfZ3NLU3Y1LTdhX2xUZFJXZk85SGFaUWlibFdGWl9CcGxqYWMzX3FHX19McjZfNUpPallmb2tNUHotQlBtb0x5VUFRRGozN3Nvc0FxbDByVWxILVA5Q09HR3dBMERfeXNFamlRTDhaRDh1VWd3Um5LRHA5RTY0VWdpQlpURlfSAZYBQVVfeXFMT0xXYkstTWJTdlZ5U3A5MTU0MXVrYkZJYnVyNWdrSjRFQmE0eEVVZUVPdDJMd3R3SDAyQVBaUEZwREQ0WFFIUGhvSEc1eW05aE51N05QQjlwQTNXeTNkOWNPeFNHZjhaclM4QkVtbVZpTWVPYm82eFVWbnhCS2pZODhVbXVUVWJjLXAtWFlhSGdmTHpWOThR?oc=5"
+      "src": "https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7",
+      "signal_type": "source-linked signal"
+    },
+    {
+      "name": "Steve Sosnick",
+      "role": "Chief Strategist",
+      "org": "Interactive Brokers",
+      "cat": "Market commentary",
+      "date": "2026-12-22",
+      "published": "2026-12-22T12:15:05Z",
+      "themes": [
+        "Anthropic volatility",
+        "Nasdaq-100 inclusion",
+        "share lockups"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Sosnick cautioned investors against overinterpreting Anthropic's sharp trading moves, attributing volatility partly to the mechanics of its index inclusion.",
+          "k": true
+        }
+      ],
+      "src": "https://www.axios.com/2026/12/22/anthropic-nasdaq-100-stock",
+      "signal_type": "source-linked signal"
     },
     {
       "name": "Sam Altman",
@@ -50,22 +70,22 @@
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 14:18:25 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-22",
+      "published": "Tue, 22 Dec 2026 06:21:37 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
         "#AI",
-        "#AMZN"
+        "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Dan Ives Sees Amazon, Meta, Microsoft and Google Leading 2027 AI Trade, Bets on Magnificent 7 Comeback - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZW55TFk3TnB3ZDVscmZSWXZ1a180djExNGlNeGgwU2hyb1RLdnMwclBtY2JxQVlEdTQxaWR6LTFOcVdzekVhRTNZeGZ1aTRsZW9oWXBJNGdtX0VCNEw0QXZBeU1kUGJBb2wyQmJ6ODNiQ0VWNW1YUFVXN2J2M1Y0QzhtMmV4eUR6SDdKV056ZXMyeUhYOW5BNURRbw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdnAtUTNQaS1uVmNpZ3luVmdEX1JGVmFtdXh2dkp5Vm5zcHRQa3FEbWRaMEJBdU03WUtXbVlmbkZMaVp2Z1VQSzZ6dlh0LUR2OGVZLWN3a1drcjZiQ2FBazFQSENQNUNtYW9qOXFXWm9RWFkzTVhvbmdmSlNGYnR5dGd0OVJaZ2d4dXhrZXE2YWpwRmc5TUE3MzBDUFlRQ0ozdmwzWUV0Yk5NSzhIdGdHWlpRVmpPajdQS3k1RUI3Z0hZZlVoRGZfb2taeUk1ME42WDZ1MkxmcXVlb0VFUUx4RURmeV85R2lpQmUzdg?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -90,35 +110,13 @@
       "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXk2THZoSVRBSlJrdzA3VXplQzBTd1kwSWN0RDdMRHQzUXotcHZmU3NpaDB6R3VHLUJCMVQ3aUxMVE9JQlpSSmRHSmxvNUZjWUdRNnl3Nkh3YkdZb3RmTEVsN2hEWVRPRkhqbExQd1N1aVB1dHZrQWc5dVlzV3U3QU00ZHczYTk5dHdYM2FuT3Fhc3JNTzZ6Sg?oc=5"
     },
     {
-      "name": "Chamath Palihapitiya",
-      "role": "Investor",
-      "org": "Social Capital",
-      "cat": "Investor",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 16:03:56 GMT",
-      "source_name": "Investor Junkie",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI",
-        "#BE"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Chamath Palihapitiya roasts Buffett’s $160B will, says copying it would be a ‘testament to my failure as a father’ - Investor Junkie",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEJCZjVKblRyNU42WjN6TnpiUUJiQkQwMzR2RHhlYW40RjRVZUpHRUpLaGRtT2pZTHhPeGYtdmFnd1AzNUZlanhXSWVCUDRJRFNuOWlyR2hLWWVDalYtX0t1MEwtVWZIZEJZdF9zemNlc3RhRV8tU1VyS1hTdy1xNUZVX3ZhRFFKazB1emJiWTNORHFZRU9DeHcteXlya1MycTBqQQ?oc=5"
-    },
-    {
       "name": "Alex Karp",
       "role": "CEO",
       "org": "Palantir",
       "cat": "CEO",
       "date": "2026-12-22",
-      "published": "Mon, 21 Dec 2026 20:00:58 GMT",
-      "source_name": "GuruFocus",
+      "published": "Tue, 22 Dec 2026 13:39:37 GMT",
+      "source_name": "Kalkine",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -127,33 +125,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion - GuruFocus",
+          "t": "Headline signal (not a direct quote): Is Palantir (NASDAQ:PLTR) Gaining Ground Today After Alex Karp's Year-End Message? - Kalkine",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUpJazEtOUVhendmUUZxRmVaRERnOUFRSTVIZWpRc0dfb183dWpYcFhKNkJMVXNPaDBjZlpLRjZ2c2VOV25SV3BXaWFDU3lZZTRZT3hNQU9ONU9XRzZnMHh5RkNrT3J2NE1ZcGN3VUl5SkhxTlNDRi1UNTlkTHpEVGszNEZGYnJnbjg0MG45LUI5TEdFVEVPN2RQSWVCZ0RneGVwa2o1REZwS0poZmc?oc=5"
-    },
-    {
-      "name": "Elon Musk",
-      "role": "CEO",
-      "org": "Tesla / xAI / SpaceX",
-      "cat": "CEO",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 16:35:00 GMT",
-      "source_name": "BigGo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#TSLA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Tesla's $1.5 Trillion Valuation Hinges on Robots, Not Cars, as Musk Eyes 5% Auto Revenue Share - BigGo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xcnRQTGVwLTFHMjF3cWRiUHBYaEp1a3ZRME9BX3h3YWRyVFdxSTh4Z2pOQk5YZ2x0QUxkUGZjSE5KUmJ1X3I1T3psR0toMnZyRDUwQnVHempyUTl2R3FoREctYTlXWHBlRl9kOUsxakkxbkMxV0E?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2tpc0ZzQnF5Z1NHNEdpZTN1WXh3SmtudEktOGctTjFfT1B1OHVWRlAxTU9qdGR1M1BPZUxsQVh2NmVRNHpscm5BdDRjRnZ2VlcxQ2hjdUluUjVZdklBRmlLRTFkZUdmTXR1bzFtaUVzeGdvdG1KWmVRempKczVyaXRzWElReUVOckRKVXlVREZmV0lDV19LQ3NZd3paVWY3V1d6dUVUclFjazgzTlJEZXlzQmhvMkF3MUdQaXBVdnhKQXphUlhmVA?oc=5"
     },
     {
       "name": "Mark Zuckerberg",
@@ -161,21 +137,21 @@
       "org": "Meta",
       "cat": "CEO",
       "date": "2026-12-22",
-      "published": "Mon, 21 Dec 2026 22:06:00 GMT",
-      "source_name": "Bloomberg Law News",
+      "published": "Tue, 22 Dec 2026 12:39:00 GMT",
+      "source_name": "24/7 Wall St.",
       "signal_type": "source-linked headline",
-      "relevance_score": 8,
+      "relevance_score": 12,
       "themes": [
         "#AI",
-        "#META"
+        "#AVGO"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Zuckerberg Stonewalling in Meta Restructuring Case, Funds Allege - Bloomberg Law News",
+          "t": "Headline signal (not a direct quote): Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big Share of It - 24/7 Wall St.",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOEZQR2ZzYkNHUWJVN29DZV9GWk5MRDFPSWFBZlAtbGJjNVViM1pSRDctcVVrZDdGOWlIX21tR3ZsQjJXeXBlNlJzb1BDZkdVa0FJNkJmckJVblR0R09NbjRyeG90VDF2VFhBeGUweDVIRDFsVDllbmhESnU2RjkyS3NfT2ZmdlRiQS1xTVNGdVNKVzVQQ1pzaXRDZGktZw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVFpDWTZiR3pMckpUXzFsRHB5MFlybFVEaU1DVFBxQksycm1CeGNNcVI0Z3haZTJrSWNNMHV6TjV2a2ltNVdHU1ZLMW9RQUwzeDNYYjJvNkJvRmZndWQ1dGJxb1cwME5DZ0tEeWRmakp6VzZ4bHkySkRXSXR2RXZaUkhIRUJ1Z0lOTnNUbDl5UjNYTzl2SjBORTl4cGNnLWp6OGdiOFZxbnJfUmEzU1hGano4RmNFamxrcnBSN1U4ekNkTzVlSzdvNjZEdl93TEx1OV9PbFB2S0s5NmM?oc=5"
     },
     {
       "name": "Sundar Pichai",
@@ -204,22 +180,22 @@
       "role": "CEO",
       "org": "Amazon",
       "cat": "CEO",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 17:48:45 GMT",
-      "source_name": "TIKR.com",
+      "date": "2026-12-22",
+      "published": "Tue, 22 Dec 2026 16:45:10 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
-      "relevance_score": 10,
+      "relevance_score": 11,
       "themes": [
         "#AI",
         "#AMZN"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer: Jassy Sees Inference Costs Falling “at Least Another 90%.” That Plays to Amazon’s Trainium - TIKR.com",
+          "t": "Headline signal (not a direct quote): Amazon CEO Andy Jassy Warns ‘We Don’t Know How to Operate That Way’ as NYC Shoppers Face a Possible $5 Fe - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjRySFQzTHZ4Yi1DMGlhX3FvUjN4eld2R0Q4aGwxUDcxejQtRDFMVDQ2OWdBNVQ1anBzOHU2VkZsN0swaXJlTk9BVUJGWmxLV3VMWnFUeVRRbkk2Y3Z0emJDMlJiMU1PWl9MejA1aUMzUmtSODF4TTlKZU9ocWJMblMwcFR2YTN5a0dfU0tvVQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXRialFCbG5YdVpoYzJ0VnJJVVJXTFh4V1hYUWpjN3VFSXJNbGhYWGh5ZndxMHVqQ3p6S0pQOGR0eDBxMGRxTGNIUWJXN1doVXhZbTJTVG5HVFVTb1ZxLUpac19odWFHUkNOZnNqVVNoaEREcXZ6WU5VNHp2bDBHRndrRWdYZDhBREpMNEZpdjNmSHFTa3VmaDN0RFVBdmR2SHBkMEszOTZTVk0xanp5NGhQZjVYVzZBdkRJQkdJSUM4aXp0QVZvSzJqUk1lWmtCVmNlUkltWmI3b1BpdHhoQ1pFekNSY2ZMRHpBMVF0V1oxenF6MUtpemh6akZhcktqT3RfUVFlLTdEQXdLLWxBZ3F3TGNaSUxNcVk4?oc=5"
     },
     {
       "name": "Hock Tan",
@@ -249,8 +225,8 @@
       "org": "Intel",
       "cat": "CEO",
       "date": "2026-12-22",
-      "published": "Mon, 21 Dec 2026 19:46:32 GMT",
-      "source_name": "TipRanks",
+      "published": "Tue, 22 Dec 2026 16:52:00 GMT",
+      "source_name": "digitimes",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -258,11 +234,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Crescent Island GPUs a Big Seller, Notes Lip-Bu Tan; Intel Stock (NASDAQ:INTC) Slips - TipRanks",
+          "t": "Headline signal (not a direct quote): Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment - digitimes",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT045SnJfVHNWcXRsX2cwaC1zaVVpU09tTVNSOC1KdEN3NGFjRVQtcW1kd1ZwSENPYWFyUmQxeWxmejFNLVZkT2lrUTFacmxpSUtoUDhwWkpTUGkxQlZLVWNhX2RVX3R2ZXVjeGhVMXJOaThiUHhnbW9DTTZCTXRqNG1RbkhEZ2dFMWNGWF9la2lqRkkwVHkyQjdNZWJadW1OWnNKRGtIQUpuWDU1MFE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0JEUXh1TkFudjZPYmVUS0s4SEV1VjYybC03S2x5OWZ5OTJFVGRyLVRCNG10aDVsTG81Zno1c3RQOVNVQkNtdzdWdnpJenAyWWFLMkM2MC0xVVNsSGVLSmd3TXRJU0tpeWRmUWFFbjZCbUhUcmVsVlVyLTV1czNHdHFnNU5BX2hTLVg3X3hB?oc=5"
     },
     {
       "name": "Larry Ellison",
@@ -270,7 +246,7 @@
       "org": "Oracle",
       "cat": "CEO",
       "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 05:58:57 GMT",
+      "published": "Tue, 22 Dec 2026 05:58:50 GMT",
       "source_name": "Business Standard",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
@@ -291,29 +267,29 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-22",
-      "published": "Tue, 22 Dec 2026 04:07:00 GMT",
+      "published": "Tue, 22 Dec 2026 16:56:52 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 17,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVJbGNlSmNjNUtFOWxXc0RsM09KUmVfbzJrYUdtd3gxZmctUkpIa1FzdkVYT3EzUmlxRDJZdmhSOEc4bW96OHY3TFpSOFEwbl9PSGNYdjVkVVhscWJiZjhFYUZtVk1KM3VnLVliX2RsejNZeTZFLTRaLTVib3J0YUtFQ05QLXVGd1Qwdk5LWVN2dTM1bkxFb1VlU0h6QQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGs2OG1YbzU4ZldtM1kyeTJNclkybnFqblFQei0xQVdDajVFV2RkSmY0cnpwWDYxWGdtcnhUcG44UmRBVjdKcXc0VS1MMWFBeDZ3NU4yZG9KQkpNUVZ0RDlpdnYweWJXdzE2bTFSZkpnVEEwcWJ1UE9WSDl5SFEtMXhSaXpvOTdVcTJzbktsX0tiTFdqd1E?oc=5"
     },
     {
       "name": "Jim Cramer",
       "role": "Host",
       "org": "CNBC",
       "cat": "Analyst",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 16:41:33 GMT",
+      "date": "2026-12-22",
+      "published": "Tue, 22 Dec 2026 16:25:16 GMT",
       "source_name": "CNBC",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
@@ -322,33 +298,33 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer's list of stocks to buy — and names to trim — right now - CNBC",
+          "t": "Headline signal (not a direct quote): Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market - CNBC",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXNLU3FTdGtzdXJub1BERWM4blFHYnhyMDNUc3BHdHRRdk5SVXJNWW9BYU1Id2Z5bDJEWFhKbElUYnpMVTlxNXJCVllKalRqS2R3d0NBS3Y5Q3QyZzl4OEpmYktDVXVhQnc0NV9yLUJkdlkxRmQyeHM0TlVyQnlvZmNsR3h6WkZpeE5fRXFVME5TR0pEZTYzZW5RYk44dThWR1FCQjNaZkIyVXZ0c2VJSDh3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR1h1TXBGemRUckY0a2RYX3M0emxTQ3JTcjNfNVJqRGtBTW5MN1VEQ1BIVE9lRFV0OTJnU3l6Qmxoak1MX1pIQ2JKUnpvTjZTdF9CbG8zclF6cTM2UnpqNGgtemV6NS1oazJMY09lV3lJVXF6TFcwVnVuVmxzYWVBc0pNTTVGVnQ3ZjBPZDJTTnFISU1zTWNkVXU5cXV3eEdqME5velhEOWE5dWY4cEJoZnhaMUJybVVuYVhrYUVVRnZvaUpJeHdN?oc=5"
     },
     {
       "name": "Gene Munster",
       "role": "Managing Partner",
       "org": "Deepwater Asset Management",
       "cat": "Investor",
-      "date": "2026-12-21",
-      "published": "Mon, 21 Dec 2026 18:25:00 GMT",
-      "source_name": "CNBC",
+      "date": "2026-12-22",
+      "published": "Tue, 22 Dec 2026 12:06:31 GMT",
+      "source_name": "TradingView",
       "signal_type": "source-linked headline",
-      "relevance_score": 13,
+      "relevance_score": 12,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia is higher risk but biggest potential for 2027, says Deepwater Asset's Gene Munster - CNBC",
+          "t": "Headline signal (not a direct quote): Gene Munster Names Nvidia His Top 2027 Pick, Sees Over 75% Revenue Growth Despite ‘Whisper Numbers’ of 55%-65% - TradingView",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc21mWE1EcFZ3blZNWjUwUmo1SGlPd2RZTzZ0eTJ1LXlRNldnUGp3dldfanh2SEhIM2RqMjdlVnpILUc1QUdyNkZZZ2d1ckctSEdlcUQ1amRybjZsLXVZcDFSeF9rUzd4TF9CeGpvWERMekk1SEZYRXFtV29uaFlhTDBWVXlHeW9MM0EtZGFPaUYxUnVOZHM2WnBGSHJpU013dzVmUUtHck85dHNtSTM0ZzdsT2JmYXE3VHBRZU8yeWdYWUZoT2llMWZ3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeWp5TkhoVmpZU2lWeUlTelRpTm9uWVI4T1lzbXNQNzJENkwwa0tpajJaQ2ZfUi1ucTU5N19MRHRmT242TmFQUnZCWjRyVXpvb2NiOVZfR01pYzVsWkFOXzdoRzFUSWNmMlhmNE9PWE80S3B1S1pFUmd2UWRjbkw4SDNwZzR1czF2SFlaaHVlcWRWTnJ5aWJjSi1iOEZKbkhyV0lra2dXWUlzeUxEMTlUb241Q2RFSTJhNVZCMmZSaERFX2N3ejFNQTV0SUp1T0hDWUluQjdvd2d2T245cE5HTUdTbm5pWS1peGZuLVY2RVRKTEtpVXc?oc=5"
     },
     {
       "name": "Beth Kindig",
@@ -357,28 +333,47 @@
       "cat": "Analyst",
       "date": "2026-12-22",
       "published": "Tue, 22 Dec 2026 07:33:00 GMT",
-      "source_name": "Yahoo Finance",
+      "source_name": "TradingView",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage - TradingView",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2NxNnN4ZE1lX2ZZOE05VVlJUV9uazFqU2REaUFJcF91S0Q0WXdpbE5DMFN1QUVEYjZEcVBBcmRPSlo5ZGNHdEIzT0JIb0h3T1Z4S21UdVJYVk9zRG5DVUpQcnl0Z0NnY0FRMExBRGJOc1UwQzVsSXBsaUhpY3hRdjVJTG9nLTZYZVJ0OFZoRnhEUVZI?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNGlIM1lCZkh5LU5vb2FudG14VkJJMVpicG10cUZCZnZyaWs4N3hqZGk5bWQ1TzFRYjVrTms2WFIzeGotcXhmam5nejVrWTY1NnI5d1hmTmZmaUYyN3E1ZHc3b0dhZUJNV2pndVZMOU52QTd5ck1ua2Y4azZMTDFmR0xKWW8wQm9McHVPaTA2UV9aYnFlZlN2WkNQNlZJXzVSa096Wk9GMFVPN1RER0ZVNWg2aWY5VnEwa0dHNGQ5OE5tcXJFcjdaSDNrZjhaZnVDMG40ZVFNNFZkYmtneXNWeEdHd1U2M1k?oc=5"
+    },
+    {
+      "name": "Vivek Arya",
+      "role": "Senior Analyst",
+      "org": "Bank of America",
+      "cat": "Analyst",
+      "date": "2026-12-22",
+      "published": "Tue, 22 Dec 2026 18:27:40 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#MU"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Opinion: AI Spending Could “Decelerate a Lot” in 2028, per BofA’s Vivek Arya. Micron’s Half-Booked 2028 Has to Carry It - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTTQ4ZGtWQ0J2QmhtNmVLVENDMFYzc0JNcFdlTjlOX2hnZ2JIM1o1bnI2RFFnV3o1Vk9PODB6SE8xYVI5X0xVek8ycV84TzJBNW5QSXMwVzYtX1BnMkNTX0EtSHBsNmtHckRuTGlBdFE4cnhfMzZnaGlOUW1xZkFCMGpsUkNYSnZPcVM5SzBvdUwtTmVLSDVhM3RuOHBUUUU0MC1hV2hlR2xhM2h4dlNiT29ObUdmaVV2LURPUVU5MmZWVFJUeDRlWHVkMldkRkZwN0FJM1Bn?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
   "fresh_signal_count": 17,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
