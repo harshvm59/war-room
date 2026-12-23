@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:00:46.039420+05:30",
+  "updated_at": "2026-12-24T01:14:40.180277+05:30",
   "source": "yahoo+local-ta+rules",
   "items": [
     {
@@ -11,17 +11,17 @@
       "holding": {
         "units": 120.4368694,
         "avg_cost": 81.58,
-        "current_price": 141.44000244140625,
-        "prev_close": 141.22,
+        "current_price": 138.9600067138672,
+        "prev_close": 141.44,
         "invested": 9825.24,
-        "current_value": 17034.59,
-        "pnl_pct": 73.38,
-        "price_as_of": "2026-12-22T21:00:00+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:44.981422+05:30"
+        "current_value": 16735.91,
+        "pnl_pct": 70.34,
+        "price_as_of": "2026-12-23T19:44:37+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:38.965892+05:30"
       },
       "ta": {
-        "rsi14": 46.23,
-        "macd": -10.634,
+        "rsi14": 44.74,
+        "macd": -9.577,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -29,10 +29,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.71,
-        "ret_1d": 0.16,
-        "ret_5d": 14.42,
-        "ret_20d": 12.67
+        "vol_ratio_20d": null,
+        "ret_1d": -1.75,
+        "ret_5d": 16.56,
+        "ret_20d": -15.81
       },
       "thesis_note": "+155% from avg $86. Blackwell demand unprecedented — TSMC CoWoS booked through 2027. Hold entire position. Next DCA add only on -15% dip to ~$187. Do NOT sell."
     },
@@ -45,17 +45,17 @@
       "holding": {
         "units": 29.5019011,
         "avg_cost": 158.7,
-        "current_price": 358.0400085449219,
-        "prev_close": 355.06,
+        "current_price": 347.489990234375,
+        "prev_close": 358.04,
         "invested": 4681.95,
-        "current_value": 10562.86,
-        "pnl_pct": 125.61,
-        "price_as_of": "2026-12-22T21:00:02+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.056590+05:30"
+        "current_value": 10251.62,
+        "pnl_pct": 118.96,
+        "price_as_of": "2026-12-23T19:44:35+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.056345+05:30"
       },
       "ta": {
-        "rsi14": 50.34,
-        "macd": -10.197,
+        "rsi14": 46.97,
+        "macd": -9.321,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -63,10 +63,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.74,
-        "ret_1d": 0.84,
-        "ret_5d": 10.78,
-        "ret_20d": 12.34
+        "vol_ratio_20d": null,
+        "ret_1d": -2.95,
+        "ret_5d": 9.48,
+        "ret_20d": -4.43
       },
       "thesis_note": "+158% from avg $160. Best semiconductor value at 15x fwd P/E. CoWoS packaging monopoly for NVDA/AVGO/AMD. $300/month DCA on dips below $390."
     },
@@ -79,17 +79,17 @@
       "holding": {
         "units": 26.7307332,
         "avg_cost": 247.86,
-        "current_price": 391.5400085449219,
-        "prev_close": 393.33,
+        "current_price": 394.4150085449219,
+        "prev_close": 391.54,
         "invested": 6625.48,
-        "current_value": 10466.15,
-        "pnl_pct": 57.97,
-        "price_as_of": "2026-12-22T21:00:00+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.119659+05:30"
+        "current_value": 10543.0,
+        "pnl_pct": 59.13,
+        "price_as_of": "2026-12-23T19:44:36+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.123907+05:30"
       },
       "ta": {
-        "rsi14": 54.62,
-        "macd": -1.956,
+        "rsi14": 55.6,
+        "macd": -0.469,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -97,10 +97,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.52,
-        "ret_1d": -0.46,
-        "ret_5d": 7.99,
-        "ret_20d": 13.22
+        "vol_ratio_20d": null,
+        "ret_1d": 0.73,
+        "ret_5d": 7.71,
+        "ret_20d": 2.32
       },
       "thesis_note": "TRIM — +71% at $455, ~11% portfolio weight. Robotaxi valuation priced in. Use $455–470 bounce to trim 25% (~$3,100). Redeploy into MU/CEG/AVGO."
     },
@@ -113,17 +113,17 @@
       "holding": {
         "units": 16.6591677,
         "avg_cost": 405.93,
-        "current_price": 722.489990234375,
-        "prev_close": 712.46,
+        "current_price": 731.2249755859375,
+        "prev_close": 722.49,
         "invested": 6762.46,
-        "current_value": 12036.08,
-        "pnl_pct": 77.98,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.174865+05:30"
+        "current_value": 12181.6,
+        "pnl_pct": 80.14,
+        "price_as_of": "2026-12-23T19:44:34+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.195786+05:30"
       },
       "ta": {
-        "rsi14": 66.54,
-        "macd": 18.532,
+        "rsi14": 67.98,
+        "macd": 21.445,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -131,10 +131,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.8,
-        "ret_1d": 1.41,
-        "ret_5d": 9.61,
-        "ret_20d": 28.82
+        "vol_ratio_20d": null,
+        "ret_1d": 1.21,
+        "ret_5d": 11.18,
+        "ret_20d": 22.36
       },
       "thesis_note": "+42% from avg $430. Llama 4 multimodal + AI Ads revenue +27% YoY. Reality Labs losses narrowing. $200/month DCA. Add aggressively on dips below $570."
     },
@@ -147,17 +147,17 @@
       "holding": {
         "units": 20.3693336,
         "avg_cost": 186.7,
-        "current_price": 290.1600036621094,
-        "prev_close": 282.49,
+        "current_price": 289.32000732421875,
+        "prev_close": 290.16,
         "invested": 3802.95,
-        "current_value": 5910.37,
-        "pnl_pct": 55.42,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.232735+05:30"
+        "current_value": 5893.26,
+        "pnl_pct": 54.97,
+        "price_as_of": "2026-12-23T19:44:38+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.297441+05:30"
       },
       "ta": {
-        "rsi14": 54.18,
-        "macd": -4.521,
+        "rsi14": 53.58,
+        "macd": -3.353,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -165,10 +165,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.6,
-        "ret_1d": 2.72,
-        "ret_5d": 8.84,
-        "ret_20d": 9.37
+        "vol_ratio_20d": null,
+        "ret_1d": -0.29,
+        "ret_5d": 10.19,
+        "ret_20d": 2.56
       },
       "thesis_note": "+104% — doubled! Gemini 2.0 + TPU v5 driving Search AI monetization. Waymo expanding 10 cities. $200/month. Add dips below $370."
     },
@@ -181,17 +181,17 @@
       "holding": {
         "units": 26.2016724,
         "avg_cost": 184.65,
-        "current_price": 269.6199951171875,
-        "prev_close": 264.38,
+        "current_price": 272.2699890136719,
+        "prev_close": 269.62,
         "invested": 4838.14,
-        "current_value": 7064.49,
-        "pnl_pct": 46.02,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.296216+05:30"
+        "current_value": 7133.93,
+        "pnl_pct": 47.45,
+        "price_as_of": "2026-12-23T19:44:39+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.368629+05:30"
       },
       "ta": {
-        "rsi14": 60.69,
-        "macd": 1.03,
+        "rsi14": 62.42,
+        "macd": 2.067,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -199,10 +199,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.93,
-        "ret_1d": 1.98,
-        "ret_5d": 6.45,
-        "ret_20d": 9.24
+        "vol_ratio_20d": null,
+        "ret_1d": 0.98,
+        "ret_5d": 8.53,
+        "ret_20d": 6.61
       },
       "thesis_note": "+41% from avg $195. AWS Bedrock AI inference compounding. Project Kuiper launching. $200/month — add aggressively below $260."
     },
@@ -215,17 +215,17 @@
       "holding": {
         "units": 47.887162,
         "avg_cost": 90.87,
-        "current_price": 207.0399932861328,
-        "prev_close": 204.26,
+        "current_price": 207.60000610351562,
+        "prev_close": 207.04,
         "invested": 4351.51,
-        "current_value": 9914.56,
-        "pnl_pct": 127.84,
-        "price_as_of": "2026-12-22T21:00:00+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.351685+05:30"
+        "current_value": 9941.38,
+        "pnl_pct": 128.46,
+        "price_as_of": "2026-12-23T19:44:36+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.428456+05:30"
       },
       "ta": {
-        "rsi14": 68.84,
-        "macd": 6.274,
+        "rsi14": 69.09,
+        "macd": 7.372,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -233,10 +233,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.91,
-        "ret_1d": 1.36,
-        "ret_5d": 17.71,
-        "ret_20d": 44.29
+        "vol_ratio_20d": null,
+        "ret_1d": 0.27,
+        "ret_5d": 16.66,
+        "ret_20d": 30.27
       },
       "thesis_note": "+51% from avg $92. AIP platform — 85% US commercial revenue growth. Rule of 40 = 145%. Government contracts expanding NATO. Do NOT add above $140."
     },
@@ -249,17 +249,17 @@
       "holding": {
         "units": 7.2633429,
         "avg_cost": 393.21,
-        "current_price": 458.760009765625,
-        "prev_close": 452.15,
+        "current_price": 459.0899963378906,
+        "prev_close": 458.76,
         "invested": 2856.02,
-        "current_value": 3332.13,
-        "pnl_pct": 16.67,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.419517+05:30"
+        "current_value": 3334.53,
+        "pnl_pct": 16.75,
+        "price_as_of": "2026-12-23T19:44:38+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.510770+05:30"
       },
       "ta": {
-        "rsi14": 46.02,
-        "macd": -17.408,
+        "rsi14": 46.16,
+        "macd": -15.398,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -267,10 +267,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.64,
-        "ret_1d": 1.46,
-        "ret_5d": 7.14,
-        "ret_20d": -5.32
+        "vol_ratio_20d": null,
+        "ret_1d": 0.07,
+        "ret_5d": 8.72,
+        "ret_20d": -6.78
       },
       "thesis_note": "FLAT at -0.1% from avg $422 — ONLY red position. Best DCA entry in portfolio. Copilot seats growing 25% QoQ. Azure AI market share gaining. $500/month NOW."
     },
@@ -283,17 +283,17 @@
       "holding": {
         "units": 10.7795082,
         "avg_cost": 194.3,
-        "current_price": 504.94000244140625,
-        "prev_close": 512.84,
+        "current_price": 479.5400085449219,
+        "prev_close": 504.94,
         "invested": 2094.46,
-        "current_value": 5443.0,
-        "pnl_pct": 159.88,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.480370+05:30"
+        "current_value": 5169.21,
+        "pnl_pct": 146.8,
+        "price_as_of": "2026-12-23T19:44:39+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.589106+05:30"
       },
       "ta": {
-        "rsi14": 56.25,
-        "macd": -2.513,
+        "rsi14": 51.9,
+        "macd": -1.071,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -301,10 +301,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.87,
-        "ret_1d": -1.54,
-        "ret_5d": 23.61,
-        "ret_20d": 18.98
+        "vol_ratio_20d": null,
+        "ret_1d": -5.03,
+        "ret_5d": 15.33,
+        "ret_20d": 5.75
       },
       "thesis_note": "+163% from avg $178 — biggest winner. MI325X HBM3E ramping. Data center revenue $3.7B growing 80% YoY. TOO EXPENSIVE to add now. Add only on dips below $440."
     },
@@ -317,17 +317,17 @@
       "holding": {
         "units": 24.7719091,
         "avg_cost": 107.96,
-        "current_price": 256.1199951171875,
-        "prev_close": 255.14,
+        "current_price": 256.6000061035156,
+        "prev_close": 256.12,
         "invested": 2674.38,
-        "current_value": 6344.58,
-        "pnl_pct": 137.24,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.535949+05:30"
+        "current_value": 6356.47,
+        "pnl_pct": 137.68,
+        "price_as_of": "2026-12-23T19:44:37+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.651534+05:30"
       },
       "ta": {
-        "rsi14": 57.59,
-        "macd": 2.846,
+        "rsi14": 57.78,
+        "macd": 3.735,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -335,10 +335,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.56,
-        "ret_1d": 0.38,
-        "ret_5d": 12.66,
-        "ret_20d": 11.63
+        "vol_ratio_20d": null,
+        "ret_1d": 0.19,
+        "ret_5d": 10.72,
+        "ret_20d": 22.79
       },
       "thesis_note": "+26% from avg $429. ARR growing 22% but slowing. Consider rotating 50% into PANW (stronger AI cyber, better margins). Watch Q2 earnings closely."
     },
@@ -351,17 +351,17 @@
       "holding": {
         "units": 4.6010332,
         "avg_cost": 454.47,
-        "current_price": 800.0,
-        "prev_close": 806.37,
+        "current_price": 769.3800048828125,
+        "prev_close": 800.0,
         "invested": 2091.03,
-        "current_value": 3680.83,
-        "pnl_pct": 76.03,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.633284+05:30"
+        "current_value": 3539.94,
+        "pnl_pct": 69.29,
+        "price_as_of": "2026-12-23T19:44:39+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.734580+05:30"
       },
       "ta": {
-        "rsi14": 54.05,
-        "macd": 9.387,
+        "rsi14": 50.97,
+        "macd": 8.844,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -369,10 +369,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.71,
-        "ret_1d": -0.79,
-        "ret_5d": 8.16,
-        "ret_20d": 34.56
+        "vol_ratio_20d": null,
+        "ret_1d": -3.83,
+        "ret_5d": 3.51,
+        "ret_20d": 8.72
       },
       "thesis_note": "MOST URGENT — +89% from avg $403 and STILL criminally cheap. HBM4 supply tight through 2027. 10x fwd P/E on 61% EPS growth. Target $10K+ position. $500/month mi"
     },
@@ -385,17 +385,17 @@
       "holding": {
         "units": 9.5630937,
         "avg_cost": 222.37,
-        "current_price": 195.0800018310547,
-        "prev_close": 191.81,
+        "current_price": 184.41000366210938,
+        "prev_close": 195.08,
         "invested": 2126.55,
-        "current_value": 1865.57,
-        "pnl_pct": -12.27,
-        "price_as_of": "2026-12-22T21:00:02+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.708427+05:30"
+        "current_value": 1763.53,
+        "pnl_pct": -17.07,
+        "price_as_of": "2026-12-23T19:44:39+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.804934+05:30"
       },
       "ta": {
-        "rsi14": 53.11,
-        "macd": -3.752,
+        "rsi14": 47.97,
+        "macd": -3.497,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -403,10 +403,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 1.04,
-        "ret_1d": 1.7,
-        "ret_5d": 14.36,
-        "ret_20d": 17.35
+        "vol_ratio_20d": null,
+        "ret_1d": -5.47,
+        "ret_5d": 9.62,
+        "ret_20d": -1.04
       },
       "thesis_note": "+57% from avg $221. Data center cooling backlog $18B+. Liquid cooling orders +280% QoQ. Wait for pullback to $310–325 before adding. Hold entire position."
     },
@@ -419,17 +419,17 @@
       "holding": {
         "units": 5.7591234,
         "avg_cost": 328.84,
-        "current_price": 399.7900085449219,
-        "prev_close": 391.05,
+        "current_price": 396.2398986816406,
+        "prev_close": 399.79,
         "invested": 1893.83,
-        "current_value": 2302.44,
-        "pnl_pct": 21.58,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.777889+05:30"
+        "current_value": 2281.99,
+        "pnl_pct": 20.5,
+        "price_as_of": "2026-12-23T19:44:36+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.881200+05:30"
       },
       "ta": {
-        "rsi14": 69.35,
-        "macd": 13.842,
+        "rsi14": 67.65,
+        "macd": 15.743,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -437,10 +437,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.69,
-        "ret_1d": 2.24,
-        "ret_5d": 14.84,
-        "ret_20d": 31.33
+        "vol_ratio_20d": null,
+        "ret_1d": -0.89,
+        "ret_5d": 13.23,
+        "ret_20d": 26.37
       },
       "thesis_note": "URGENT — +30% from avg $338. Meta 2029 ASIC deal + VMware ARR + AI networking. Triple moat. Too small at $1,887. $420/month until $8,000 position. Add dips belo"
     },
@@ -453,17 +453,17 @@
       "holding": {
         "units": 1.2411067,
         "avg_cost": 1042.3,
-        "current_price": 1408.56005859375,
-        "prev_close": 1434.43,
+        "current_price": 1358.4949951171875,
+        "prev_close": 1408.56,
         "invested": 1293.61,
-        "current_value": 1748.17,
-        "pnl_pct": 35.14,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.846923+05:30"
+        "current_value": 1686.04,
+        "pnl_pct": 30.34,
+        "price_as_of": "2026-12-23T19:44:39+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:39.960882+05:30"
       },
       "ta": {
-        "rsi14": 53.07,
-        "macd": -21.869,
+        "rsi14": 48.34,
+        "macd": -19.763,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -471,10 +471,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.82,
-        "ret_1d": -1.8,
-        "ret_5d": 10.77,
-        "ret_20d": 11.24
+        "vol_ratio_20d": null,
+        "ret_1d": -3.55,
+        "ret_5d": 6.8,
+        "ret_20d": -1.83
       },
       "thesis_note": "+61% from avg $1,012. Now 1.04 units. EUV monopoly — EVERY AI chip requires ASML machines. Irreplaceable. $200/month forever. Target 3 units ($5,000 position)."
     },
@@ -487,17 +487,17 @@
       "holding": {
         "units": 5.2512221,
         "avg_cost": 261.82,
-        "current_price": 280.7300109863281,
-        "prev_close": 273.67,
+        "current_price": 281.7099914550781,
+        "prev_close": 280.73,
         "invested": 1374.87,
-        "current_value": 1474.18,
-        "pnl_pct": 7.22,
-        "price_as_of": "2026-12-22T21:00:01+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.912865+05:30"
+        "current_value": 1479.32,
+        "pnl_pct": 7.6,
+        "price_as_of": "2026-12-23T19:44:26+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:40.039138+05:30"
       },
       "ta": {
-        "rsi14": 62.75,
-        "macd": 1.732,
+        "rsi14": 63.1,
+        "macd": 3.665,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -505,10 +505,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.67,
-        "ret_1d": 2.58,
-        "ret_5d": 19.1,
-        "ret_20d": 18.25
+        "vol_ratio_20d": null,
+        "ret_1d": 0.35,
+        "ret_5d": 16.27,
+        "ret_20d": 11.91
       },
       "thesis_note": "URGENT — only +8% from avg $289. 3.02 units now. Microsoft 20yr PPA + Three Mile Island restart + Amazon data center nuclear deals. Nuclear repricing just start"
     },
@@ -521,17 +521,17 @@
       "holding": {
         "units": 4.2668549,
         "avg_cost": 230.61,
-        "current_price": 210.72000122070312,
-        "prev_close": 212.87,
+        "current_price": 214.39999389648438,
+        "prev_close": 210.72,
         "invested": 983.98,
-        "current_value": 899.11,
-        "pnl_pct": -8.62,
-        "price_as_of": "2026-12-22T21:00:03+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:45.973329+05:30"
+        "current_value": 914.81,
+        "pnl_pct": -7.03,
+        "price_as_of": "2026-12-23T19:44:38+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:40.115428+05:30"
       },
       "ta": {
-        "rsi14": 55.61,
-        "macd": 1.332,
+        "rsi14": 56.83,
+        "macd": 2.606,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -539,10 +539,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.56,
-        "ret_1d": -1.01,
-        "ret_5d": 19.29,
-        "ret_20d": 47.99
+        "vol_ratio_20d": null,
+        "ret_1d": 1.75,
+        "ret_5d": 20.34,
+        "ret_20d": 27.51
       },
       "thesis_note": "Lottery ticket — +8% at $267. Solid-oxide fuel cells for AI data centers. $467 correctly sized. Wait for 2 consecutive earnings beats before adding. Do NOT size"
     },
@@ -555,17 +555,17 @@
       "holding": {
         "units": 5.3863028,
         "avg_cost": 142.88,
-        "current_price": 230.6699981689453,
-        "prev_close": 226.2,
+        "current_price": 230.8000030517578,
+        "prev_close": 230.67,
         "invested": 769.59,
-        "current_value": 1242.46,
-        "pnl_pct": 61.44,
-        "price_as_of": "2026-12-22T21:00:03+00:00",
-        "price_retrieved_at": "2026-12-23T07:00:46.038098+05:30"
+        "current_value": 1243.16,
+        "pnl_pct": 61.53,
+        "price_as_of": "2026-12-23T19:44:31+00:00",
+        "price_retrieved_at": "2026-12-24T01:14:40.177975+05:30"
       },
       "ta": {
-        "rsi14": 69.74,
-        "macd": 8.64,
+        "rsi14": 69.79,
+        "macd": 10.019,
         "macd_signal": null,
         "macd_hist": null,
         "sma20": null,
@@ -573,10 +573,10 @@
         "sma200": null,
         "vs_sma50_pct": null,
         "vs_sma200_pct": null,
-        "vol_ratio_20d": 0.8,
-        "ret_1d": 1.98,
-        "ret_5d": 21.9,
-        "ret_20d": 37.61
+        "vol_ratio_20d": null,
+        "ret_1d": 0.06,
+        "ret_5d": 21.17,
+        "ret_20d": 29.44
       },
       "thesis_note": "-1.2% from avg $147. 3.62 units now. 800G AI networking upgrade cycle just starting. Every hyperscaler GPU cluster needs Arista. $150/month DCA. Add dips below "
     }
