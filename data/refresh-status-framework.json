@@ -1,15 +1,15 @@
 {
   "feed": "framework",
-  "status": "degraded",
-  "last_attempt_at": "2026-12-22T08:54:30.653828+05:30",
+  "status": "failed",
+  "last_attempt_at": "2026-12-23T08:09:55.118726+05:30",
   "last_success_at": "2026-12-22T08:55:28.255022+05:30",
   "error": {
-    "code": "fundamentals_unverified",
-    "message": "AI summary with linked sources; financial figures are not independently reconciled."
+    "code": "refresh_failed",
+    "message": "Refresh failed (ValueError). See the linked workflow logs."
   },
   "source": "openai+web_search+yahoo-chart+tom-7q",
   "outputs": [
     "framework.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/50962757188"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/51230198204"
 }
