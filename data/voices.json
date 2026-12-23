@@ -1,49 +1,7 @@
 {
-  "updated_at": "2026-12-24T01:11:25.097464+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-24T03:35:52.664918+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Dario Amodei",
-      "role": "CEO",
-      "org": "Anthropic",
-      "cat": "AI safety and operational risk",
-      "date": "2026-12-23",
-      "published": "2026-12-23T12:07:55-05:00",
-      "themes": [
-        "AI model safety",
-        "rogue-agent risk",
-        "monitoring systems"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Amodei has characterized the current AI-development period as unusually hazardous while emphasizing Anthropic’s mitigation and monitoring work.",
-          "k": true
-        }
-      ],
-      "src": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Donald Trump",
-      "role": "President of the United States",
-      "org": "U.S. government",
-      "cat": "AI-chip export policy",
-      "date": "2026-12-23",
-      "published": "2026-12-23T15:08:21Z",
-      "themes": [
-        "advanced AI-chip exports",
-        "China restrictions",
-        "semiconductor stocks"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Trump warned that tighter restrictions on advanced AI-chip sales to foreign adversaries could substantially pressure chip stocks and domestic chip businesses.",
-          "k": true
-        }
-      ],
-      "src": "https://www.thedailybeast.com/trump-80-fires-off-frantic-2-am-text-in-full-blown-nvidia-panic",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
@@ -115,8 +73,8 @@
       "org": "Microsoft",
       "cat": "CEO",
       "date": "2026-12-23",
-      "published": "Wed, 23 Dec 2026 09:33:01 GMT",
-      "source_name": "Jamaica Gleaner",
+      "published": "Wed, 23 Dec 2026 09:08:43 GMT",
+      "source_name": "AI Insider",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -125,11 +83,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence - Jamaica Gleaner",
+          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella Urges AI Labs to Put Cyber Defense Ahead of Finding Exploits - AI Insider",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVHFiSkhrd3F0Uk4wdXBoanpaVXF0M0dPTkttYlk1cXNuTUVNWHBlWHY3aXdPN2RGbFEwZThZcEcyVnFRbnhjVzNDZS0yY3g0MVpaZXNLbE1FWlVfbGhxcVQ2ZVczNFFHenNqTFRmZTBQMFpVOEpNcGRJVHVSTk83TTZma1NDa3V2ZGtMYXZZYnpmV1c1bjU4V0ROQmZ5eGxqdVF0b1VDRldmU2JJSGgtRjdUeEwtbzM5N0VvNA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcU15U09YbWJhQmlPSmR3Y3JYcFlweWRJNm82cHR5eTBIMXV4dVp2R2pnTzVEanRRQndISmxXaGVuWDY0Tl9qS1ZlLWdneTVxT1R2bGhhVUVENkdxSElIV2tXZzRTejVpOGQyT1FaQUl2SWdzZmFnQm5ISS1OakYwRWYtaGNnbjZFZGpCRkhYNXJ1eUNLenFESHFWQVUwT3cwaUkyY3RIUWl1aXVGQlNlN1RUdE1Nb08xZzYzWHJmcFZ0d1BO?oc=5"
     },
     {
       "name": "Lisa Su",
@@ -372,7 +330,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 17,
+  "fresh_signal_count": 15,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
