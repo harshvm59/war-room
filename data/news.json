@@ -1,83 +1,44 @@
 {
-  "updated_at": "2026-12-24T16:19:17.460006+05:30",
-  "source": "google-news-rss-fallback",
+  "updated_at": "2026-12-25T01:08:53.435001+05:30",
+  "source": "openai+web_search",
   "items": [
     {
-      "ticker": "META",
-      "headline": "META_TITLE_QUOTE - Yahoo Finance",
+      "ticker": "NVDA",
+      "headline": "Trump says he will sign bill cracking down on chip exports",
+      "date": "2026-12-25",
+      "published": "2026-12-24T18:30:00Z",
+      "summary": "The proposed Export Controls Modernization Act would impose additional restrictions on advanced AI-chip sales to China and increase congressional oversight, creating a material policy risk for Nvidia and other U.S. chip companies.",
+      "tag": "regulation/export controls",
+      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "U.S. stocks finish higher as AI-data-center shares steady Wall Street",
       "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 01:57:18 GMT",
-      "summary": "Automated RSS market signal from Yahoo Finance. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+      "published": "2026-12-24T05:03:47Z",
+      "summary": "U.S. equities rose in holiday-shortened trading, while stocks connected to AI-data-center construction helped stabilize the market after recent concerns about interest rates and possible regulation.",
+      "tag": "market/AI infrastructure",
+      "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
     },
     {
       "ticker": "NVDA",
-      "headline": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock? - Nasdaq",
-      "date": "2026-12-23",
-      "published": "Wed, 23 Dec 2026 15:04:00 GMT",
-      "summary": "Automated RSS market signal from Nasdaq. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWUFDeWNSS19QbkxyWnRZd2EyT3NwbURiVjJCa09PaWU1NjlTdm5QWHlobmNRUmtINEkzd0M2TEdLNG1aWWhNbFJyNmxaeG1WRk84Z1VwTDRVZktkYUoyTmtpZ1J3cnU4aFo2TlVDb3EySENDQTRJTndibThyOU1vRnZQZmhId1lNenlxd05HZG5tU0NCTFUtT1ZTTG1wQVE5TkdHWHFKMkxQNEJ1TFA1VmR6MTAxV0RMc0xKZnJxRQ?oc=5"
-    },
-    {
-      "ticker": "NVDA",
-      "headline": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock? - The Motley Fool",
-      "date": "2026-12-23",
-      "published": "Wed, 23 Dec 2026 14:44:58 GMT",
-      "summary": "Automated RSS market signal from The Motley Fool. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMnRVMkYyWks3YVdRS1U3NWY0T04xcC16MDgxelpkQmxjSUtXemQ5MUtXRUlrWXZfU08weTFiZWJ5OVBBakl6MXFmQm4weVJ5SENoZksxZmRESGJpblo1a21wQ2pZeHlyQnJjT3U0Z2RxT1lBMEpRNXgwNWZHQ0ItRU5VRGJEUlBfZ0lSN1g4eWFDVGQtT0c4aEwyem1PZi1vZXVPcnFOdUhKaDB2QUo0Zll6Qng2bVV2VnNPTF9hS3JmX1lsUjBGeXFZdlhuV1NkVVNlYVk4UXhuUQ?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "Franklin Growth Opportunities Fund Q3 2026 Commentary (FRAAX) - Seeking Alpha",
+      "headline": "OpenAI CEO calls for stronger federal oversight of AI",
       "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 01:15:00 GMT",
-      "summary": "Automated RSS market signal from Seeking Alpha. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHNmNmlHYTZxanEyTU9WbXYtSnN4SWFVdkVqeFUwQzFUeGhzQm4zckNXYVpwdUF3RXdVdWdLM3NYMmwxQk5kOWZRZmdpM1pldEQ2dmt1ZmdoWGZhOVB2eHhzOFJIelZMQ2FJQm5xMTY5eHlRYTZiZW1aRWUwZjliMnBwdEVKUzNwS0o1V3l4LWxXX3ZpN3lMblFnSDJveUQ1S2o3R3IxQjBQUDVmSHZKTnlMQm9sU0tJQmpr?oc=5"
+      "published": "2026-12-24T17:18:39Z",
+      "summary": "Sam Altman said AI can now outperform humans in some key areas and urged more comprehensive federal oversight, while OpenAI has voluntarily slowed capability improvements to focus on safety and security.",
+      "tag": "AI policy/safety",
+      "url": "https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f"
     },
     {
-      "ticker": "MSFT",
-      "headline": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 - 24/7 Wall St.",
-      "date": "2026-12-23",
-      "published": "Wed, 23 Dec 2026 15:08:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdnBpSjR3bjl0WWNNU0tqWlFXeVFRSzRTWTJuQXZzaHBpZG8wUUhZbjZkVW52OEx4UWphZ0FBS0VhNWRQcS1aaFZsdzNFcUhJMkFnWmpBZ2duZ0pXeG9sMnMxSkJNNzU5eFFIV0xqV0YyalJ5OXZvWkxWNXYwVzRyTm14V3Q2WE9Da1pvemtVSkVxXzA3LUhNZlBfWVJfWE9MNUNaU0RyMDU0YnNlVkRIY3JEWDFORlNLeThPYWpwdTRTMzQ0NEE3QVl3?oc=5"
-    },
-    {
-      "ticker": "NVDA",
-      "headline": "How Much Stock Did Nvidia, Apple and Microsoft Buy Back in 2026? - Coinpaper",
+      "ticker": "FDX",
+      "headline": "Robots and AI face a major logistics stress test during peak season",
       "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 01:02:42 GMT",
-      "summary": "Automated RSS market signal from Coinpaper. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNtb3otNFR5cTF6MTVsOUJpMnRvMkE4MXF5aGx0dUNWUWZtOVItNUV4eWViUE5FUkYycHdCajFKbndkRUMtOUhLVnB6MGR1U2NxWFJlQkJhUmZiX0IzY3dqUzJJYWo1WUVIWFZpM0tINkswZWp4WnRiMlphZjBxUWF2alE5WnJ1Ujg2TFljME1pekk0?oc=5"
-    },
-    {
-      "ticker": "NVDA",
-      "headline": "Opinion: A 20 Multiple on $500 of Earnings Means “a 10,000 S&P.” Nvidia and Microsoft Would Have to Lead - TIKR.com",
-      "date": "2026-12-23",
-      "published": "Wed, 23 Dec 2026 18:26:46 GMT",
-      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3R0Nk1NalRuTVhCbThyY3VsTmlZd01DNWRBWHUzOS1IR1ljc1pMRzNMVnZHZ1NTeDFBcFdsbmFQb2hVQlZlN1FaRUN5MW9hX0l2dDB3VWdrcFM2ZzBsQkJiWUM3ek92Wk5FQlZreTFWSlllOVh0Yk9NNDNXVnlUYXVRU2pIVnVEYkJrRmdPWWk1SjNEYlhhMkthWUNwR0ZTZ042M3UwbER0aUZJcmkzOGNmZ29QdVRGaFRISi1QQ2I?oc=5"
-    },
-    {
-      "ticker": "GOOGL",
-      "headline": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 10 Years? - The Motley Fool",
-      "date": "2026-12-23",
-      "published": "Wed, 23 Dec 2026 15:00:02 GMT",
-      "summary": "Automated RSS market signal from The Motley Fool. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2d3NDdpZWZGRmdXT3dMeFRWTVFZZEgxN1VrSnBxUUdlUlpWcFNPWVpHWm1oa2JGbk9FcVNDRjgxWEVfZklkallXeUI0R19pRmUtVDk2aVYyT016Z3ZIMldDMFpUODJJa2pnMWNLeFBJb2t2bWw1dDFqYjdpZDJiUl9oUHY1YnNUTkhPWUdLWlJYQzAxVW42dENZVmFMTUt1YjZpWlVGaXVQYlhJVzNMUzY0T1RWSkdHdUlkdDhkYTNNbXc?oc=5"
+      "published": "2026-12-24T10:30:07Z",
+      "summary": "Axios reported that logistics companies are deploying physical-AI robots and predictive-maintenance tools during the holiday shipping peak, highlighting potential automation demand in transportation and warehousing.",
+      "tag": "automation/robotics",
+      "url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks"
     }
   ],
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  },
+  "provider_error": null,
   "fresh_window_hours": 24
 }
