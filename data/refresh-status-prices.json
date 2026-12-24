@@ -1,8 +1,8 @@
 {
   "feed": "prices",
   "status": "ok",
-  "last_attempt_at": "2026-12-25T01:13:35.462930+05:30",
-  "last_success_at": "2026-12-25T01:13:37.853708+05:30",
+  "last_attempt_at": "2026-12-25T05:20:52.906936+05:30",
+  "last_success_at": "2026-12-25T05:20:55.042395+05:30",
   "error": null,
   "source": "yahoo; yahoo+local-ta+rules",
   "outputs": [
@@ -10,5 +10,5 @@
     "actions.json",
     "analysis.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/51655120772"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/51689239054"
 }
