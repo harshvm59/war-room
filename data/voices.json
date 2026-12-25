@@ -1,49 +1,28 @@
 {
-  "updated_at": "2026-12-26T00:56:20.104461+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-26T03:38:15.852620+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Donald Trump",
-      "role": "President of the United States",
-      "org": "U.S. government",
-      "cat": "policy / semiconductors",
-      "date": "2026-12-25",
-      "published": "2026-12-24T21:12:00Z",
-      "themes": [
-        "advanced AI-chip export controls",
-        "U.S.-China technology trade",
-        "semiconductor-industry risk"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Trump said he intends to sign legislation restricting China’s access to advanced U.S. computing chips and warned that the measure could harm the U.S. chip industry and economy.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 02:17:00 GMT",
-      "source_name": "The Motley Fool",
+      "published": "Fri, 25 Dec 2026 16:30:03 GMT",
+      "source_name": "Barchart.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock. - The Motley Fool",
+          "t": "Headline signal (not a direct quote): How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips - Barchart.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUE56c3JSMUY1TjRBV1Y1SDJLemFVSzJjZks1N2Jhb1ZIeGdIdjVDdGt6TnRMOGxMQ2d5ZlBJQTJ6LW5qeXpWbmtFR0c1YnlqTk5KQjBvLWJ1bHlSY25JN3JmZHBQSmJnMnBlWHdTZ1FnSzVxMHJoQ0hOdXJCa1h5VmwzY3psajJielZUQmdXa1B2clYyZWxPclJGMWN0SDBOalhnUE9NX1djX1FNVlVrYVBCRVdUZXd3dDBjdkR4ZkRFaFE4WW1Rdm0tbmdXa0JJakVpVXRKX3hzQTJXZ0lYcGViY2JRaUdVRTJTRE1ZWUJDVnZxY25rME53?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUtvTnR3V0ItdnQ4TDBDUlJ1SWRlNUFmS01sSnNxNUpMb01zTlZORjRERWhBQ3Jqem5JakRFRjhGMUVXcVExMV9jOWR0aEQ1bF9IU2E5d0JVN3FpUVN1WkRfaVdJNWtiNlZlVHI5N2pScHRvQW5wRngwQm8weGNjMTNjRFRvOUF2S0xkMjNQd0E4RkNaMG0zTUU2RWtJWGpqanRvQlZmNzZ3YWdwWFVpR284RVhwNTJraUZNaXJFSktvY1lNY3JYQnFZR1paekwtZmc?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -111,50 +90,6 @@
       "src": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOamdwUFUtVnF1My0yclkydk9QbVlYQ1dNVTdtSFM1OEx4SF8wT1lWMy1JcmhLZFNSRzVWR0JudWxBNjZ6VWN2X3FkcGJadlZ4ZXl6OEZycmhfMlVkRVQ1Y3NXZDdIR2hXcEFVaEJNOGNRS3paT01tYUFmTzgxb1J4bmhmdEdSc3dlSTFXcjFPUkY5R1ZIWXJpbHc5UVgwZkl1clEyVWtwbmstZ2hLOUV0N2QzaHlmWTBKcnE1c2NXZWZldWVBeFk5LWRyV1dkRXZIT3pKMXRTdlFpWmhGZ3NUVHlucHdEZ1FCMjhDOUhHbW1DbTZmbDQ1TEJJc2xrUjlfbDROdlU3UWNnaXBTQ29PY2J3UHZIQ1c3RE5zOGJIYWJidUx6Y01yRmZ0YXAxbVFSdE9KeWpTd212Xy1SZ09nQXh0NmpGbXowMFlFWlBGX1JydzVpYXVQclNzOVJWV2lUTTJvRVZn0gHrAkFVX3lxTE1jZTJhazJlLVVWTnQzTUk0TFVjQWFreV9HQjZRLVF1UnlUVDU4bnRZRmRNUkc3eFNid0pfb2tacTVuQnlsS1VhajBjU3Z3VkUxT3Z4SUl5OUxDV3RGRWdic0VOazZ5UldWbzdpekp1N0tyd1BoTGFnNXRuX3JTS0ppR2dDMHNPbVBIY2V5cXVJZkJyRG1KYmFzSjdrcFBmeFF5RTBEMmd1cGs3MkQtY0xydDhZZ1B4UnZjb2c1WU9vZTJrTlBsMWdJcUw1eUlaTkgxdDFtQ3RybEF0TnV5VWpzQk8tVGFDdWM4TVRUSDZwd0hUalJOMWkwSTJBR01HWEk5cm15NmxDTGg2cDl2S0szOVlFNXhHWFdaM2t3OGowZ2ZReXFwaTNhb2p5MXVhemd2TGpQRnVUeWQ4NUZWcEJXYTdnNmxHeDF2Y0NGTVdxdUQ3bU5YS1AzUzlOcTV5RlZKcW94bEduZ0tEQQ?oc=5"
     },
     {
-      "name": "Lisa Su",
-      "role": "CEO",
-      "org": "AMD",
-      "cat": "CEO",
-      "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 21:35:56 GMT",
-      "source_name": "Billionaires.Africa",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#AMD"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): American billionaire Lisa Su has sold $264 million of AMD stock this year - Billionaires.Africa",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbW5pcFR5TkhqTU5LWURBMzQtZDJKMExYRlNpZGh0amw5aWJsMjYwcV95Rm5FTkxQbHpwazNqQXBOUkNKWWFsakVnUXhBcGtwTmU5OUpTSGMwQnNsaEJzdkJkbHJZWTBZTWZFOVdFN1Zsa3hfQ0VCTlUyUkR2aE9MNmdMNzJuNDVtQ0ZTUWxEU0xnaWxQSkktQjI1VHpiblRZVl9WeUlpWDc3QkpFY1V4VGd5LXVPbEU?oc=5"
-    },
-    {
-      "name": "Alex Karp",
-      "role": "CEO",
-      "org": "Palantir",
-      "cat": "CEO",
-      "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 20:32:52 GMT",
-      "source_name": "scanx.trade",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#PLTR"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Palantir Stock Gains as Karp Highlights Sovereign AI and Enterprise Demand - scanx.trade",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVl3bkNuNThVcFFDeE90WU0zQVhNMEtHMG9HUWV6cno4Z0MwT2E2WG9JQjhJd3NaY0oyNWlBMlo4Sk5uLTZMdlluLWE3RUVibkJ1UzdBY2EtUWVmeUpWalM4bTZ6SWhJNlFLNVl1UHc0bGl5eVh4VmFfaFQwRFFFWi04ekZ1MmRranBMSDBVWER1QnpYLWpfZjhNaEdKc29RUXpqOTFnbW4wZVlVSElJZGY5ZmFhVDA?oc=5"
-    },
-    {
       "name": "Elon Musk",
       "role": "CEO",
       "org": "Tesla / xAI / SpaceX",
@@ -199,13 +134,34 @@
       "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDJQRnlBMlI3YjZIdlhJd3ZZc2lWOXd4bFpkeXI1dmMxUVI0YjdyT2U5MFhsZE00S0ltcV9BUS1CNElQMTUxa0JlZlpaTW01SXRpMTR0c2JXTmlFWm1zeTVRTVRHM0paVWJUci1fNmR0U1J1V3ctU2pFenNnbjBUcDg5bUUyclZFczVSQU9VVjN0UXM?oc=5"
     },
     {
+      "name": "Sundar Pichai",
+      "role": "CEO",
+      "org": "Alphabet",
+      "cat": "CEO",
+      "date": "2026-12-26",
+      "published": "Fri, 25 Dec 2026 21:24:35 GMT",
+      "source_name": "Traders Union",
+      "signal_type": "source-linked headline",
+      "relevance_score": 9,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Sundar Pichai notes Christmas greetings with global Doodle creation - Traders Union",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0pXTUxBTGtrMFJZeTBMMEJUMjhIMmtYQ2hjM245TnZEVXItQ1ZXaHdWb3M0VnpFY1VVRFdUang4N25NQ1hSNG9wV0hIOXJrVWZoSWdqVUdQN2Q3b2hnUUtaVFFIS3lGODNEWGFsbXFuWkJqMmFtNF9VTUVHMl9zMzlTTkNPUDg?oc=5"
+    },
+    {
       "name": "Andy Jassy",
       "role": "CEO",
       "org": "Amazon",
       "cat": "CEO",
       "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 20:54:00 GMT",
-      "source_name": "New York Post",
+      "published": "Fri, 25 Dec 2026 03:03:47 GMT",
+      "source_name": "Crypto Briefing",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -214,11 +170,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Amazon dumped $45M movie about OpenAI’s Sam Altman after CEO Andy Jassy screened it: report - New York Post",
+          "t": "Headline signal (not a direct quote): Andy Jassy says Amazon breaks even on AI servers in two to three years - Crypto Briefing",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2NWMlhjYVl1ZDU2YnFUaUdDWU8yMGg5OW1xZ3NGdlZlMGxoMXdiM2JkRFFjT3E5RUM3b2RaaUN3TW1sVnpwbUFUay1PWE9Oc0RSUERCRzVsSXJrMkpzM0tZR0lQUXNKSXdCT1AwRUNtZFF6Wng4RkN1S2VDNUp4UlpZNm9OdFlNazA0TzhYZ1RYUQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41ajFNRU1KdThvMzAtcjhGQnFkaDR1a1JiRWl6dmpRV0o1Um9rM0ZOOV9GX2hqNG9mcWVya2FHRFoyekw0elF2Slh1ZjVaby1fRk5uODF6LWtaRmRSbnlDdERUR3ZWb1BCaXBEYzdkR20xQ2hG?oc=5"
     },
     {
       "name": "Larry Ellison",
@@ -247,21 +203,21 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 14:37:09 GMT",
+      "published": "Thu, 24 Dec 2026 22:10:06 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
       "themes": [
         "#AI",
-        "#MU"
+        "#TSM"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2JqMjhmMFJBVWY4SUdoamdPelVGV1poa3c0WF93S201WGR0ZjRPRVRqSVEzRURkQXVXUkRhQXZIRV9nX3RfdTh6OXJlczRmM2Q3NVpHQ3gwQTdFMUtWUk5TSTNYM25sWWNla2d6bjhqeXZLbHdZUVhNaDN2SGlaZmVibFZ2SllJOE1GcjBzdDl1am8?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -310,7 +266,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 14,
+  "fresh_signal_count": 12,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
