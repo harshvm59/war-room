@@ -1,7 +1,28 @@
 {
-  "updated_at": "2026-12-25T16:28:25.786472+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2026-12-26T00:56:20.104461+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
+    {
+      "name": "Donald Trump",
+      "role": "President of the United States",
+      "org": "U.S. government",
+      "cat": "policy / semiconductors",
+      "date": "2026-12-25",
+      "published": "2026-12-24T21:12:00Z",
+      "themes": [
+        "advanced AI-chip export controls",
+        "U.S.-China technology trade",
+        "semiconductor-industry risk"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Trump said he intends to sign legislation restricting China’s access to advanced U.S. computing chips and warned that the measure could harm the U.S. chip industry and economy.",
+          "k": true
+        }
+      ],
+      "src": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1",
+      "signal_type": "source-linked signal"
+    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
@@ -30,8 +51,8 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 18:55:00 GMT",
-      "source_name": "The Guardian",
+      "published": "Fri, 25 Dec 2026 16:56:06 GMT",
+      "source_name": "Facebook",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -39,33 +60,33 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): ‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight - The Guardian",
+          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that models outperform humans in some areas. \"This is an urgent moment,\" he said. - Facebook",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXlqeWZ2Qi1aUHhUNmFMelpPdmNJSnFDeFVYOGh6ZTVOUDNJQ242RGtGSEE2TUlBWjVtaXVJbDJVaVRtTGJ4cnRrNlVrM1dwekI3RGcwSGhBbkdoWFBleG9yT01BUWxudWhNWFRtVDljUHpuOXdQMzN5eEhOakc4bmFjN0dXT1VCZ0VnbWtaR1BlR0pxazF6b042ZGVRQjlzRXM1QllsdjVpcmdHdXQzVkhEdDBpRmc5LUxPd3pTdVIwcElzTGpDZWhCSjVyQXNldUJsMndvcktNX25EUjY0?oc=5"
     },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 17:38:28 GMT",
+      "date": "2026-12-25",
+      "published": "Fri, 25 Dec 2026 14:07:33 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
       "themes": [
         "#AI",
-        "#GOOGL"
+        "#TSLA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives' Bold Google Stock Forecast Hinges on Two Bets - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV29FSW1EeU84amZjejd5QjRvZjY5bVU5TVVvbmwyMHp1M2c1QUp2aWk5NWhLdXRSUlpFMVNHOHpsd2M3OFZRZUt5VVFENnZsNjhIcTRobUhWTUJNQUpBdUlBOTI5dl93cEhUeC1IaGoxUHdneTNBRzhmLWxBUGtYY1haNXRYLU51cWNEVVNoM2RYWTNG?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTRzY295NjFqYnM1Z0l1aURVcVNkS3BFNEk1ZkFoYktoLW9pS2U4b1U2cDhWVUVYN3A2d3Z1WXQtbFNzNXBSTlJrTzBqaE04WTZRd255ZWJPYmxxdmVWUGRTdjBsS25fV1VweHYyTEFaNHUtT29KZXNxZjY3amxyMjJyM2xqMDduMkNDN3hlQVVjTUlmcUE?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -94,22 +115,22 @@
       "role": "CEO",
       "org": "AMD",
       "cat": "CEO",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 15:51:04 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-25",
+      "published": "Thu, 24 Dec 2026 21:35:56 GMT",
+      "source_name": "Billionaires.Africa",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): American billionaire Lisa Su has sold $264 million of AMD stock this year - Billionaires.Africa",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVhRaFhld25RejQzWmFGRzg1WVcxcGtabS04RWxWbDNUa2NkbV9WVkZSMERjdzFwU2stMkxxWVNnLTE0alFSMjU3Qy1YRWxIUExlUk92M1ZIbERPS1VUazVzVUVmT2ZkZGZ3SWlHcUtwdW1TdlFZVWVwRmNUX1IzTTVFWV9ES3JmNE1HU2F3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbW5pcFR5TkhqTU5LWURBMzQtZDJKMExYRlNpZGh0amw5aWJsMjYwcV95Rm5FTkxQbHpwazNqQXBOUkNKWWFsakVnUXhBcGtwTmU5OUpTSGMwQnNsaEJzdkJkbHJZWTBZTWZFOVdFN1Zsa3hfQ0VCTlUyUkR2aE9MNmdMNzJuNDVtQ0ZTUWxEU0xnaWxQSkktQjI1VHpiblRZVl9WeUlpWDc3QkpFY1V4VGd5LXVPbEU?oc=5"
     },
     {
       "name": "Alex Karp",
@@ -171,33 +192,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Mark Zuckerberg details Meta's Muse AI revenue model - UkrMedia News",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg bets on transaction fees instead of ads for Meta’s Muse AI agent - UkrMedia News",
           "k": true
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDJQRnlBMlI3YjZIdlhJd3ZZc2lWOXd4bFpkeXI1dmMxUVI0YjdyT2U5MFhsZE00S0ltcV9BUS1CNElQMTUxa0JlZlpaTW01SXRpMTR0c2JXTmlFWm1zeTVRTVRHM0paVWJUci1fNmR0U1J1V3ctU2pFenNnbjBUcDg5bUUyclZFczVSQU9VVjN0UXM?oc=5"
-    },
-    {
-      "name": "Sundar Pichai",
-      "role": "CEO",
-      "org": "Alphabet",
-      "cat": "CEO",
-      "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 18:42:06 GMT",
-      "source_name": "DD News",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#GOOGL"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Over 8.5 million developers use Google AI models monthly; Alphabet plans $190 billion capex: Sundar Pichai - DD News",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWpIaTBoN3ZRajExeWtQMFZNZDk5c1UtY29tWnY3TFV6Rzh4QVdfaVM1U3ZWNHVhSjBvSXRtbTRTcFUtTk1DdUhtb1RuRGU4NnVCM045UnNTWHZHbDY0djVqbi13NmdyYkZxQkVSSGYzamowSVE2SjRjb09LUk12UWJtSmRoSkN3SDgxRHFONkFhWFRlSGptQUVCOFpfa1ByZFNzcjhLS1dkVzdqYTBKS0dIYThNZG9CWlowMERQTVQyYmZBUzdCZQ?oc=5"
     },
     {
       "name": "Andy Jassy",
@@ -220,50 +219,6 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2NWMlhjYVl1ZDU2YnFUaUdDWU8yMGg5OW1xZ3NGdlZlMGxoMXdiM2JkRFFjT3E5RUM3b2RaaUN3TW1sVnpwbUFUay1PWE9Oc0RSUERCRzVsSXJrMkpzM0tZR0lQUXNKSXdCT1AwRUNtZFF6Wng4RkN1S2VDNUp4UlpZNm9OdFlNazA0TzhYZ1RYUQ?oc=5"
-    },
-    {
-      "name": "Hock Tan",
-      "role": "CEO",
-      "org": "Broadcom",
-      "cat": "CEO",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 14:37:50 GMT",
-      "source_name": "Yahoo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 17,
-      "themes": [
-        "#AI",
-        "#AVGO"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - Yahoo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVMwT1FqM1hha0IxRWgwbGdlbFhZMnNpN3hYR1pYbG9URFo1R2ZjbjVYajI0YVdPWXR4VnZtUFN4eUZtY2UyQjN2UTFfM2lrM1pUc2N1dGNtemdXNTFTMjRZS3JleHVJSi13M0hueGFidVY3eE1veTZlRXNqbmxxY3Atay1HS3pLT2ZGYnB6UUFXNHdNa3lZ?oc=5"
-    },
-    {
-      "name": "Lip-Bu Tan",
-      "role": "CEO",
-      "org": "Intel",
-      "cat": "CEO",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 11:09:00 GMT",
-      "source_name": "The Times of India",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Intel CEO Lip-Bu Tan has seemingly 'learnt' from Nvidia CEO Jensen Huang's affair with Alice Huang, when - The Times of India",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNUDhRWmtlX0pmYmtrd2l3bGlNTDVldnJsTGVLOFlfbWVEeTQzb2xBUXFyZVFkNTg2bG1TYXVXTTdGUTNFOE0ydmJ4WXJhODNZd0ktamw4OGZfbUlaLWhXT0FsT01GQUlKaTM4R05aVUZUWWlGMmRPdEtmZHRFNUVLLXhPSGozTm53bWp2UW81bzdydUtyT1c4RTV5ZGs1alBFSk1TYktBS1V2ZlpPSXhuV1ppcXFhRy1abHFIeGNxQzBIWExKblFiaXBJNzBhY3ZrWTQ1clE0bUxBdlN0NVh5azJLYkdWdkxoUFQyV19Ca1BDWHktT05mU3pTZHZ2anhNWlFFei05WWdTTW9BTEtRVlZDc1BmMS1hTTgxMHBHREtMYTdFYWxZYjhYam9VNEU3YTBWQWxnbE5sUEpxVXRQSjBub2RvUnFTSWo2TVJCSjFHMGpyZnoyYVBlZVBTS2dNWDEzUTBSeGtVeXl4QXVWcktOeWZMTW1KQmxJTFJZYXVoYlBESWx5OV9Ub3BqTVXSAZQDQVVfeXFMTUZwMUtnRjlDdFo1V2lsSFZwalhNejdmQ1lxTnQwTHYxWlFMYnc1ODc3d2hVVHpDakpVSDBmUHpmamtDMXBoTEJxMkNCc2Nlbm5yNG12bW9ETHNLTjFKVWJwSHNiak1RMkx1SmVvQkRPakhzZ3AwcHdxZUlhcV9xbGNnSEJpcE9tV09VSEZadG54YnZaazBjeDltc2dfQXJ3YjZuMldXNElnS1FBUUdfTndSOW1CNjc3Y0RlbjgtUUZDUENTMDh4dGdXT1pZeFNvamg0VlhwcmtrLWJnWU93SktNWk9tbm13ZWoxbVIzdC1tZUhkVjR3S19uOWgtdDV1a0ZoX2RCMWp4LVR1bmt3aTJkQXNTNHcxSXY0blBab0llNG9Wc3pSdG9vLVlMQUx0LW1OeTBZVVJ0QkFfaW43Q0NiY3FXcmlEM3JVTnhMN25RVWVUc1BBalJ3NHVaY1V1NVVGSFB3N21Ienc4SnhPbUFjSWdDX0h1eXg3cVhRMGZXOW5CenUzZFpwWG1VY3pLdldhMFQ?oc=5"
     },
     {
       "name": "Larry Ellison",
@@ -292,21 +247,21 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 22:10:06 GMT",
+      "published": "Fri, 25 Dec 2026 14:37:09 GMT",
       "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
       "relevance_score": 14,
       "themes": [
         "#AI",
-        "#TSM"
+        "#MU"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2JqMjhmMFJBVWY4SUdoamdPelVGV1poa3c0WF93S201WGR0ZjRPRVRqSVEzRURkQXVXUkRhQXZIRV9nX3RfdTh6OXJlczRmM2Q3NVpHQ3gwQTdFMUtWUk5TSTNYM25sWWNla2d6bjhqeXZLbHdZUVhNaDN2SGlaZmVibFZ2SllJOE1GcjBzdDl1am8?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -314,21 +269,21 @@
       "org": "CNBC",
       "cat": "Analyst",
       "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 19:17:00 GMT",
-      "source_name": "TheStreet",
+      "published": "Thu, 24 Dec 2026 22:17:00 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 14,
       "themes": [
         "#AI",
         "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning - TheStreet",
+          "t": "Headline signal (not a direct quote): Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemxEMzhxRDFZZGZDbVNQdXZOYmZMSUxZeGFodEo3UEprWEFmZDFxQ2dXVkZmU2xKUUtKLUhLVGl5d2psT092VHFkRGpXNnhSazFKUVNMM1E3bmJhRDVSUkl2U3AtTTFvVWZMdHJtTVhtekpDSWExbFVZaThXSjJYdTliWmsyV3VYZGVTbHRHN2thODhP?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFqa1BSMnkyOGY4WV9yRzBGVk1pcUo5NFVleXJEU25wdTRoVzZNNFoySTZ4TkRQci1JUERCUWNOdnJFWEV4YjRlb082bW1GV21IS3lYMGNXZjYtYXpKXzhOMjZabUtCVkJtbFRscDlOTVVTNmJlNVlLd0JVZEYwQ2RYREQ1eERwMU4tc2ZQdUZuUkRnYnUwTg?oc=5"
     },
     {
       "name": "Beth Kindig",
@@ -336,7 +291,7 @@
       "org": "I/O Fund",
       "cat": "Analyst",
       "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 10:56:43 GMT",
+      "published": "Fri, 25 Dec 2026 12:33:45 GMT",
       "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
@@ -350,15 +305,12 @@
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPYTdjZVpfVkt3dU8zUGdES1IxTjlVekZpT21ROTBWMkdKM0VoRDN4d2lFdWV4bFZaZmNhbXhpdFQtVHYxeTllR0ZiTTVjSWN6RUJlYUM0NzlOOEVqYTRyLVRFOGxXX0UwLWdPWjJ3UmdsaUhMdEpCSml0aWxXaUw5QkdSRUYteThjUWZ3dTVDZVEzWDBDYkw0ak9fLU5IcTlGSVR0ZmlJU082ZjZSSDJkVHpGaXZlTU82RzlvUHh4QzlERjljeWQxTlNXaUZqWXdUT3dNa2o3SXlFZ3duMENlLXpPREJ2X0ZzLTJ4dGZyb3BSN0hvSTR6UHh6YU5BbldFMWl0a2pXbDVSeUZNNnYtWnJYaGk0VHZSQU9J?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV3ZxeTRlWG42cm1Ib084U1QzOWpFMTBsSTF4Z1VyY0laZmEyVENNaGVlc2FKT0pOTjc0eEd5QU1lUURiUEFxNklaRnBOVlJjMmQ4ODM4dFljc296ZHFCdE1Nald2dENDcGhtVC1iMGtQV0RlMERnZzk5Q2RNS3hYMnlWX1N5ZTN6WDJpZTN5ZE83aFVmOWpKSTZrSFF4RzYxM1ZGQTdsWUhqa1U3MkhweURCd2k5eXJ2YkdWcVhjcHQ2OXh0SGI0dTc2ZUNYUDJ3bTFMTjFfb1VuMnRYYllsSFQxa2NOT2E2LWQ5V1RNanVPLXZ6TlE?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 16,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }

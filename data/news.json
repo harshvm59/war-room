@@ -1,83 +1,26 @@
 {
-  "updated_at": "2026-12-25T16:28:25.786828+05:30",
-  "source": "google-news-rss-fallback",
+  "updated_at": "2026-12-26T00:56:20.104743+05:30",
+  "source": "openai+web_search",
   "items": [
     {
       "ticker": "NVDA",
-      "headline": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. - The Motley Fool",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 15:04:02 GMT",
-      "summary": "Automated RSS market signal from The Motley Fool. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDRTckJRVWREM3N5TVplRGcwVU1xSER0dFNqQkNVd3RHY1ppMGJfMjl2MjZaVUZocjFtSHJibXJONXIzcWR3U2lDc1ZGQmZFbTh1U0thZW05R0Y2WW9YRjFRT3NUYml5ZzFJX0M4eVZLLWhleExVb3VMMkczeFJiNDZQSUxxLUlDRnI2RXVfWmVfdjdIQkZRcGtPQjktR0tQZG5GTC1aTmZBbVJLc0NSSDBSR05KVGZfbTBuSUxlQkREQjZaWXN2TENFX2s?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "Three Stocks Now Drive Nearly Half of Vanguard's Tech ETF. Here's What Investors Are Really Owning. - BigGo Finance",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 11:35:00 GMT",
-      "summary": "Automated RSS market signal from BigGo Finance. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vN1BfYlFoSDE5TklkUDJHRW56cmZpcUNrUUJtS2huenR2TlN5TVVCWVNob2ZMZkhGZkFVSWR6RWE1a1k1Q19qSnFsOTM4LWEwUmxOeE12bHJpSm15dHBpRnBtQko5M3BlS1h3aV9tSnFlT2M5RFE?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "SK Hynix commits $10B in 2027 to chip and AI ventures fund - Yahoo Finance UK",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 13:57:39 GMT",
-      "summary": "Automated RSS market signal from Yahoo Finance UK. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0JqVlJlVHZZT3hSYVh0LWp1WFkzZG9xLVRLMjVOUzA5MG5xQ2hWVVVCVUt5OEtvUjdQLTFGM3Z0T2dzSDZSTF81YlBqNEhFUC1yalZUTDRFeldyVTBDMTNJWEFpQ1E4cFJUTHB4Y3NwNUVzaDhhNGlfaHJKVE9uLU1DdmVjQ2NuYk52SjRjX0tXS21CTU9QckNaWDNhMk5pWDFuSkItOWI0V00?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks - The Globe and Mail",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 14:24:05 GMT",
-      "summary": "Automated RSS market signal from The Globe and Mail. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQzdWYm5mUWlwc21fcW53YVNiYVVNSTFhTkVrS2ZMODBGVVB6Y3FjaUFpLUZvQy1NYTRvY2o3cjZRU09JOGhrel9lVUNsT0QzZ0tPRlMwN04zVEtFX25IbENCUzhwRHlJbkhMcnhtbFp0X1hnVmphbk5rNVNwU3hxMmtNTVRWNXdxSXlFQzZOcVl5aWp5MHdhV3ZiMmQyZEhKVFoyNEtZbEZDMHQ3a0R0dnlpMEZmN1hLZDhVOWtDOUpEZUNpS25INkNyRXJoNk5Bc2REQ1FxWkY0NV91cmFpY1VTa091T1hFS2lxUC1tVTNQbGtENVk2MUYzTlVqcHVoYnU3V0g1TEhCcFMzVDlsZUQ3dmtfX1FIZHNz?oc=5"
-    },
-    {
-      "ticker": "GOOGL",
-      "headline": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing. - The Globe and Mail",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 13:40:01 GMT",
-      "summary": "Automated RSS market signal from The Globe and Mail. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQS3dsUE5LMVI4R2QweDVla2pWNFN2WFppMHV4UzYwRUQxQ3lYaFo5YzhnLVBHc3JvQlBkeThFNFRxV1lhTFIzanhncnc5VDVsTGMwal9sT1ZkVU5QRUQ1cHIzMHJqVjNMbnRWblhiR056ZVpxTS11RHg2UUwxX0ZkREdfRFpCY2dINzBsMWNBSTRXdFNKM0ljc3NDRHdFM0RhdHdBeFRVWU9hQmxORy1zZDg2ek9JcXN5R3JtajN3Tzg5QVZKaENWNnRLQ2g5empfc1FVLVMzb1pGRzJHY1RwTEsyaUVvV3N3TGgyQVIxTFo3Z0tjZ2ZxaHJJajZmbTYycXpiUEU0X0laZHc?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "BST: Get Paid A 6.8% Yield By Betting On An AI Recovery In 2027 (NYSE:BST) - Seeking Alpha",
+      "headline": "Trump says he will sign bill curbing China’s access to advanced U.S. computing chips",
       "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 18:42:29 GMT",
-      "summary": "Automated RSS market signal from Seeking Alpha. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVGtnRnlzZy0xVWpsZ19pTTRRNVlIOGdERURDWVdTbDlPTk9pVjR6X0VRUVJjM1dSYmc2Z0xxWTFxNEttSVpMcVJULUI5NGs1Rl9wVjFDcVNxcDE2b3Jsa1VIUE5sMllGX2hnNFp1SmFueUI1Z2JmUjJtMDlrUmVjMFY3bXRFdERRS01qcWk3ZVhtVnVJVVYwNng0dHIzcl8zQlNZdlMzOUtLUFlpYTZXazVmZmZpeDFyczZrajJEaDlfNG1KWHZ0SVF6RUdTS0c3T1BjanY3WGdPc2NRNkt6T0s2MGR2SGM?oc=5"
+      "published": "2026-12-24T21:12:00Z",
+      "summary": "President Donald Trump said he would sign legislation restricting China’s access to advanced U.S. computing chips. The measure follows concerns about Nvidia chips reaching China and could increase export-control, compliance, supply-chain and bilateral-trade risks for Nvidia and other semiconductor companies.",
+      "tag": "AI chips / export controls",
+      "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
     },
     {
-      "ticker": "AMD",
-      "headline": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning - TheStreet",
+      "ticker": "NVDA",
+      "headline": "Asian shares weaken after U.S. stocks finish a second straight winning week; AI-chip volatility remains central",
       "date": "2026-12-25",
-      "published": "Thu, 24 Dec 2026 19:17:00 GMT",
-      "summary": "Automated RSS market signal from TheStreet. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemxEMzhxRDFZZGZDbVNQdXZOYmZMSUxZeGFodEo3UEprWEFmZDFxQ2dXVkZmU2xKUUtKLUhLVGl5d2psT092VHFkRGpXNnhSazFKUVNMM1E3bmJhRDVSUkl2U3AtTTFvVWZMdHJtTVhtekpDSWExbFVZaThXSjJYdTliWmsyV3VYZGVTbHRHN2thODhP?oc=5"
-    },
-    {
-      "ticker": "META",
-      "headline": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero - 24/7 Wall St.",
-      "date": "2026-12-24",
-      "published": "Thu, 24 Dec 2026 14:22:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlZIeF96WDFmUFpCUXVMRkNMYURYWXpPRmFDWll5eXlNajZodjUwOWVhT0xGZlBJNHdGSXJTMXNUc3U4OGV0dUp5S3dRZzZHNGxqNEZkX2hYUkE3NnFZeEVYWi1iNFBLbHV0YzZzdFhsQnFpS1VzZWpXYWlsT3F5bGZnT2dEOW5JdXk2OV9JYTVHdFNFWHRVejd1SmpNMVk2YWFRMUl4MG9jaDVEVVZj?oc=5"
+      "published": "2026-12-25T04:34:03Z",
+      "summary": "AP reported that Japanese and Chinese shares fell after U.S. stocks ended a second consecutive winning week. Renewed strength in AI-data-center stocks supported Wall Street, while AI-chip companies remained sensitive to interest-rate, regulatory and export-control concerns.",
+      "tag": "market / AI infrastructure",
+      "url": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1"
     }
   ],
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  },
+  "provider_error": null,
   "fresh_window_hours": 24
 }
