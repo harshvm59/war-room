@@ -1,8 +1,8 @@
 {
   "feed": "news",
   "status": "degraded",
-  "last_attempt_at": "2026-12-26T03:38:13.959618+05:30",
-  "last_success_at": "2026-12-26T03:38:15.852221+05:30",
+  "last_attempt_at": "2026-12-26T15:59:49.688295+05:30",
+  "last_success_at": "2026-12-26T15:59:51.837628+05:30",
   "error": {
     "code": "daily_research_limit",
     "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
@@ -13,5 +13,5 @@
     "youtube.json",
     "voices.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/51855072398"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/51934844980"
 }
