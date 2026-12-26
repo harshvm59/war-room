@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:11:25.623445+05:30",
+  "updated_at": "2026-12-26T07:58:46.452057+05:30",
   "source": "openai+web_search+yahoo-chart+tom-7q",
   "items": [
     {
@@ -13,8 +13,8 @@
         {
           "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
           "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-          "published": "2026-11-17",
-          "reporting_period": "Q3 FY2027 ended October 25, 2026"
+          "published": null,
+          "reporting_period": "Q3 fiscal 2027 ended October 25, 2026"
         }
       ],
       "questions": {
@@ -78,7 +78,7 @@
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
           "title": "3Q26 Earnings Release",
           "published": "2026-10-15",
           "reporting_period": "Q3 2026 ended September 30, 2026"
@@ -145,16 +145,10 @@
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf",
-          "title": "Tesla Q3 2026 Update and Financial Summary",
-          "published": "2026-10-21",
+          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7",
+          "title": "Financial Summary",
+          "published": null,
           "reporting_period": "Q3 2026 ended September 30, 2026"
-        },
-        {
-          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066775/tsla-20260930-gen.pdf",
-          "title": "Tesla Form 10-Q",
-          "published": "2026-10-22",
-          "reporting_period": "Quarter and nine months ended September 30, 2026"
         }
       ],
       "questions": {
@@ -218,9 +212,9 @@
       "summary": "Evidence is incomplete; review the linked disclosures before any investment decision.",
       "sources": [
         {
-          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
           "title": "Meta Reports Third Quarter 2026 Results",
-          "published": "2026-10-28",
+          "published": null,
           "reporting_period": "Q3 2026 ended September 30, 2026"
         }
       ],
