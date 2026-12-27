@@ -5269,10 +5269,20 @@
             "output_tokens": 1491,
             "web_search_calls": 2
           }
+        },
+        "2026-12-27:framework": {
+          "billing_status": "provisional_estimate",
+          "error_code": null,
+          "estimated_usd": 0.25,
+          "id": "057b205ee78c4f6cafe6c04a4edf4bfb",
+          "model": "gpt-5.6-luna",
+          "reserved_at": "2026-12-27T07:14:55.690830+05:30",
+          "status": "reserved",
+          "usage": null
         }
       },
-      "estimated_usd": 4.08219394,
-      "unreconciled_attempts": 3,
+      "estimated_usd": 4.33219394,
+      "unreconciled_attempts": 4,
       "usage_totals": {
         "cached_input_tokens": 39492,
         "input_tokens": 1306094,
