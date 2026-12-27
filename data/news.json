@@ -1,83 +1,53 @@
 {
-  "updated_at": "2026-12-26T15:59:51.838497+05:30",
-  "source": "google-news-rss-fallback",
+  "updated_at": "2026-12-27T16:09:04.629128+05:30",
+  "source": "openai+web_search",
   "items": [
     {
-      "ticker": "META",
-      "headline": "META_TITLE_QUOTE - Yahoo Finance",
+      "ticker": "AMZN",
+      "headline": "Amazon reportedly discusses AI-shopping collaborations with Meta and OpenAI",
+      "date": "2026-12-27",
+      "published": "2026-12-27T08:21:00Z",
+      "summary": "AnalystMarkets reports that Amazon is discussing AI-shopping integrations with Meta and OpenAI and has signed a deal with Instinct allowing an external assistant to recommend products while checkout remains on Amazon.",
+      "tag": "AI commerce",
+      "url": "https://www.analystmarkets.com/news/321910/amazon-in-ai-shopping-talks-with-meta-and-openai-ft/"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "U.S. Congress expands use of AI tools while legislative workload rises",
       "date": "2026-12-26",
-      "published": "Sat, 26 Dec 2026 08:32:10 GMT",
-      "summary": "Automated RSS market signal from Yahoo Finance. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+      "published": "2026-12-26T12:00:12Z",
+      "summary": "Axios reports that bills introduced in Congress increased to more than 13,500 in the 2025–2026 period and that the House authorized Microsoft Copilot and purchased 6,000 licenses for staffers.",
+      "tag": "AI adoption and policy",
+      "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
     },
     {
-      "ticker": "AMD",
-      "headline": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More - 24/7 Wall St.",
-      "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 17:47:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdE1aWW5DNEVOa09fN0pTNDJWdy1ZeTJSSVRQcGE2X0dsSXhMclU5WEd1N0x1YXozTHBndUpBLVdSaVk5QjdsdTgyZVZSS0d3VjVaeTRPZVZvSlV3QTZOQ3FwQlB2aExPTTl6U1NhM1BodWFSd3ZNUmZjUlY4MFhaeVo0QVJHOWE4d0Q1b0RlY3pIeTJ5MU5QOHNfUkZFYUozckVmbkU1U2xQN3FQbEZyU0FkVGR0WFBvdW42THc5dkhnajlZcTJ2bW1IWHZGcmtYYkE?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027 - Stocks Down Under",
+      "ticker": "WMT",
+      "headline": "AI shopping agents raise pricing and consumer-protection concerns",
       "date": "2026-12-26",
-      "published": "Fri, 25 Dec 2026 22:44:00 GMT",
-      "summary": "Automated RSS market signal from Stocks Down Under. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
-      "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 13:28:55 GMT",
-      "summary": "Automated RSS market signal from The Globe and Mail. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWXhPSGpVSW5yN3VUTzFzdDVJWVFOci12SFZlWDJSdHV3SGg4NE42Wks5eFltOXFfQTZUM1NadW9vRnVkNmczM1pBbXk2S29LeVUzSU8tN0VjeVhOMEV2YU92STJ6T013SDRGUWlNdTMwUW1GWE44Mi1JVDBYYjVPcXR6YkktVzVnTG55X1ZJdnA1X0dlZ0x1aWN0Nmc2SEhKaUJyR3dnSnlWanNlVEh6eWVPNFRZLUZYa2MzMWNRRlE2bG1xNk5Nek90aVRkUzJBYkJaNmhTY05rTkJiVGVr?oc=5"
+      "published": "2026-12-26T07:00:00-05:00",
+      "summary": "The Atlantic reports that AI-recommended purchases represented nearly one-quarter of global Cyber Week spending, while AI agents may steer consumers toward higher-priced products and create regulatory risk for retailers.",
+      "tag": "AI commerce and regulation",
+      "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/"
     },
     {
       "ticker": "NVDA",
-      "headline": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders - TIKR.com",
-      "date": "2026-12-26",
-      "published": "Fri, 25 Dec 2026 21:56:15 GMT",
-      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWlxZVJXRlJrRUd0VlNTbVJFaWtqS0dYSURLNWR3aGptXzJaVzY2bEVZVjJzVk9PdTJlS3hYRFFoZVZSYmdkUUhYaWdTTEl5aW1YdnhnRENYWUFNUFBXT0U5UEJPU2xlUENpOFhVLXNBbU1NQkF2VHM2aFZNcU9UVHZueHdSU1k2UHRjV3ZVZEd5bjBOaUd4ZzNCTVpKbGJkdFcydEZUZVh6TDljVWM1aVpESlR2R2cxMjRXVW1OWmhnWHhaME1vN1ZZU21SaU5Y?oc=5"
+      "headline": "AI infrastructure remains central to technology-sector outlook as valuation scrutiny increases",
+      "date": "2026-12-27",
+      "published": "2026-12-27T00:00:00Z",
+      "summary": "SunX’s December 27 market report says investors continue focusing on AI infrastructure demand and semiconductor export-policy risks, while paying closer attention to whether capital expenditure converts into revenue and profit.",
+      "tag": "AI semiconductors",
+      "url": "https://support.sunx.vip/hc/en-001/articles/18914363146255-SUNX-Daily-Market-Watch-December-27-2026"
     },
     {
-      "ticker": "AI",
-      "headline": "AI investment nearly doubled this year. Investors are bracing for a slowdown in 2027 - Morningstar Australia",
-      "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 10:42:17 GMT",
-      "summary": "Automated RSS market signal from Morningstar Australia. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0xnd2ZVaVo1TFR6RWE4Rmp5MHI5UjBia0d5eGg1Y1pmeUR2Tl9UV0FpdTktVUxObkFIMG9nanl2U0ZqQnJuejNRRGRvMHhNVkZFQk5rWmowZ2JkQ2pWaUt6RXNDeldyQVZ1dTZCUWlhTFotRUhJd0JKN0E4WjdMeU5sSGJ1bGVSTnBNRFV2aTdCYmdORjhrU1BsY29vOTIwMFg5Qk9RWVJhb0s0TlYtMmNxc1JVZw?oc=5"
-    },
-    {
-      "ticker": "NVDA",
-      "headline": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com",
-      "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 15:11:15 GMT",
-      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWjVKNUwwSnc1WHpTRW84YTlQcGxyZ0tPekpuQnFCTy1xcjFpVVZUM3VkTGJWaGtiaElBSWlWVl9qTk9zU1JzOHNDLWhmc0xMQmZoTjE1dVdmQ2hLV2xGb3dzXzRrU09lSUxlRl9sS1M5WGQ5TFh2MVlRU1ZBbjd5aWwxVUFMb2xBeWF2bzgzemhZVkpMV1dGMmIyTTNpeFlsZ1dIR25aTHpSN2JZMTJIZ2VKVEdmVjdKMzAwUDJLM1RRZERxVmJNYlJSYjBrUFZpbW5aUUdWcjQ0NV9pazBqbm16V3lOS3d0NGZjekN3dw?oc=5"
-    },
-    {
-      "ticker": "AMD",
-      "headline": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600 - 24/7 Wall St.",
-      "date": "2026-12-25",
-      "published": "Fri, 25 Dec 2026 15:57:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWsxVUFIcTFmOURYcXB2WjJzZjhVSzRKbXk5UVBDMkNSR0tGNlJnZEgwSHhDY1oyWGJ6X0lTUEMtVEFNNHBDREJUS09oVXZXQVlxMUZUYkJlYklXdkFhNXNDTVVLZGRtakJVYTVDek4xZzlRMEdHYi1TTm90Szg1TlRyTmk5U3dhTjBUTXNMbTB2LUtPTUhvYzc3c2JtSnplazRuV0VNZw?oc=5"
+      "ticker": "BTC",
+      "headline": "Spot Bitcoin ETFs recorded strong inflows on December 24",
+      "date": "2026-12-27",
+      "published": "2026-12-27T00:00:00Z",
+      "summary": "SunX reports approximately $281.7 million of net inflows into U.S. spot Bitcoin ETFs on December 24, while noting that one strong day does not establish a sustained bullish institutional trend.",
+      "tag": "Crypto flows",
+      "url": "https://support.sunx.vip/hc/en-001/articles/18914363146255-SUNX-Daily-Market-Watch-December-27-2026"
     }
   ],
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  },
+  "provider_error": null,
   "fresh_window_hours": 24
 }
