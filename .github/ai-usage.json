@@ -5319,13 +5319,14 @@
           }
         },
         "2026-12-27:tradingagents": {
-          "billing_status": "provisional_estimate",
-          "error_code": null,
+          "billing_status": "unknown_charge_provisional_hold",
+          "error_code": "conservative_run_allowance",
           "estimated_usd": 1.0,
+          "finished_at": "2026-12-27T16:45:56.307572+05:30",
           "id": "ddd8b30ce4a04523a340b04912d082f6",
           "model": "gpt-5.6-luna",
           "reserved_at": "2026-12-27T16:43:01.485982+05:30",
-          "status": "reserved",
+          "status": "uncertain",
           "usage": null
         }
       },
