@@ -1,68 +1,47 @@
 {
-  "updated_at": "2026-12-27T16:09:04.628522+05:30",
+  "updated_at": "2026-12-28T17:41:24.383929+05:30",
   "source": "openai+web_search+30-leader-monitor",
   "items": [
     {
-      "name": "John Furner",
-      "role": "CEO",
-      "org": "Walmart",
-      "cat": "AI commerce and pricing",
-      "date": "2026-12-26",
-      "published": "2026-12-26T07:00:00-05:00",
+      "name": "Jacob Andreou",
+      "role": "Chief of Microsoft Copilot",
+      "org": "Microsoft",
+      "cat": "AI product strategy",
+      "date": "2026-12-27",
+      "published": "2026-12-27T13:55:00Z",
       "themes": [
-        "AI shopping agents",
-        "personalized pricing",
-        "consumer protection"
+        "proactive AI agents",
+        "Microsoft Copilot",
+        "AI monetization and trust"
       ],
       "quotes": [
         {
-          "t": "Source-linked summary (not a direct quote): Walmart’s CEO said the company prices products rather than individual customers, amid concerns that AI agents could use personal data to personalize prices.",
+          "t": "Source-linked summary (not a direct quote): Andreou expects proactive AI systems to provide much of AI’s workplace and consumer value over the next one to two years, while warning that overly aggressive agent behavior could quickly erode user trust.",
           "k": true
         }
       ],
-      "src": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+      "src": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
       "signal_type": "source-linked signal"
     },
     {
-      "name": "Selena Strandberg",
-      "role": "Founder and CEO",
-      "org": "The Know",
-      "cat": "Enterprise AI adoption",
-      "date": "2026-12-26",
-      "published": "2026-12-26T11:30:00Z",
+      "name": "Thibault Sottiaux",
+      "role": "Executive",
+      "org": "OpenAI",
+      "cat": "AI product strategy",
+      "date": "2026-12-27",
+      "published": "2026-12-27T13:55:00Z",
       "themes": [
-        "AI accountability",
-        "workplace sentiment",
-        "agent failures"
+        "AI agents",
+        "proactive computing",
+        "AI adoption"
       ],
       "quotes": [
         {
-          "t": "Source-linked summary (not a direct quote): Strandberg said employee discussion is shifting away from job replacement and toward accountability when AI agents make mistakes.",
+          "t": "Source-linked summary (not a direct quote): Sottiaux said OpenAI’s 2027 focus includes helping more people benefit from AI by enabling systems to recognize when their capabilities should be used, beyond the confines of a single application.",
           "k": true
         }
       ],
-      "src": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Joe Morelle",
-      "role": "Incoming chair, House Administration Committee",
-      "org": "U.S. House of Representatives",
-      "cat": "AI regulation and government adoption",
-      "date": "2026-12-26",
-      "published": "2026-12-26T12:00:12Z",
-      "themes": [
-        "AI legislation",
-        "government productivity",
-        "regulatory capacity"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Morelle said Congress may need substantially more legislative-counsel staff because AI is accelerating the creation of bills and related review work.",
-          "k": true
-        }
-      ],
-      "src": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+      "src": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
       "signal_type": "source-linked signal"
     },
     {
@@ -71,30 +50,30 @@
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2026-12-27",
-      "published": "Sun, 27 Dec 2026 07:21:36 GMT",
-      "source_name": "UkrMedia News",
+      "published": "Sun, 27 Dec 2026 15:51:26 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#BE"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia to build advanced AI models as Jensen Huang outlines strategy - UkrMedia News",
+          "t": "Headline signal (not a direct quote): Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSkI4UnlJdnNadmtfY0tOSS13a3NHM2RHcnJiQjN6UUtGNnc4MGd6Umd5RG1iM0VnOGJNZTgyaUJWeVEzM2ZKSE1JQm1FWHZxWlNvREk4cThZakxpMzJCX3lqRnVlWG9tRTc3NlVPTlBkaEtaRExLQzJ5QzF2TlltU3VQdWJWQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM215ZW1VTGRGY0JFWEZQSGpwUGRXRFdoZWhQWVlfYk9vMFEyTVRtNlJERllIZ1BvRmZRTk9JQXZMbGV1cE9lX1RqVFd5R3dvSVUyOFN0MmNtVklpd1pnWldWYTdKVHo0dWFVNVNqYVJsUHY5Rk9jUGExUXVDdFZZTG12bGhXRDdDQWt1WTVRSjBMeHdtdXNfZmJvd1paVkE?oc=5"
     },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
-      "date": "2026-12-27",
-      "published": "Sat, 26 Dec 2026 23:52:46 GMT",
-      "source_name": "FOX One",
+      "date": "2026-12-28",
+      "published": "Mon, 28 Dec 2026 02:10:45 GMT",
+      "source_name": "Bushwick Daily",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -102,235 +81,232 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Watch OpenAI CEO Sam Altman pushes for federal agency to regulate AI - The Big Weekend Show - FOX One",
+          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman urges Washington to create federal AI agency - Bushwick Daily",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeUNTSGdkSWdvSXBWV204dGRuT2xoU1hLR3J0NUtxOTFDZGFzRUZMcldrMURTU2hDdUZsQ1gwbDI1RnpESEpBUnhVa2xDYS12a29pWllacm1mYnBrbVFVcU9VOFVieUFYMWZtWkJBUWlyd0RkaDBXTkRlNjRhLW03V2tNekIzZkMzbmhETlFzQkYwVXRCWXpwMTZlb2lna3lFNjJGZy0xaW92OXF5Wk1kVHZILUY?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2szc2ZxU2pNVjExVm5tSVNkaDRTVk9laTAySVdPRkxhZko5dGxZeWZna0dKVW51Y2xZaGQ1c1hBaDUzWkpsZ3JYNlY3a1BuTnlFUktuNkhIeHlhTXlxbkoxMDZndDRDNHdHNWRKblA2MHR4U3A5YUdFZUp3aXhRRDhPc2VyTi0zWUNlb1Bac2tNR1FmM0hlYkNaOVN0bFp1MmQ5RQ?oc=5"
     },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2026-12-26",
-      "published": "Sat, 26 Dec 2026 10:41:15 GMT",
+      "date": "2026-12-27",
+      "published": "Sun, 27 Dec 2026 16:52:45 GMT",
       "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
         "#AI",
-        "#NVDA"
+        "#MU"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - TIKR.com",
+          "t": "Headline signal (not a direct quote): “90% of Chip Materials Come From China,” per Dan Ives. How Much of That Does Micron’s $3 Billion Plan Cover? - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlRBM0pzZ0tQNUpnTlB3a3o1ZjJVMDdFVGN4cUttU1RwUEVvaS12T09XX1d2WW4yX3RaS1k4NHJpSkxSWmlpcXdBaUlVd2FBb2NqTHUyMzdQOUU3bHpLQzAtSzdrUXE1S3ZnX1Azbm9WcjZEOE9KQm4wT1R4QktoSFM1WkItcUVDdjc0TzJlS1RXWW0xaWJLbVJvZzlObWJjZXVmR3pDdV9ZcEpHbWl4RnZQRnpnZEhzVGNZeQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc3hFc1Z5NDkzWFM2RS1LcnlOUGI0YzREMUs2Rnlsek5nU1NFR2RNbk9PZnZaSVJabTg3RXU2bW1ZN1l6bEw4QlJxT21Xbk5kYUZiV1E5c0FCeXdCYll4Rk1rZlZPOEdXSzRrem13Q2RVLTFYb2Mwem5FWllfV1NhQlJtRk1YSm5OWlFHcEpoNEtFc295d2F4Q0FlYU9qZWNFOUNndl9MWVAzeDhKcXJnMGFlMUJpZUN4emNtUFZVTWxBNDJh?oc=5"
     },
     {
       "name": "Satya Nadella",
       "role": "CEO",
       "org": "Microsoft",
       "cat": "CEO",
-      "date": "2026-12-27",
-      "published": "Sat, 26 Dec 2026 21:05:00 GMT",
-      "source_name": "TechRadar",
+      "date": "2026-12-28",
+      "published": "Mon, 28 Dec 2026 03:52:00 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#MSFT"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): 'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back - TechRadar",
+          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWWxEWHN0OFQwNnpiNWxXSUtrdEJJUWtubFp6UG1WT285SENLQlR5VEtmV0xCdVlvYVgwSlVRRGp3ejlrTzZ5UElGa0pzbnNQT1dHZWpzdTE2Z2hVN0ZDR3NoYVdJZzdCNzRFZWRUTGV2UWd6Mk1kWjJQcmVfWDJySkRRVEk3SlZwdW1rMWFMQXhaVS04SktUbUQ3WVFLZC03VEUyNHA2Umc0cXlGMDRlQVF0MFVCM1JkUHVLQ1R5aVpVdVNreXNpcml6R085VVJkRHprSXRBOS1NSnJWYXNKbUdHUlBJTE9UZEVTT2N0ZEk2Z0prXzkzTk5yaWoxMlNrMUJsOUgwWEc5c3B5NnhEOGVmZ3dIZDVhLVRKeDhEODFGYVVKNXo4WHRkdEI?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHFXX3RnMFpxU1Zxa1hVS3h1NWd3b1BLTmZiNDZ0OXZpZ08yOXBOVHFVTFp4QjFZSXBkT1hVWm10U25kenc5LXpGMzVOUXpVVkNZQ0hZODRUWnUtSE9RTUx4bFlYOVUwdGJON0doOGw2SXBid0d4MVZ1cFNTT0prVE1MQjliak5OQ2ZhbUhqNC05Z3VzNXY5Rjl0aURsaTlSUEtF?oc=5"
     },
     {
       "name": "Lisa Su",
       "role": "CEO",
       "org": "AMD",
       "cat": "CEO",
-      "date": "2026-12-27",
-      "published": "Sun, 27 Dec 2026 09:10:25 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-28",
+      "published": "Mon, 28 Dec 2026 05:40:21 GMT",
+      "source_name": "富途牛牛",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#AMD"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): “Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD? - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Following AMD's (AMD.US) 125% surge this year, CEO Lisa Su's projection that AI computing power will increase another 100-fold has reignited debate: Can the momentum continue into 2027? - 富途牛牛",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMDlEcU44MzZjWldiY184cTcwRHY1ZjR4dE8wODYyUEMzNndDdG1WRmtsREdkckstSTdvaGFMUHpvOWNQMXJObWVmbXlUSXlfZGhOaU5OY3NISnFVM3oyZXpmMUxlUzIybGxDUElzdEE1Tm0zYUNUTW92TGNQS0ZpdG1IRnNkLUZ5R2Uwb3pfa2RTMDFOTG9J?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTFwV0NGS0VZZmQzcmdaLUMweEN1SHpnRFM5OFc5Uzh5d2ZzazhwZG9BM2cxMXpvX0lXci1XR2ZIU0Rsc1E3TFQzdHpCNW1weXdQaTRNMEJ1NFdUQVkweUlnbVU3VDVLNXNReVlqazk1NEpWSE9sUWlsRnZOR0dBT1lFSWZRODB0MUhfUDZ5MDlwUDFjaTlONg?oc=5"
     },
     {
       "name": "Alex Karp",
       "role": "CEO",
       "org": "Palantir",
       "cat": "CEO",
-      "date": "2026-12-26",
-      "published": "Sat, 26 Dec 2026 11:33:00 GMT",
-      "source_name": "The Times of India",
+      "date": "2026-12-27",
+      "published": "Sun, 27 Dec 2026 17:07:38 GMT",
+      "source_name": "gadget.qoo10.co.id",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
         "#AI",
-        "#BE"
+        "#PLTR"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Palantir Technologies CEO Alex Karp believes that Americans will be willing to accept AI risks, if they k - The Times of India",
+          "t": "Headline signal (not a direct quote): Palantir CEO Alex Karp Warns AI Wealth Gap Could Trigger Public Backlash - gadget.qoo10.co.id",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPV2M0X1EtS29PX21iWWN3N0J0WlFmY1lPMV9GaFhvS0o1MGVXbDBaa3JnbWJ5Ri1aT2FjTlFHdkZDaUVUUnE2Q1JId1h1TXdlQTNQQ2haTVphY1VBMm9tZHhUU2tuSlh2Nks3TjY4MzB4akxDeXUxVnkxVDNGM0dURDRpNEpHbmctNzM0WnU2d3RGdzZRaEx4eWNTYmZiN2hHVHdJb1pWTHpReEJ5Y3JwRmNjYWpCQk9WVEg2SG5zV3l3MEFITGRLN1piUXNOU1JtdXh2bmFaNkZ3c1JMV3V6Y01aNWJOWGxZbUIwQ0lYdWk0dWtDbTVRWTZ2d0IxNEFWaTZZd0g3dXN4LWFYdWktTW8wQnBldzZhNVZ2NVpqX0ZhMjlqUi1oQk1TdVZUb0RFME82bVoyTFJNX0x1VWw3akZPdlBueUp5RGsyZzBTM3PSAdYCQVVfeXFMTmVENnpIQXZkQlI0VS1hazgzM3gtXzg0RS1EeVNvbzJBbHNnTEl2bUR1VkZxbENhdmk2ZVhTMkpqQTdfaVRqdC1ORmZULTBLa3ByTXF5OW1aZktTTnVmbWRHbDlZVk5YRGlfc3hmdmJoXzJsc25lLXdZX3lNRnVXRnhMWU9VYm9kTnVyWVVocDh3aFNTOGNJWDNpS0dJNVRRNml3TVVuZW9zNWktU0RseUk0NHQ2MDg0eWJsbzZyS2dZOXZoZ2Fzd2Jlanp1aEtib29Ta21WTDJLSmtOVVRLM1Zxc2YxZjZKcEdNM3JxaGotbVJYa05sd1dqNjh1OHZjSmI4ZTJwMkVseE5OdWo5VEF3enhtUktPNWwyN19FeGRnM0lUNTNjU2tCZE1ZMjhKR0g1cEtsQ2RmcHdNemlKVzkxcUdJMFNaZGI2N2NEV0VEa3RhZXB3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd0pzMXhZajM4cXdIWDd4YTJ5QkNLTDh3dEhXNHpLYnRCM2VPaHFPTjdCRUF6NVBEZzZKaERCdlZtaURtb20xUE1jUVpIV0Q0STNuUTNUOWhXbUVkeU9tX29aYVoxbGVyWmV6bl8tZ2pYZVl1ejlhbW91cDA0YzFPOU1wc0xKNXliaEZB?oc=5"
     },
     {
       "name": "Elon Musk",
       "role": "CEO",
       "org": "Tesla / xAI / SpaceX",
       "cat": "CEO",
-      "date": "2026-12-26",
-      "published": "Sat, 26 Dec 2026 14:00:00 GMT",
-      "source_name": "TechRadar",
+      "date": "2026-12-28",
+      "published": "Sun, 27 Dec 2026 21:05:00 GMT",
+      "source_name": "BigGo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 7,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Musk's Mars Colony Ambition Could Unlock 1 Billion SpaceX Shares for Him - BigGo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13ZzhBbHp1c25xVkJDM0FZZDJveTRHelo2LU9YSmJ2dXFuT2swTDN1cUFvcTZPTDJqX21Cam5PcnlnbjFxc3h2OWJDUWxLblZaYVZjc0Z2d0JSU1YxNlI0aDVIa2R6dnNEZFc2VVVoRTFtNHJ2Vmc?oc=5"
+    },
+    {
+      "name": "Mark Zuckerberg",
+      "role": "CEO",
+      "org": "Meta",
+      "cat": "CEO",
+      "date": "2026-12-27",
+      "published": "Sun, 27 Dec 2026 15:42:01 GMT",
+      "source_name": "jawlah.co",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
         "#AI",
-        "#TSLA"
+        "#META"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Elon Musk’s 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C' amid an uncertain future - TechRadar",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg's plan to replace Meta employees with AI stalls - jawlah.co",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWEwU0ZzTkJkLV81M3BkMVZlZGZ5MWJEcXdPTDhnM0VKUEF1WmszV2VkNm5xVHltMjRJNmlWdWRsSkNGMUllenN6UnE2SXNUWXFZekFUMzY3VFk1bF9iRjViazRoM2dvUzVlV1JPWjRLUzZpYWJNaE8tQko0RmhqLWdPaDhpMEVHN0N3bzFtVUlWX3dsR01BeFhmQUhWV3M4UlhoQjFLZlJ1QkZDUC1jc1p2M2NvM1BMOUZPeFR0WFBqVjNocXE2TWdsZw?oc=5"
-    },
-    {
-      "name": "Sundar Pichai",
-      "role": "CEO",
-      "org": "Alphabet",
-      "cat": "CEO",
-      "date": "2026-12-26",
-      "published": "Sat, 26 Dec 2026 14:39:00 GMT",
-      "source_name": "The Times of India",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI",
-        "#GOOGL"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Google CEO Sundar Pichai on advice he takes from Gemini before he meets other CEOs that he says 'makes fo - The Times of India",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOR2RpUVVKUmNLNldpXzQ0NlhhcmEwNllrQzhMeHdXSnY4d3N6SW1qUlBmV1Q1YkI2cmQybTZEbkstS01YU01Vdk5LcktSQ01YQnJ0RnM1M3l0aGxWZ1d5a1YwWVcwQnhLemlRY2NodkRfOUR2dENsbXdxUHlBNk5BVlBoYVd2cmJfdXN6bW0xQUFnaGxyUUl6WGV4cXVIUVZKaEFtUnNDeTZESEFtenJpT1ljRTFoRnpkLUhZbEp0N1FtR01qc2FiNUZiU0FMQ2prdXN1UEVTcUtYU2dpSVdxcC0yNzVQNUltcm9tamN1elZyal92OC1SQWNNd19ZQ0tyXzRMbHVrUVM5SGxmaWx2VUFaOVNseFR2eGZMZWJzRXZlVXVGZjBIR1NSbXBCREY1WE5ZU201WdIBvAJBVV95cUxPRXJuR3U1OG9qTFUwR3VpR3lXOXRSNkV1WjZDbkxhbHc2WGtUVGttNTZyWEMya0s3RjAtZ3dKVko5S3hrcDNKQlFWVnBmejU1NGlTa0UxX1gybFozVE9XOWlDZjJaX2xKRUY5NnhwVmZaMVloZTZXT2hPZHRXcjZzTFYwSGtlaEtDYnBFY01wRmRlc3VJYnFzQUhuS0x6NmRZR0I2cGlGTFItMmdJOG9LLU1hQ1h4eDJob0dQYmFVYnY2WGhxWUlMSzlrNUFVblM4Nlk5YWFicVdraVhHNkRyYlpNaUJyNTJFNlE2d1hCcWVrYXZGWC1zOFlObHhJMWFlTUhXakw3S01XdER2Qzhkb0E1a0NZaDlzTU9oYWJmQ1A5X3VoWFNiWjgtTzAtRlVaQnJLbVZHV25JeXFL?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9sSXRrNjVlMGJLai16ZEc4ajNkODFzbDh5YzN1cy1lRVFTdkFmeHlIbTVDX1pTQXdaR3U4cVJ6QQ?oc=5"
     },
     {
       "name": "Andy Jassy",
       "role": "CEO",
       "org": "Amazon",
       "cat": "CEO",
-      "date": "2026-12-26",
-      "published": "Sat, 26 Dec 2026 15:25:00 GMT",
-      "source_name": "BigGo Finance",
+      "date": "2026-12-28",
+      "published": "Mon, 28 Dec 2026 08:47:26 GMT",
+      "source_name": "Digg",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 10,
       "themes": [
         "#AI",
         "#AMZN"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Amazon CEO Andy Jassy Personally Ordered Studio to Drop OpenAI Film 'Artificial,' WSJ Reports - BigGo Finance",
+          "t": "Headline signal (not a direct quote): WSJ: Amazon drops its $45 million OpenAI movie after Jassy watches it - Digg",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqdDFKdldLOWNmTnppSFpVb29VS1lvS0ZSNVdGOC1ldHVBRmZuYl9YWkNLbGpSX1lvZ20tS0dndWtZNlYtZWdTYU82U3hIN0RLRHBfa1ZCM3V5YldQWGlPc2FjQ0Vkd0JvUHloSTM5OWh0cW5USlE?oc=5"
-    },
-    {
-      "name": "Larry Ellison",
-      "role": "Chairman and CTO",
-      "org": "Oracle",
-      "cat": "CEO",
-      "date": "2026-12-27",
-      "published": "Sat, 26 Dec 2026 22:25:00 GMT",
-      "source_name": "BigGo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): AI Billionaires 2026: Elon Musk Gains $321 Billion, Larry Ellison Loses $87 Billion - BigGo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81NWViQ0lUSzJ6b1pLc3N4eVNNdklUTUhvZkhJaUd6c0wtNDhLVlFNSGF6SmJmUVJUalR3T1dDcHlJZjFNZFYwdzMyWENOOXplLVZ0X2p4Nld0ZzdpWDlrNUloeEVnUDFCN1N5U3lvWEdXcEkyOFE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAzVld1OXhyYWJ3ak5BX2VVS3RmQ2V0eGNGck5MemlBQVc5WGZjN1ZKSFltMTBBRHFwbDNZZHp1VUJYampi?oc=5"
     },
     {
       "name": "Cathie Wood",
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-27",
-      "published": "Sun, 27 Dec 2026 02:52:00 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-28",
+      "published": "Sun, 27 Dec 2026 21:38:02 GMT",
+      "source_name": "Investor Junkie",
       "signal_type": "source-linked headline",
-      "relevance_score": 17,
+      "relevance_score": 12,
       "themes": [
-        "#AI",
-        "#NVDA"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Cathie Wood was 57 and could have retired — instead she put $5 million of her savings into a new firm - Investor Junkie",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnlXaW9ta24xNExOcHN5OFQ2VjJwZjh6d01IVGZMVFlLVFFJc1NZSWhiVmw0TDR3eEtpNEd4RVFfdk02RTNtbC1QZ055cjRWQjZNekdJU2Z5X0FCOHhXQ21jbnN2Qm15WUVma1Z0UkxUQ25xUk5fTGVzQnpsX0NDRGdHRUlxcXRuVmZUOEE2VFNkZGQ2NVBNVA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVROX05KaGtxNkxUT3BqWlduem02Zk5sMUNDZXozdGZzcWFHLXVCLWJYbjRCd2hlMERielNWTm9NaVdIODBBdDN4c0dXeUEwVFl6Q3FFT2VqeTNsRWpYa0ZfWWFWenJpd3hza0s4VW5lQnl1YVRVdU5mcEt5QUd1eVAyNFRjdjhKdlFpSmpLTHJZUk82N21ZMElQZzdpOFRBUHc?oc=5"
     },
     {
       "name": "Jim Cramer",
       "role": "Host",
       "org": "CNBC",
       "cat": "Analyst",
-      "date": "2026-12-26",
-      "published": "Sat, 26 Dec 2026 14:26:15 GMT",
-      "source_name": "TIKR.com",
+      "date": "2026-12-28",
+      "published": "Sun, 27 Dec 2026 19:12:45 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 11,
       "themes": [
-        "#AI",
-        "#BE"
+        "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com",
+          "t": "Headline signal (not a direct quote): 5 Stocks Jim Cramer Prefers Over Their Rivals - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFhRUFFPaEwyQzNQX1FXbmt1Z0R6d1JlN1ZfY0tFWF9laUtpQ2stVF9yLWFWc0VSbXNhU1duSzBwWldnMlBiY3ZFUGJ2MEdNbVk1X2lKRnJjVE1MaGtMMGRGdWd3N01ycVZuYmMtUWNWWS1yWHA1eTNSUjBkS3dMNUhENV90cnk5VjZaMmhzcE1tWXlXR2RuTTRBbzJjMXVqYVhCUmhiZlI5eGdoemkybGJKUzRxc1JWbXNDMW0xZmlPNEZEcG0yaXBpWnYxQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3FhRXVmejNuT2hYUFVoc2VIcERyRmt2VUg3alp6WllsMXVsRXVJN1FCaktMeGZhNXhtLWpiTFZXUTJOb0R1VGtpUlJ0cjkzSUpudVVQdHFBVE9HLWUySjdTSkdrTmhqVzBnOEg2bFc3TU4tTVppUkpYdTVwZWNqcGlNOWpHVF8wUG5xQnYyZllkNGppcnhF?oc=5"
+    },
+    {
+      "name": "Pierre Ferragu",
+      "role": "Senior Analyst",
+      "org": "New Street Research",
+      "cat": "Analyst",
+      "date": "2026-12-27",
+      "published": "Sun, 27 Dec 2026 16:16:37 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 8,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): There’s “Absolutely No Financing Topic for SpaceX in 2027,” per New Street’s Pierre Ferragu. Jim Chanos Disagrees. Who’s Right? - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVDdITmw1c0U1U3VfUFcxX0dES3lOaFh2LVR5N2pwMWFOVHYwZkpvWWRaS2RldjMyaFhvUTZ4ZzNHWExRUnc5TDUzUnlJUGhZM2Y5b1BuZDZUQ0JEYmVDRXFLZjVNczd5aEhkTklUTFgxRTVCN2RiMkVQYXZLTUhQY0xPOWVrbmZaSUU5UzZtQkwxQWwzb0xkczJ2Q1YxZTZGZUFNU1lkRjc4SnhPeGIwM2xyLWtVcjRXR19Ec3JyUjVVUTkzOFZ0VGN6dDlLVFRKZ2gzck1UMEp0UWRVOWc?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
   "provider_error": null
 }
