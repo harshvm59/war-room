@@ -1,26 +1,83 @@
 {
-  "updated_at": "2026-12-30T02:26:32.817615+05:30",
-  "source": "openai+web_search",
+  "updated_at": "2026-12-30T04:18:33.216189+05:30",
+  "source": "google-news-rss-fallback",
   "items": [
     {
-      "ticker": "NVDA",
-      "headline": "AI-linked stocks fall as technology shares weigh on Wall Street",
+      "ticker": "AI",
+      "headline": "1 AI Stock to Buy in January Before Its Earnings Double - The Globe and Mail",
+      "date": "2026-12-30",
+      "published": "Tue, 29 Dec 2026 19:34:17 GMT",
+      "summary": "Automated RSS market signal from The Globe and Mail. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVdnSU12QndVOUVReVFlM2FFX3FtbVRJTHNyWVhpcDVLSnJncW9TUnpqeDJrTWNtbHZfa0NZQmtKaVRfNGp3U2d5aDFOekxKaDJkbHdXZjBDSjFFbV9TV3FBd3JEV3dFTkczcUFCa3NITklXRG1tV0Q3Tndxdkg2TVFJWXFrS290LVRZZWFzaUR0OXNHZkltWUw4ek9QUndPb0QwOFpieFVRRW5KTkxJU25wanJVa3RrUkZVS0FXaXZHVlBISUpQUV95OXQxQnVabDlzenNfOA?oc=5"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Microsoft Stock Is Approaching a Potential Turning Point. Here’s What Comes Next. - 24/7 Wall St.",
       "date": "2026-12-29",
-      "published": "2026-12-29T04:17:35Z",
-      "summary": "U.S. stocks declined, with chipmakers and other companies associated with artificial-intelligence development among the stocks under pressure. The report also noted Nvidia-related leadership and governance concerns.",
-      "tag": "AI trade / market risk",
-      "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+      "published": "Tue, 29 Dec 2026 17:03:00 GMT",
+      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejJtQ2JPUWdueDRFVzR1ODlZSUZoV1hYNUNnNGxBQ20xWmRVTUNqQW9HLWUyMHpzd1I1a2s2aURIMzBYOEl6UDF0d0ljcHRzV1VOYlhQb3VObnh1cGlKVzVxdDdnN0JvTWVOWWhyeWtVbl9YWV80SjZXSXViWlFJdVU1SFdjcUx5S2RVSWQwSGs4N1lOb2x0UXVaYWhBN09jalh4NkNGTmJBMFZSdXk3TVhzdW9BVWcySEpoYUk1VQ?oc=5"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Wall Street 2027 Stock Picks: MSFT Target Implies 40% Upside - FinanceFeeds",
+      "date": "2026-12-29",
+      "published": "Tue, 29 Dec 2026 17:12:59 GMT",
+      "summary": "Automated RSS market signal from FinanceFeeds. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTFUdjdxUjVVVzJ3blZ5SW84WENnTzJGNE9fVG5sd3Zrb2hING1YTnRoTVFHYUF0TUFpV2ZITWNqSmhid2duT0VzendDX0oxSXdCTG8wNXZ3NHBhLVN3VFk5eXV6NWVNMGREWmlKS09OVHRITzhvTjRRZzMxWlVaZzdqb0VGVUk3MVpRaXJGX2dEZzB2dU9HaEpadWVlbVhrRUlTRE5reXJ4OEdIaGVZ?oc=5"
+    },
+    {
+      "ticker": "AI",
+      "headline": "Wall Street struggles for direction as AI concerns and rising yields weigh on stocks - The Economic Times",
+      "date": "2026-12-29",
+      "published": "Tue, 29 Dec 2026 15:55:45 GMT",
+      "summary": "Automated RSS market signal from The Economic Times. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUWhhSE5Mb25vVDZzR0lucENEZ3dkUEFiT3dibE5oUUNqZC1nU1NaUGlCU2lhbW11MHZhVzNrYlVib19aS1JqZjZRVHFjTXFJMmhyREVVeFNzcXFya1ZGVU9tUmROZjRyZUZUSXZTMUcwNFlhZm9GUmtTXzJsZjJlYWtUS2F1WUtLSm0xUF95TndQNU5vLUtjVXZoa1d1Z1B2S282WHlGNy1DYUR5TFlGVE9ybFgxZG1Rc3JNOEFzMTVUTGE2M3BfUS12YTlvaUFfdzdUWFdUYlM4SXJxQlRxd1RZbVcyZGZodk00MmY3MjNwX3ZmUE1LV0p0WUhhNmNiTmfSAYcCQVVfeXFMUHYzMExFcjNMVnViUEtoNDk2eDR1TmFrT0Q0Q0xPTFUybWpTTGxjamZ3V2x5UTFPd1B3VGl3dGFmVHBxZDRHWTh0WVFHZ0YxemtnT3JrRDY5QURhU0xpZHFkemQtRl94dkRKXzVsak5tRUhXWG5KT0pNRU1BcWZfd0VkZE9hbERkVU1yLTRZVWJWUklrR3pueFV2bjVCaHVVLXYtVkYzZlFlMnpNTU42QWJ3LXlFOG9MaUpnVnRPNmhhQlpTN2VOZWpXZVdPejdoQ2hkMjM0X0RKSGF0Z2xZWXNvN1JlQW1uT3JQYjRxMWJHUGVTYVJZdmtOUlRZWm9qV09BcXV2YnM?oc=5"
+    },
+    {
+      "ticker": "BE",
+      "headline": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+      "date": "2026-12-29",
+      "published": "Tue, 29 Dec 2026 18:03:00 GMT",
+      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnBuUnRpUEtpMVJZc0ZVb2RVZmktMjFhOS1GT003aWVxendpakN0UHh4clAzRkFzdlZ2Snd4SUpuczI3RGswUF9ueElJWXNZY0ZaZ3k5Y1FyaDdudkh3SWJ0alNST1ZxZGNSNm15VlowdGk4am1pZzBncFVZQk91d01pVlB1a3RZR1FHakM2bXhLa0tzdWdUOV9qc2djZTBDTzJTQm9MUm1BMVRzZE1ESXF3cEl2VUNld3lTTw?oc=5"
+    },
+    {
+      "ticker": "META",
+      "headline": "Opinion: The AI Trade “Looks Awfully Bubbly,” per Former CEA Chair Jared Bernstein. Meta’s Lenders Are Already Nervous - TIKR.com",
+      "date": "2026-12-30",
+      "published": "Tue, 29 Dec 2026 20:03:45 GMT",
+      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVzlVd1ZLWWpGNzJzV1pFekoxSlg4cTJtNV95V3gzbmtqODN0dVYwdEEwMVUxWjNwbGxUalFtNFRJRl82WlR6YTl5MnpadzhJSVVEQjFEZGpFLXNhV1g0V2tuUHR4OHo1UTJIYXVrem5iNWRKOXZSZG9aalRuYzl2NkN1UG5DbTNfRUZoVUlWcDREWWxZbzg2NHRnaFIzaU5VNmMxU2MxZzRWOU1JajFTd1l3MTB4a1BUWG5pYUUzbFFJdDZHQm9rVlYwUnVmSXBPZTBSeA?oc=5"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - AOL.co.uk",
+      "date": "2026-12-29",
+      "published": "Tue, 29 Dec 2026 10:43:02 GMT",
+      "summary": "Automated RSS market signal from AOL.co.uk. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOU9fb1BMdUFtX01KRzJFTHpZZTMybHJPUUptbmVRMENUVTZqc2FkdE5hN1ZtZXBFRGJwa2I4UEt5dWYybXpaVGZScWQzSlY0MWtfVjhPUzc2OXo2ZmdkTFVpdVEyaFUyQnhLdDRKV1BOMEdVQVIwcUlHVjVGVXppdnNsZzVFOXM?oc=5"
     },
     {
       "ticker": "NVDA",
-      "headline": "Investors confront 2027 questions around AI investment profitability",
+      "headline": "Opinion: AI Stocks Have “a Slow Leak Out of the Balloon.” Nvidia’s Strong Earnings Won’t Patch It - TIKR.com",
       "date": "2026-12-29",
-      "published": "2026-12-29T10:10:08Z",
-      "summary": "Axios identified AI investment profitability as a key market question for 2027, noting that spending has expanded across data centers, servers and power infrastructure.",
-      "tag": "AI capex / valuation risk",
-      "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
+      "published": "Tue, 29 Dec 2026 14:26:15 GMT",
+      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
+      "tag": "market",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjAwV0plMnBYbGt1THp6NzVlb1NuRDAzaTVuRkJlTGVqOWh1RU5kZm5Fc3JETXNCWUlsaUl4RUZodXUyMDBaS2dLSVgxYW5KdVVkWkEwcmx4b3MwLVJ5T1RWUkR0aEZCMXlnbWtZSjN1Z2VFVW1tc3AyOW9hcEF3V1ZuSUw5SU5TUGpLNFUwZWVINnFZakttYjQxTjktOVFpTEQ2VzZMSTVMRTRnVmJIWWVwUFdnajhuT1E?oc=5"
     }
   ],
-  "provider_error": null,
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  },
   "fresh_window_hours": 24
 }

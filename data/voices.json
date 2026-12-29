@@ -1,79 +1,37 @@
 {
-  "updated_at": "2026-12-30T02:26:32.817266+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-30T04:18:33.215753+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Frank Pallone",
-      "role": "Incoming chair",
-      "org": "U.S. House Energy and Commerce Committee",
-      "cat": "AI regulation",
-      "date": "2026-12-29",
-      "published": "2026-12-29T15:57:08Z",
-      "themes": [
-        "Congressional scrutiny",
-        "AI safety",
-        "technology regulation"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Pallone said the public should hear directly from the companies developing AI as Congress considers enforceable safeguards.",
-          "k": true
-        }
-      ],
-      "src": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Sam Altman",
-      "role": "CEO",
-      "org": "OpenAI",
-      "cat": "AI regulation",
-      "date": "2026-12-29",
-      "published": "2026-12-29T17:49:15Z",
-      "themes": [
-        "Federal oversight",
-        "AI capability",
-        "Regulatory policy"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Altman recently called for more comprehensive federal oversight, citing the growing capabilities of AI systems.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
-      "date": "2026-12-29",
-      "published": "Tue, 29 Dec 2026 12:32:35 GMT",
-      "source_name": "Yahoo Finance",
+      "date": "2026-12-30",
+      "published": "Tue, 29 Dec 2026 21:29:42 GMT",
+      "source_name": "AI Weekly",
       "signal_type": "source-linked headline",
-      "relevance_score": 13,
+      "relevance_score": 15,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): NYT: Megaspeed's Alice Huang Became Nvidia's China Chip Conduit With Jensen Huang's Personal Backing - AI Weekly",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVp4N0hxby1SbVRqQW5XY2lSaVJjeHJfY0lueUdGcU4wODZoeEExT3NPM2VTOElndnhpSEhpZUVBYWZBbTFXQW9KYWZ1ZVVDbUVqMkY4aThSbzZMWGtSMmMzUDBLYXhJZ2x3bGNIYmV0aFRmQWw0dlhqbXd3VzNNZVc1YjRXeVQ5b1A0TXg1SHJvQmFWc0VPbnBvX08?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWhGb2tRbUNlWmc3SUFHTkpkOUlhTEFvYUEzTFJDSVpjMXJsaUlCTFNNWGh0S3RyUVpfNF91MGpqUHhoNWl5cDRYdmNGVWhLOHRvWm5SdkRDSUdrWlBlaUI2QUQyTThkdElYbHVYMWVnc0xFbmxZazhrbDhFdHNXVndGTWtyWnhWc0huNUN1c3pYZFlIWnFTRWFqUHpLZmpSUWlfa04tWmxWQQ?oc=5"
     },
     {
-      "name": "Dan Ives",
-      "role": "Senior Analyst",
-      "org": "Wedbush",
-      "cat": "Analyst",
-      "date": "2026-12-30",
-      "published": "Tue, 29 Dec 2026 20:08:20 GMT",
-      "source_name": "TradingView",
+      "name": "Sam Altman",
+      "role": "CEO",
+      "org": "OpenAI",
+      "cat": "CEO",
+      "date": "2026-12-29",
+      "published": "Tue, 29 Dec 2026 16:40:03 GMT",
+      "source_name": "Facebook",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
       "themes": [
@@ -81,11 +39,33 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Sees Palo Alto Networks Stock at $550 After a Record High - TradingView",
+          "t": "Headline signal (not a direct quote): Mark Zuckerberg, Elon Musk, Sam Altman and other A.I. company executives have been summoned to testify in February in one of the first hearings before the new Democratic-led Congress. Lawmakers are set to grill the CEOs on A.I. safety as anxiety mounts over their technology. https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?utm_source=facebook&utm_medium=social&utm_campaign=dhfacebook&utm_content=app.dashsocial.com%2Fnytimes%2Flibrary%2Fmedia%2F767381000&smid=fb-nytimes - Facebook",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDBMd3pFMDU3dkp5MUtBZ3pCS2pvV0FNM2pOVXV3SVlGbjllVDV1S0JWdm5PR3lEc2Nvd1Nkd0ktX2FUTjNaeURSbHRpU0tlUkZQeF83R1BZVTVRSW5ydFd5Q0J0YVlVOXFxV1hVdlFaQUROSnBWSXdjN1I2NFlGSWJzRmRMYlEyNTlncm1XTl9xSHVmbEZrZTYxSnVyU2Q4QUI0NHFySXNleDJzaDN6djBpYmhaYnU4bVkxZkNYWmRtVW8?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFFWcThpaHNOa0ZpcmNra1BiM1lqU2FLV2lmUTNSQkhud25tWE5uQmZlVkczaWVPUTNjU0dWZV93SzVNMV94Q2ZmVnc3V2Y2bVVCNkNlRFR1WlNXZ3otVHVoSHRlaTl6SXFzUHJQa0k4QnNGMndUbC1JbTBhT1Jabko4eW4yb2tQZ1BFaDUwTHY4LWI0MlgzYTVwTmY5TDF2WmV4VnprbmdwbURmYW5SWFNuVE9hUjd3QnVRREJvSHJYa3lVWHdLazNvako3MlZoZlJLRg?oc=5"
+    },
+    {
+      "name": "Dan Ives",
+      "role": "Senior Analyst",
+      "org": "Wedbush",
+      "cat": "Analyst",
+      "date": "2026-12-30",
+      "published": "Tue, 29 Dec 2026 22:39:17 GMT",
+      "source_name": "TIKR.com",
+      "signal_type": "source-linked headline",
+      "relevance_score": 12,
+      "themes": [
+        "#AI",
+        "#NVDA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong - TIKR.com",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVC1LM1dXc3d6YVV1bnNCeU12YnlmX2k2ZjJKUS1DNTY4VVBZYk1iRFFOUzJ2cTloNWZ2bGMwUmEzRjJwWkhEd3dKX0dlb2F2YzFNS1AzbDg4a3BzOTFHenZpN09tLTJZYm9ZOElsa21zX0YtcFAwR0ctbUdENE44LXZ4YWRkQjhEc1Nzb1BDZ2htczR1UGo3bHd5RG9WUjBNRDVUM0Y5VjNNWE9OUlpjdHhpS1I3N2VGVmlMWmQ4SDhNVFVoeFhFclZFcHRfeHJ6a1ZlZkNCSUNUaUNDX3NWWlJVSUtRN253bGVfQ2R2SDJGWjF3dUZsWlpZbHNlTzgybzE2cFdOVUtIQnFlZDBVWlZhM2JITTN0VWpGMzJB?oc=5"
     },
     {
       "name": "Satya Nadella",
@@ -130,6 +110,28 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkxWZkY1RUpCQ2dRV1FJLXVEeldDVFVDc1N4cVRpZFdGWDB5bGNneTdpc1gwUEE0MUp0VllGYllmWFdUUHZORGRNYzRWb1NMcmpUQllfdkZnc1BLZFZ6ZUJCVm5PRGJhTDFoQVdpNG0yNmFGTTQ0RUpjMTdlUFZnRUlraVpRalRNajFTVjR1WDZNSzBRVDVscUtPbTk1cnhvU2otbGxOampyMnJWRzZZd2NtR1ZRQQ?oc=5"
+    },
+    {
+      "name": "Elon Musk",
+      "role": "CEO",
+      "org": "Tesla / xAI / SpaceX",
+      "cat": "CEO",
+      "date": "2026-12-30",
+      "published": "Tue, 29 Dec 2026 21:35:00 GMT",
+      "source_name": "BigGo Finance",
+      "signal_type": "source-linked headline",
+      "relevance_score": 10,
+      "themes": [
+        "#AI",
+        "#TSLA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Musk's Tesla Forecasts Hit Just 25% as Self-Driving Promises Fail Most Often - BigGo Finance",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZblJrSEJreVhqNDZaQ0VUSmxXeFB1Wk50YnFQTXFHZXFnbVlaVFhCOHRTb1VYZXRDU1N0dFUyRmNpNk9ycG9ibGg0aVppbXlINmpEbFJhd3NPUjhyYW1xblNpVnVQSFZfZi1PWGRPR1I3QTRxbnc?oc=5"
     },
     {
       "name": "Mark Zuckerberg",
@@ -244,21 +246,21 @@
       "org": "Deepwater Asset Management",
       "cat": "Investor",
       "date": "2026-12-30",
-      "published": "Tue, 29 Dec 2026 19:44:43 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Tue, 29 Dec 2026 20:37:30 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 14,
+      "relevance_score": 12,
       "themes": [
         "#AI",
         "#BE"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla? - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla? - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVZVblNhWHIydnFkeTYwUTVLc3k0UnlBVktXSFhieTVfX0J0RFhhaVIzMDh2Tmo2ZjhhUHFXdkYycjUzbG41cGtGdllrZVRWMnlOLU5rUHVBbmVrMkRvZ282elhiX2Q5cFg5MzZxTVlycTk0VFo4OG9zNm5oTUdhY2tEZTZwSndvSTVtZDVfaFMxblZ3b2huVlM3STl0TzBjdEhv?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLXBsOXJwTUF4UGNLX0FxR2d3YTNNVi1pV3pRRnRPQUx2LTZrTW8zaHRvRkhoVlZIN0h6Sk9DZnJyQXRaa2tEVF9tTXp5cjVTdEs5Vkk5em5tWk5ZMDBOUFRhY25BYzNKS3pENklxZWlydVhJZmJLNDY3MEpSY2RaU1Z2ZXhPSm9tN3RCdkdkM290eTg2R2ZjU01Vc0lUbmRoSUZLNV9fY1BuZU5LUjhXTURpZ0ctWV9zV2ZmYm1NYnJTRF9qRm1JNGsxZ1oxaTREbGRCQ2VlNHlGT21nTEF6YXhaT1VZTl91WFlaMnh0WGtRdUhxbTJXMk9iZzM4bVNRdzBFV0tTcFlNZ2V0TGkybQ?oc=5"
     },
     {
       "name": "Beth Kindig",
@@ -287,5 +289,8 @@
   "fresh_window_hours": 24,
   "fresh_signal_count": 13,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
