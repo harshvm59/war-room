@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T04:59:45.739879+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-29T06:43:18.201927+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
     {
       "name": "Jensen Huang",
@@ -8,8 +8,8 @@
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2026-12-28",
-      "published": "Mon, 28 Dec 2026 18:04:15 GMT",
-      "source_name": "Mashable",
+      "published": "Mon, 28 Dec 2026 15:27:32 GMT",
+      "source_name": "Benzinga",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
@@ -18,11 +18,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia CEO Jensen Huang reportedly admits to even more affairs - Mashable",
+          "t": "Headline signal (not a direct quote): Retiring Congressman Sells Nvidia Stock After Jensen Huang Returns: Here’s the Potential Profit/Loss - Benzinga",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hTDdSRDRIaGtQQ1Z2Uk9OZW5sV2FTVnVjeXZES3dILTduZjBya3FfZW1TV2dDODJQMEhDaDU2c1hnNllTOHVua3E0ZVVQYU95ZmFHZHpscm5TMDBEMVRfLTZua2lEWHY0NVE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdjlHVmN0c3hpR2NmZDhPLU42dVQxZ3ZzV3ROZjJINkl6Yi1KQnBCY0U1UWZUaV9SVlhHRGJfLVkyR2ZORElxWms3N0FvcG1qMkpxOUVBdng4bnU1aWhjREg2SUF0UThubDdjbmJTY0NaSmN0TTYzb0hMMHBhcVJVWWU1MHljUUtPMWV4YXdIU3hwQUN5bmxHSXZoZmpockcwSnpJNmJpWlNaaWhhcjRvTHN0cTFlNEZ0TWc?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -176,6 +176,27 @@
       "src": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwZUdwa0dvVnlwQncwZHdnd3NXazlTSU4tb2dQOFhxMnQzbWlBUnNOd2RQbUluTW5HV04yWWRPRWtYcnduQWhVbXJtY0JsczZvSGQ0a3FXQUs0M0pERDdsWVFXeXRISi13amJzOGVDY3dfWFk?oc=5"
     },
     {
+      "name": "Sundar Pichai",
+      "role": "CEO",
+      "org": "Alphabet",
+      "cat": "CEO",
+      "date": "2026-12-28",
+      "published": "Mon, 28 Dec 2026 12:16:10 GMT",
+      "source_name": "DD News",
+      "signal_type": "source-linked headline",
+      "relevance_score": 9,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Shelved plans to rename Atlantic after ‘no’ from Sundar Pichai: Trump - DD News",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjJER01sUXpjcXYzaHhqYk81bzZEd3pfUXQ2c2hWcTlZNVlkVTZXTlpXUnNWRDNHcXp6czg4MlBKNjhvV2FhLUhNUF9mRGs4MjNDQ29XQW1sa1RVUUxqUnpyT2hFMVc5VlZ0YmJGemlWZE1iYjhmUUQxcTYtSE5tSndsb1lkSFhUUVRVM1hDTW5tTjM4bVFJ?oc=5"
+    },
+    {
       "name": "Andy Jassy",
       "role": "CEO",
       "org": "Amazon",
@@ -217,27 +238,6 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXY3YzNCNnY1Vkxsb05lcFpWM01QMW5MajljYktGRzUxNXVRN0xsdmp3YTRtcktfMW9XTWtHRURMbkxvUUx6bVlfRTY1NHFvem04RWJtYmFxSF9sdnNGUkgxc2J0MUFHUllKQWhDU2hWR196TUtLVjR2RnRCbC1KcGFWNXBFX3ExUWsxZmRBXzFKTjhJREFIYl9SMVB4STE5S1JfbHBDWTZaazF6THFrY2tkUWtNQkNyVl9UenktUllTczNXTC05Z3REb1NlTnM3SjczNVg1d0dnMDFq?oc=5"
-    },
-    {
-      "name": "Larry Ellison",
-      "role": "Chairman and CTO",
-      "org": "Oracle",
-      "cat": "CEO",
-      "date": "2026-12-28",
-      "published": "Mon, 28 Dec 2026 00:08:37 GMT",
-      "source_name": "TVGuide.co.uk",
-      "signal_type": "source-linked headline",
-      "relevance_score": 9,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): How Larry Ellison Built His Empire on Bloomberg HD: full details and when it's on - TVGuide.co.uk",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2IxLUJuZUdnM3pzbmx2WVVzN1dXT2hRNnRnRmhKN2RsV0RJYlpPeUNDNXVGUXB3ZlNXa2Zmc0dnYkVKX3JrN1JwZl9odFRCZXRXZzVhMFdDUktxcVhnZzUzbHRtbk1HdTNub08ycGxRVGZXRlFOZWIyMzRXZkNIUGRBQS1aQTluUDZuMXdCbHBZMW44MUZtWXNPbHZNc2UzUVVGcWtma0MzUQ?oc=5"
     },
     {
       "name": "Cathie Wood",
@@ -308,5 +308,8 @@
   "fresh_window_hours": 24,
   "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
