@@ -1,78 +1,15 @@
 {
-  "updated_at": "2026-12-31T01:55:03.612472+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2026-12-31T04:23:54.877125+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Tim Ghriskey",
-      "role": "Senior portfolio strategist",
-      "org": "Ingalls & Snyder",
-      "cat": "AI trade and semiconductor demand",
-      "date": "2026-12-30",
-      "published": "2026-12-30T06:15:00-05:00",
-      "themes": [
-        "AI competition",
-        "data-center buildout",
-        "chip demand"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Ghriskey said competition among AI companies is intensifying, while data-center expansion and demand for more powerful chips remain intact despite negative sentiment.",
-          "k": true
-        }
-      ],
-      "src": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bsubdued%2Bas%2BAI%2Bjitters%2Bpersist;%2BFed%2Bminutes%2Bon%2Btap/27525025.html",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Michelle Gibley",
-      "role": "Director of international equity research and strategy",
-      "org": "Schwab Center for Financial Research",
-      "cat": "AI spending and portfolio risk",
-      "date": "2026-12-30",
-      "published": "2026-12-30T09:05:00-05:00",
-      "themes": [
-        "AI capex",
-        "debt-funded investment",
-        "diversification"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Gibley said the strength of AI spending could materially influence markets in 2027, but investors should consider the risk that projected spending may not occur and diversify toward companies with low debt, cash flow generation, and pricing power.",
-          "k": true
-        }
-      ],
-      "src": "https://www.schwab.com/learn/story/stock-market-update-open?msockid=388f7217ec3b6fa23d2b5919abb6ab8",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Thomas Martin",
-      "role": "Senior portfolio manager",
-      "org": "Globalt Investments",
-      "cat": "Year-end market positioning",
-      "date": "2026-12-30",
-      "published": "2026-12-30T05:10:01Z",
-      "themes": [
-        "Santa Claus rally",
-        "thin trading",
-        "large-cap technology"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Martin indicated that investors were largely waiting for the new year rather than actively buying during the final trading days, helping explain the lack of a year-end rally.",
-          "k": true
-        }
-      ],
-      "src": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad",
-      "signal_type": "source-linked signal"
-    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2026-12-31",
-      "published": "Wed, 30 Dec 2026 19:00:36 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 21:06:00 GMT",
+      "source_name": "Barron's",
       "signal_type": "source-linked headline",
       "relevance_score": 17,
       "themes": [
@@ -81,11 +18,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12 - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): Jensen Huang Makes $126M Stock Donation. What His Nvidia Holdings Are Worth Now. - Barron's",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjQ0QXNIUzBpbnVLc0pwaEp3blowUGF0RmJCTEkwalJQb0RiOHk1cVNMSXNEZkxrWnhPVzBJVXRYZXp0UWM4UVA0UVNHMUc3NTM3N29INDc0NENERmlrWE1OdHp2ZE54dFJlTi01T2hCMWItalNrQl9FX2RLWTFWRTdtUDBoU09vdEV4T0JtU2U?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdnl5NDByOTk0dzNqTEtfZjFOWV9DejdFQ0RPSlgycnZNNjBBQWVFU0x6Y0M1RFVGX0NvVVI3MG52OUcwa3hobWFUYUdRcmsxTnhOLVEwU0Y4X2JrajcwZEg0NEp4YVVKVkotQnB6aUtXTWN4Y3lka3hubmdGYklzcnJn?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -93,7 +30,7 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2026-12-31",
-      "published": "Wed, 30 Dec 2026 20:21:17 GMT",
+      "published": "Wed, 30 Dec 2026 20:24:56 GMT",
       "source_name": "Mashable",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
@@ -202,7 +139,7 @@
       "org": "Meta",
       "cat": "CEO",
       "date": "2026-12-31",
-      "published": "Wed, 30 Dec 2026 20:21:17 GMT",
+      "published": "Wed, 30 Dec 2026 20:24:56 GMT",
       "source_name": "Mashable",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
@@ -261,26 +198,47 @@
       "src": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb05yY0ZHbkNUVGxMcWxMYUktNUY2YWwxc2ptajQ0bFR5ZzdSMGt0WFNkVTF2OGRYREdodUk1Vl9FZ1d1ZjUwSl9ONWo3UDVmaXA2LUUtTEdoWXhOaDVtcjJ1aWR4ZHRsbFdiVExYVXhKc2hUVnZHU3BoTFlydDdOYlRkcUJPNFh6cVJJZWM0V1dScXNvN3psS0JHYktOcVBwd3ZF?oc=5"
     },
     {
+      "name": "Larry Ellison",
+      "role": "Chairman and CTO",
+      "org": "Oracle",
+      "cat": "CEO",
+      "date": "2026-12-31",
+      "published": "Wed, 30 Dec 2026 21:37:42 GMT",
+      "source_name": "TheStreet",
+      "signal_type": "source-linked headline",
+      "relevance_score": 8,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): 5 things you probably didn’t know about Oracle co-founder Larry Ellison - TheStreet",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUh4eDUxWnh2ODEtOEtUNzdVeGdyc2xtWUpjRDV5LVlhYU1TN0xKeDZEU0RBai02emx5alJPZ3ptOFdON3BtN2VkV1NhZVlPZE44NHcyZ2FEZWVoM0pKQ09JU0FMVnVzckhJVnpJOWJXQ2dtTDNVNEVsa2JlTDRzRU9HaFE?oc=5"
+    },
+    {
       "name": "Cathie Wood",
       "role": "CEO and CIO",
       "org": "ARK Invest",
       "cat": "Investor",
-      "date": "2026-12-30",
-      "published": "Wed, 30 Dec 2026 04:16:00 GMT",
+      "date": "2026-12-31",
+      "published": "Wed, 30 Dec 2026 21:59:02 GMT",
       "source_name": "TradingView",
       "signal_type": "source-linked headline",
       "relevance_score": 15,
       "themes": [
         "#AI",
-        "#TSLA"
+        "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK Invest Sells Tesla Shares as Cybercab Delivery Puts MKBHD’s Head-Shaving Bet Back in Spotlight - TradingView",
+          "t": "Headline signal (not a direct quote): Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia - TradingView",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQajVEQlYyU18tbl8xQ21MV0RfaTFOOFphVko5ZlhDb2pnN3hISkdSNTZCaU5Wc2xMY19xVFpaNHRyV2pvdTBZNEZEbi11RmxOanJreTBOMGFZRzhsd3ZVV1BmdXh6OTlLeFBJVV9DcUVxeUF6NFBHdkt3VEZnejJKNlNSaVNxaUJQelV6SHFPcU9BSE1Xc2VySkdwM1M2aGQydGNSRmwyZEVWeW91QUVNc01aQ1JQSWtWMHRab2haT1NTUlVIWDA3V29tcG5mY3M1UDlfNDBjRUJUV2RpRzZKSGJJRk9qUjRNZ3ZKZk9ZRm96ZURSOFlrUGhlWnFRTmdh?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZXdjdmlpem1XT055NE83alUxeXI0eDI3Tl96OE9oZkM2bXN4WEk2RVlCck1HQWhaYUhuWGdEMFoxUGZQbmdRNDZGanFfNFRkcVZLWExGSWNCZzRyVHlmUDgzQWh4WmJNQ21pT3pmVXRrSVRIZ3BCYzR0RnREWmxfclF3QU85UnBrdlVNMkZLTEpkZmhUWVdrMUt4dkpWT0x1M3dWTXhuemhVQ2E4X1l0V0U1cVJ3bXMwWEFB?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -332,8 +290,8 @@
       "org": "Moor Insights and Strategy",
       "cat": "Analyst",
       "date": "2026-12-30",
-      "published": "Wed, 30 Dec 2026 05:08:00 GMT",
-      "source_name": "TradingView",
+      "published": "Wed, 30 Dec 2026 08:05:58 GMT",
+      "source_name": "Stocktwits",
       "signal_type": "source-linked headline",
       "relevance_score": 8,
       "themes": [
@@ -341,16 +299,19 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government - TradingView",
+          "t": "Headline signal (not a direct quote): Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government - Stocktwits",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT3FobE94YXQtcTg3eUJySmstM2dDbXFndUZHc0YyRXRZZnlQeDEyVjg1aVZhRjlnMUxUNFRoYmNwOVR5aG16dF9LREQ0TlRWZlpoZ05kSTVzWHc4bVBDWWJ4NzdHR2lpM2hPWlZZSnctWTg4YWpDYVZmdGl3WllPTHN5bU1jaV9YckZrQ01LRXYzRXdieEd2emtvaDBtOERBc1JmTWpwelc0RTVnVVc0UndLTy1oOHR1eVI2OV96cjdiaU53TmtEY0Nneml3WTZFUTA3UnFrVUs1V2VCbU9CMk4zWHFKQko2OVRVUmtwUzB1V0YtbkJfaWdlV1p3bnZCVDlVVFFfeHY?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 16,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
