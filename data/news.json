@@ -1,83 +1,44 @@
 {
-  "updated_at": "2026-12-30T16:37:33.403328+05:30",
-  "source": "google-news-rss-fallback",
+  "updated_at": "2026-12-31T01:55:03.612972+05:30",
+  "source": "openai+web_search",
   "items": [
     {
-      "ticker": "AI",
-      "headline": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool",
+      "ticker": "SPX,NDX,NVDA,AVGO,MU,GOOGL,META,AAPL",
+      "headline": "Broad slide for US stocks deepens Wall Street's losses in final days of trading in 2026",
       "date": "2026-12-30",
-      "published": "Tue, 29 Dec 2026 21:42:00 GMT",
-      "summary": "Automated RSS market signal from The Motley Fool. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5"
+      "published": "2026-12-30T05:10:01Z",
+      "summary": "U.S. stocks fell for a third straight day, with technology and AI-linked shares among the weakest performers. Nvidia, Micron, Broadcom, Alphabet, Meta and Apple declined, while cybersecurity stocks including Okta, CrowdStrike, Palo Alto Networks, Fortinet and Akamai rallied after a reported theft of Google Gemini model code.",
+      "tag": "AI trade; cybersecurity; market breadth",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad"
     },
     {
-      "ticker": "AI",
-      "headline": "1 AI Stock to Buy in January Before Its Earnings Double - The Globe and Mail",
+      "ticker": "SPX,NDX,SPCX,ANT,NVDA,CRWD,PANW",
+      "headline": "Wall Street slumps as AI uncertainty flares",
       "date": "2026-12-30",
-      "published": "Tue, 29 Dec 2026 19:34:17 GMT",
-      "summary": "Automated RSS market signal from The Globe and Mail. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVdnSU12QndVOUVReVFlM2FFX3FtbVRJTHNyWVhpcDVLSnJncW9TUnpqeDJrTWNtbHZfa0NZQmtKaVRfNGp3U2d5aDFOekxKaDJkbHdXZjBDSjFFbV9TV3FBd3JEV3dFTkczcUFCa3NITklXRG1tV0Q3Tndxdkg2TVFJWXFrS290LVRZZWFzaUR0OXNHZkltWUw4ek9QUndPb0QwOFpieFVRRW5KTkxJU25wanJVa3RrUkZVS0FXaXZHVlBISUpQUV95OXQxQnVabDlzenNfOA?oc=5"
+      "published": "2026-12-30T06:15:00-05:00",
+      "summary": "U.S. stocks weakened as investors questioned the durability of the AI trade after reports that SpaceX engineers used Anthropic models to train Grok. SpaceX declined, while cybersecurity shares rose after reports of attacks involving Google and Anthropic systems. Reuters also reported that Fed officials saw a need for further 2027 rate hikes.",
+      "tag": "AI trade; rates; cybersecurity",
+      "url": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bsubdued%2Bas%2BAI%2Bjitters%2Bpersist;%2BFed%2Bminutes%2Bon%2Btap/27525025.html"
     },
     {
-      "ticker": "MSFT",
-      "headline": "Microsoft Stock Is Approaching a Potential Turning Point. Here’s What Comes Next. - 24/7 Wall St.",
-      "date": "2026-12-29",
-      "published": "Tue, 29 Dec 2026 17:03:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejJtQ2JPUWdueDRFVzR1ODlZSUZoV1hYNUNnNGxBQ20xWmRVTUNqQW9HLWUyMHpzd1I1a2s2aURIMzBYOEl6UDF0d0ljcHRzV1VOYlhQb3VObnh1cGlKVzVxdDdnN0JvTWVOWWhyeWtVbl9YWV80SjZXSXViWlFJdVU1SFdjcUx5S2RVSWQwSGs4N1lOb2x0UXVaYWhBN09jalh4NkNGTmJBMFZSdXk3TVhzdW9BVWcySEpoYUk1VQ?oc=5"
-    },
-    {
-      "ticker": "MSFT",
-      "headline": "Wall Street 2027 Stock Picks: MSFT Target Implies 40% Upside - FinanceFeeds",
-      "date": "2026-12-29",
-      "published": "Tue, 29 Dec 2026 17:12:59 GMT",
-      "summary": "Automated RSS market signal from FinanceFeeds. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTFUdjdxUjVVVzJ3blZ5SW84WENnTzJGNE9fVG5sd3Zrb2hING1YTnRoTVFHYUF0TUFpV2ZITWNqSmhid2duT0VzendDX0oxSXdCTG8wNXZ3NHBhLVN3VFk5eXV6NWVNMGREWmlKS09OVHRITzhvTjRRZzMxWlVaZzdqb0VGVUk3MVpRaXJGX2dEZzB2dU9HaEpadWVlbVhrRUlTRE5reXJ4OEdIaGVZ?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "AI trade faces tougher test as Street seeks winners beyond tech - The Economic Times",
+      "ticker": "SPX,NDX,TSM,ANT,CSCO,SNDK,ORCL,GOOGL,CRWD,OKTA,PANW,NVDA,MRNA",
+      "headline": "Tech Leads Early After Slump, Awaiting Fed Minutes",
       "date": "2026-12-30",
-      "published": "Wed, 30 Dec 2026 01:21:35 GMT",
-      "summary": "Automated RSS market signal from The Economic Times. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2Q5TTcxSWNJT0s3b3dhd0FnOW9XRUc4MmlJOHJ1Mm9jQjdwWVAyVXlicW1hZW1tRmptVHlaSHpqU3p5X2FnZ2hFYzduNkN4RFJVUmg3WjRwZEJIbHhlTVRUb05uNldLbFp2ckMxUmdLcHdKNG1Pei15bFFsOFJLVEpLU1ZyRHVxQXBQSktLcWJ4ZjVjckRTMUJ6Y0R1NjJNSFRraWVFdmFxWFV0d1V6X1dRVmJLYUJDdHczV3o3dUl3aEFCNWJHTGhFeVJUaUt6Z3Bv0gHYAUFVX3lxTE16R3otcFVRczJoczhHQTJmWTlraDBaY2hac0JYMDBsXzZ0emxHQlVWX0pQcXo3MmtyMWV5WVhObUViWDVxTnhuRzlrVjExbFFXd0x6bk9GbDlsZUNZaHlTTHBDb0JURHdzS0lVczVIZFBqUnRPTWpHVURiVDRVTk04SlJkTS1OZjlyaWFDNXJFQ0hacTIzWTlLTlZvZFJXdS1CTGFiSHhRVkRmM2t1M0w3RERJSWVhSjlFNW9ncFVVNUxfYkVKY0tELWNpZDdMVEpqaGdTSmR3bQ?oc=5"
+      "published": "2026-12-30T09:05:00-05:00",
+      "summary": "Schwab reported an early rebound in technology stocks while rising Treasury yields and AI-spending uncertainty remained risks. Cybersecurity shares advanced, Oracle was reported to be planning financing for OpenAI chips, and the article emphasized diversification and exposure to companies with low debt, cash flow generation and pricing power.",
+      "tag": "AI capex; rates; cybersecurity; diversification",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open?msockid=388f7217ec3b6fa23d2d5919abb6ab8"
     },
     {
-      "ticker": "NVDA",
-      "headline": "Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget - TIKR.com",
+      "ticker": "ANT,SPCX",
+      "headline": "The 2026 IPO market was top-heavy",
       "date": "2026-12-30",
-      "published": "Tue, 29 Dec 2026 23:03:45 GMT",
-      "summary": "Automated RSS market signal from TIKR.com. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaHd2b3pTWHRDU2xQNHBabVVvM0t1UmJVZ0VtaUJqbTJWMXQwUTlkZEhXNXBqOGVhT1dOZURxQnUxbnc4dldVQ0xTVnFUQ2RHaWlFU2pvaVQyYW9HZVNpaXFWTmRoUVJ4bnlEWlB5Ny1wVkliX0ZrWFdMaExRaDZaZ3htLUlzZ3RZaDFIazIxd1JsWWNvR2d2aVhxQTd3MXRFeVh6SnFLZnMyY2w1RW8yaVJURU5JZ0JCNUZLYnloaWVKa0F2U3JuS3NKY0FaOEdrWjZsallCX18?oc=5"
-    },
-    {
-      "ticker": "BE",
-      "headline": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030? - 24/7 Wall St.",
-      "date": "2026-12-29",
-      "published": "Tue, 29 Dec 2026 18:03:00 GMT",
-      "summary": "Automated RSS market signal from 24/7 Wall St.. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnBuUnRpUEtpMVJZc0ZVb2RVZmktMjFhOS1GT003aWVxendpakN0UHh4clAzRkFzdlZ2Snd4SUpuczI3RGswUF9ueElJWXNZY0ZaZ3k5Y1FyaDdudkh3SWJ0alNST1ZxZGNSNm15VlowdGk4am1pZzBncFVZQk91d01pVlB1a3RZR1FHakM2bXhLa0tzdWdUOV9qc2djZTBDTzJTQm9MUm1BMVRzZE1ESXF3cEl2VUNld3lTTw?oc=5"
-    },
-    {
-      "ticker": "AI",
-      "headline": "AI Investment Winds Shift! Wall Street Names 3 Beneficiary Sectors: Restaurants, Travel, and Industrials - BigGo Finance",
-      "date": "2026-12-29",
-      "published": "Tue, 29 Dec 2026 11:55:00 GMT",
-      "summary": "Automated RSS market signal from BigGo Finance. Open the linked source for full context before acting.",
-      "tag": "market",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yOHd3RG45aTl4UGZkdDNRWkQ3Tk80WE10VmdtbVpxRzN1REFpOUk2emRhM2dNa3JkalJPVndJVDRzUlVKcmJRSDNoeWp5MVMydTVMSGNOYWRGVzU3ZjlzcVdqa2tXSkFrY1E3cVpUd09xalBna0E?oc=5"
+      "published": "2026-12-30T10:10:07Z",
+      "summary": "Axios reported that U.S. IPO fundraising reached $230.3 billion from 125 companies in 2026, excluding SPACs, with about 68% of proceeds attributed to Anthropic and SpaceX. The article said 2027 could again be dominated by a small number of large offerings, potentially including OpenAI and Databricks.",
+      "tag": "IPO; private AI companies; capital markets",
+      "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai"
     }
   ],
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  },
+  "provider_error": null,
   "fresh_window_hours": 24
 }
