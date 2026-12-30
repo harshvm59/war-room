@@ -1,12 +1,15 @@
 {
   "feed": "themes",
-  "status": "ok",
-  "last_attempt_at": "2026-12-31T01:56:07.434219+05:30",
-  "last_success_at": "2026-12-31T01:56:24.809620+05:30",
-  "error": null,
-  "source": "openai+web_search",
+  "status": "degraded",
+  "last_attempt_at": "2026-12-31T04:28:45.354075+05:30",
+  "last_success_at": "2026-12-31T04:28:47.702399+05:30",
+  "error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  },
+  "source": "google-news-rss+deterministic-cohorts",
   "outputs": [
     "themes.json"
   ],
-  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/52833334731"
+  "workflow_url": "https://github.com/harshvm59/war-room/actions/runs/52857666970"
 }
