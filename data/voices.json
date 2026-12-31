@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T02:10:30.087577+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2027-01-01T04:18:01.369526+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
     {
       "name": "Jensen Huang",
@@ -266,20 +266,21 @@
       "org": "ARK Invest",
       "cat": "Investor",
       "date": "2027-01-01",
-      "published": "Thu, 31 Dec 2026 19:51:00 GMT",
-      "source_name": "24/7 Wall St.",
+      "published": "Thu, 31 Dec 2026 21:45:46 GMT",
+      "source_name": "Investing.com",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 15,
       "themes": [
-        "#AI"
+        "#AI",
+        "#TSLA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It's Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026 - 24/7 Wall St.",
+          "t": "Headline signal (not a direct quote): Cathie Wood’s ARK sells Tesla stock, buys CRISPR Therapeutics - Investing.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnB0aHl2SnpBanFrbF9tQ3prR1lSU1pyYmhaNFBWcklVa0JnOWdEMDhiUUZ1MVBZQnlQSU02TjJMWDM0bUhJZ2xpX2tqUWJvcXpWdmdhNTZNOUYzdkNRNk42WU5peVRDb2xDcVo4bzVsVmlzTVptMjg1TzJKdWVvWTd2bjlqTGVLSjFuZkxJdkFwVzd3WXpORUYzYnE2MjJIMmo1OEhhZ0VxeDZRdkFaVEhmQUtITVpmS0oxTVBILU9aYk1EMnhjSUtzR2R1VWpNX2VIRGg5Q3QxMTBKYTFYeGtNQVZ6U3ZqWWlDd20ySnFTaHJ1UWdR?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHd6eDU5OTMxdWRBdEtBenlsN2dmeVBGZGVKZmdGUkpQak5mR0RFQy1WRnRUM3hJbWgta1V6a1hjUjFwV2huTi1WQVo1SVlTNWE3VWdiZG9KOEFMNW5rM3o3T016NHhyTERKWEcwTTNiSTRmLUs3bS1JUVI4MlptN2xmZDl3NFpsNnNYT2dpdUgtRWJJNGxFejJPc293UXRBVlRWU2g5S1FZSlJOX0ROb0Y4WnhXcU0?oc=5"
     },
     {
       "name": "Jim Cramer",
@@ -372,5 +373,8 @@
   "fresh_window_hours": 24,
   "fresh_signal_count": 17,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
