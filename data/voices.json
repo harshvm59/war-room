@@ -1,28 +1,91 @@
 {
-  "updated_at": "2027-01-01T17:11:25.700236+05:30",
-  "source": "google-news-rss-fallback+30-leader-monitor",
+  "updated_at": "2027-01-02T02:29:05.291234+05:30",
+  "source": "openai+web_search+30-leader-monitor",
   "items": [
+    {
+      "name": "Kevin Warsh",
+      "role": "Federal Reserve Chair",
+      "org": "Federal Reserve",
+      "cat": "AI-related financial-system risk",
+      "date": "2027-01-01",
+      "published": "2027-01-01T11:40:06Z",
+      "themes": [
+        "AI risk",
+        "financial-system stability",
+        "cybersecurity"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Warsh warned that malicious actors could use advanced AI to disrupt the U.S. financial system.",
+          "k": true
+        }
+      ],
+      "src": "https://www.axios.com/2027/01/01/ai-economy-2027-outlook",
+      "signal_type": "source-linked signal"
+    },
+    {
+      "name": "Jamie Dimon",
+      "role": "Chairman and CEO",
+      "org": "JPMorgan Chase",
+      "cat": "AI-related financial-system risk",
+      "date": "2027-01-01",
+      "published": "2027-01-01T11:40:06Z",
+      "themes": [
+        "AI risk",
+        "critical infrastructure",
+        "financial stability"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Dimon was reported as warning lawmakers about hazards associated with advanced AI.",
+          "k": true
+        }
+      ],
+      "src": "https://www.axios.com/2027/01/01/ai-economy-2027-outlook",
+      "signal_type": "source-linked signal"
+    },
+    {
+      "name": "Brad Smith",
+      "role": "President",
+      "org": "Microsoft",
+      "cat": "AI-related financial-system risk",
+      "date": "2027-01-01",
+      "published": "2027-01-01T11:40:06Z",
+      "themes": [
+        "AI risk",
+        "critical infrastructure",
+        "cybersecurity"
+      ],
+      "quotes": [
+        {
+          "t": "Source-linked summary (not a direct quote): Smith was reported as warning lawmakers about potential hazards from advanced AI.",
+          "k": true
+        }
+      ],
+      "src": "https://www.axios.com/2027/01/01/ai-economy-2027-outlook",
+      "signal_type": "source-linked signal"
+    },
     {
       "name": "Jensen Huang",
       "role": "CEO",
       "org": "Nvidia",
       "cat": "CEO",
       "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 08:16:33 GMT",
-      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Fri, 01 Jan 2027 12:58:00 GMT",
+      "source_name": "Fortune",
       "signal_type": "source-linked headline",
-      "relevance_score": 15,
+      "relevance_score": 17,
       "themes": [
         "#AI",
         "#NVDA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Nvidia board reportedly preparing to oust CEO Jensen Huang after alleged affairs - ABC News - Breaking News, Latest News and Videos",
+          "t": "Headline signal (not a direct quote): Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went - Fortune",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGsxN3hIdFQ2cDJMTGlJeG1XbU1wUm1LUEpvNi1YYXJoODU4OFIyekdFR0FEUE5iSVlXRjlrSVFrMVRzUk1wb21MOEsxZHRRYlZabHJ5a01RY0FzYzQ1X2FBeWV2ZDFsQXM2MmE0MzkwOENSbjJlSHItNS15Z0ZETWFzZUxkNjZELVBNaUh1Xy1la0tQSU1PTUpyUHgwUdIBowFBVV95cUxNVjRDYWZfVjJTLWNEVXFXbkhLR3ZTYkNONFpZOGhULWY2MlJYeHdqdHpWRFJOQXZ2RzlWR1ZiRGR4X1pZUjMwNjhmaWJGbVhXYjl1ZFdwQno2ZmRlTVR1bFJVaHMtRVNyUHM4aEtMaG1nX2JaWjRZMXRpeTVKWFVEb0VYMHFFMGoxRUkzMURIaDdReXItaWpQdUY0amdLcjdhNV9B?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHFuYmRHeXNmekxwWE5ibEhvOFpZMWlhNDJBc1BBSG0wX1pabFlyUlVUbXIxdWp2SHg1a2JZYzYxWlM1RVlwN3BxQ2dfMjNMalU5ODJIQ2pOeTloZE1XSFhjbWc1Zko1Nm5SM2ZWNmlhTUdyYXVReXNGT01Nd0VHc2dtbXhMSUM2Q2hGRGFHcDA4YVlEZXA3TlpfSlRBdw?oc=5"
     },
     {
       "name": "Sam Altman",
@@ -30,8 +93,8 @@
       "org": "OpenAI",
       "cat": "CEO",
       "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 09:16:05 GMT",
-      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Fri, 01 Jan 2027 13:59:47 GMT",
+      "source_name": "NewsBreak: Local News & Alerts",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -39,11 +102,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): How Andrew Garfield says he prepared to play OpenAI CEO Sam Altman in new film - ABC News - Breaking News, Latest News and Videos",
+          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman is reportedly spending millions upgrading and fortifying his $30 million Napa Valley estate as part of preparations for a potential doomsday scenario. Recent construction projects include a $1.42 million s... - NewsBreak: Local News & Alerts",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVgwSjZmOTJ4UTBHTFY0WWF2cmFEZ2g5M1dFMEtDSkhnQjZGMzE4TUhyTjJaelFNQ2xQV1NmLWlGN3JDZEpQblFyUGV4RzdCOXZ2Zk5mZEZKODFVZHhwdDRuQTJwQ3NUYkQ1Tk8zM1BQRW5sZ2hrd3NaYnB1RF9nLVdwRDlweXRLVWtwZjN5VTl0THZJelFnQ2MwSno3Ti1s0gGmAUFVX3lxTE40Y1BJQ1BpRmhsc2FBWWpJSGJGVVdPb24zTmc1N3VzNWpmSnQxZ1NINldtblIyUzQtQU8yUDE2SExwNFJUaHVBazR2N1BhNlh2RzBBMTA5bEQyVFFhQ1g2Yzgtem45S0h1U05NWUJGb1JaVjI0RDRpcHpkX2N5TFJCOVhUZGpWVUd1WXltM0VidHdLNWZHbENFRTYwSHZOZm5XQUVhVVE?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMilANBVV95cUxQTGpyVC1EakI5SzRuQ0ZtcHBMOWJ5VDFRYkJ5STRHSVpEcXBkSkd1MFRSLWdDaWwtaHFzbzhwMFZIbE9GYXlwak5mTW5Vd3haMXU0ZUxUWTNwd2pZNnVmWXNudUpRTEMxV1c5ejIwUVJiQW0wRWNydy0yNWJFZVAxcks4c1AtdEVLcE1DVFZyZmtZMXNMcXNBUDZYNVZoYkVZeHdDWDZQWHNvYzhUM29qQ0V0dlFOeFEyUm5tcnJyVUx0Yjgwb1F5b0dWTllRT3hhaG1PZjhuQ1FPSE1kSUYwUmxUbzhaVUYxY1VDTlJZYWg1WlVPYTc1NTBIaUt4SUo1UHZfQkJLd0ctNGtreVlzWW96MXFNb3lfOFhhWmY2dGRScFBWeGM5dzFDQ0pUQXc1b25PRnpwdUIyUmlxVWk5VFFlQ3pha3FMSjhWQVlRLXc5Y2c3NFNNcWV0SnZNMm5oU2ozZTVmLTFxaEN4clhnYXgtMklmd0ZPQS1wanRDc2cyZjVKeUNubndRQnBkWWlCYmYtMg?oc=5"
     },
     {
       "name": "Dan Ives",
@@ -94,65 +157,44 @@
       "role": "Investor",
       "org": "Social Capital",
       "cat": "Investor",
-      "date": "2026-12-31",
-      "published": "Thu, 31 Dec 2026 12:21:56 GMT",
-      "source_name": "TradingView",
+      "date": "2027-01-02",
+      "published": "Fri, 01 Jan 2027 18:42:33 GMT",
+      "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
         "#AI",
-        "#META"
+        "#MU"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Chamath Palihapitiya Sees Potential ‘Massive Impact’ on Markets From AI Rules, Flags ‘Rival Networks’ Backed by Anthropic, OpenAI and Meta - TradingView",
+          "t": "Headline signal (not a direct quote): Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up - TIKR.com",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNelJ6cWI1NmhUTTVRZUN2T29wRFVzdVJYeThLaUFRVU5CSkZ3aFAwVl9PUnFsczRMd1VYb29Qb0dPUzR3U0FGMzBhdEotcnpPMlNaVWRCczd2SnNrVlFrOUQ3aUV3RTJodmQxTGdrcy1hUTN6eS1EU1IyNGZSWlJJQU9HNkFhQTdKT0Rfa29JY3pYY1RKWXljVFZlRjk2c2VnaTFYd3pseGZscHA0M3hxZGJRWDdaN2NhQkhuczJQZ2tjR1Nfc05fYXFNWEp6cWtrZ2NycC1nWkY5LTR2NVV2S1A0TEZoS081WTJPZkNzYzZKVEJ0dWhuaURwVjc1UUIyak8tTUlEYWZrcGF4cVJqdVZvMFZxcXM4ZXVV?oc=5"
-    },
-    {
-      "name": "Alex Karp",
-      "role": "CEO",
-      "org": "Palantir",
-      "cat": "CEO",
-      "date": "2026-12-31",
-      "published": "Thu, 31 Dec 2026 13:16:27 GMT",
-      "source_name": "scanx.trade",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#PLTR"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Palantir Stock Gains as Karp Highlights Sovereign AI and Enterprise Demand - scanx.trade",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVl3bkNuNThVcFFDeE90WU0zQVhNMEtHMG9HUWV6cno4Z0MwT2E2WG9JQjhJd3NaY0oyNWlBMlo4Sk5uLTZMdlluLWE3RUVibkJ1UzdBY2EtUWVmeUpWalM4bTZ6SWhJNlFLNVl1UHc0bGl5eVh4VmFfaFQwRFFFWi04ekZ1MmRranBMSDBVWER1QnpYLWpfZjhNaEdKc29RUXpqOTFnbW4wZVlVSElJZGY5ZmFhVDA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTGowdjRqWnpoNVFqOXRNeGdoRjAwYzlXRnFOWG1MVjI1WUhybXoxc1VaMFU2LVVPT3NOZ3ZHNVNPd3p2bXA2eTNzMXhKVTlqWGhnWGlrNFZpQ3JHaGVRczg3cUNMeWRNdHRaMjFqaVJDelRTSi1SVHhDVGZudVdkLWFZOW04eHFJaHdpaGJ4SzkwNVBjUlB6RzNVeXVlX25hVGcyWTZxVkJjSlk5cS03cXRRaGU3cUZ0ZFpNRmxvbklhemF0TDhZeXVUWlhQNHNtUllnRDNkTnowNnk1YTEtOHJndFdJYmFRTUN5X2FSNElGTWRXMkRjaDc0eVktTG9Oejl1bjh5UGxYUUFoWUl3ZHhiSHVyVjZX?oc=5"
     },
     {
       "name": "Elon Musk",
       "role": "CEO",
       "org": "Tesla / xAI / SpaceX",
       "cat": "CEO",
-      "date": "2026-12-31",
-      "published": "Thu, 31 Dec 2026 18:15:00 GMT",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 01:55:00 GMT",
       "source_name": "BigGo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 9,
+      "relevance_score": 10,
       "themes": [
-        "#AI"
+        "#AI",
+        "#TSLA"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Elon Musk Takes Aim at AI Companies Calling Themselves \"Labs\": Stop Calling Yourselves Researchers, You're Just For-Profit Companies - BigGo Finance",
+          "t": "Headline signal (not a direct quote): Musk's Fortune Swells by $400 Billion in a Year, While Tesla Shareholders Lose 13% - BigGo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82OWdxcUlLM1hpanlSYkZJT1RzdVA3TDN2YnJ1cjVETW1ucC1ORkh4Tlhma3lub2syMUFaRS15WVdvVWlJYWpScTFGOFlYMDkyMEM1WTRNWmZhaWRfdW5fWmlOZHNtYU1Ud0I4ZnhGOURxRjJRb2c?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VME50bkVPOERNWTQ3ZzB1UnV6ME1Ia3k1UFdnRXAyX0poM3k4VExhd0JSSTdQTktqZkMtU0x2Tmt4c2JUcHh1RFppU0xycUhQN2ZxNnhhdHhFajVod0FZeEs4UDFhMDZxRV84cDk0Y1cwX0ZNZ0E?oc=5"
     },
     {
       "name": "Mark Zuckerberg",
@@ -160,95 +202,8 @@
       "org": "Meta",
       "cat": "CEO",
       "date": "2027-01-01",
-      "published": "Thu, 31 Dec 2026 19:11:53 GMT",
-      "source_name": "The American Bazaar",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#META"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Ro Khanna demands Zuckerberg fire Meta AI Chief over controversial slur in leaked recording - The American Bazaar",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUZoSFVQVHpiMm5oNE5QTVBBdmhlY1JsbE4yRkxqcm8wcVpMUjdTN1ZmTlR0cmNQVm12ZEw1TGNlVjhCV0xoOVpCYW12Z3pBVDdSVWxwcEJLeXQ0eDlSY0ZIdFJ4bVNwaTNIYjdxRGZrSXlOc1dxSjI3SHVLZWtGSGZGekJqS2c3dUhoQnBwT3BhZ1UyYmNic01TNF9JSzZaTUlaVUM4MVU?oc=5"
-    },
-    {
-      "name": "Sanjay Mehrotra",
-      "role": "CEO",
-      "org": "Micron",
-      "cat": "CEO",
-      "date": "2026-12-31",
-      "published": "Thu, 31 Dec 2026 14:18:00 GMT",
-      "source_name": "24/7 Wall St.",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#MU"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - 24/7 Wall St.",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaXB3RkJJX1NVSkQ0M0lPRjg3cU05NURHRTVzeDZnVUNKUnpPMlBFSXdzaVNZblREZWowem1pdTdad1NndjhDd29qVkJpbUhwTDJlaXlkeUx0TFd6OFdGbU12OGJ2OVdIbEs2NlF6UVNBbjZRRm1hQlc3UjkwYm5Xbm1NdlN1S1U5by1XSmZiZF9vb1JmbTIxT3Njcnpnei1ReWc3NFhxZXVrbXR5bkh5aERpekpJNFJtMDBqUWQ4WkVYd0daVG9rZHZUVGVVNjhvRUdYR0w3ZkxsMk01d3ZTS3JRdGg2c2lMRUNmMEVxQ0VJZmxTNFJzMkxhOEpXM19xUk1hREs4bng4U0JKR1diQU9uUlBMZlNzQV9ReFI1V1ozUmYtNVZZOE1tNA?oc=5"
-    },
-    {
-      "name": "Larry Ellison",
-      "role": "Chairman and CTO",
-      "org": "Oracle",
-      "cat": "CEO",
-      "date": "2026-12-31",
-      "published": "Thu, 31 Dec 2026 17:33:38 GMT",
-      "source_name": "Billionaires.Africa",
-      "signal_type": "source-linked headline",
-      "relevance_score": 12,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Oracle billionaire Larry Ellison's company lines up $15.7 billion loan for OpenAI chips - Billionaires.Africa",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjdHdjloR2syVEZpMHNVeDltWmZUSHNkVWJkOEJka1BLaFlhb0ROVlFMcGhSYzR3dHJxOElJZXNqb21ibmQ0UXJ6OXZBOGhCekxnd1lIbkRETEhrb1ZwWGNrQlgxRVZoZzBfUWsxQVJudUsxdGlkMl90bXRXRFFzMTBQQUo1Z1M5czlBOHJWWDlweldFNzFjaGZ0VU50a2s0VkU1VnNaR2ZRYUotQm16aEViRWRTSy0wUTIxaUlNNUplZTFpdEFMbg?oc=5"
-    },
-    {
-      "name": "Cathie Wood",
-      "role": "CEO and CIO",
-      "org": "ARK Invest",
-      "cat": "Investor",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 05:31:00 GMT",
-      "source_name": "TradingView",
-      "signal_type": "source-linked headline",
-      "relevance_score": 15,
-      "themes": [
-        "#AI",
-        "#AMZN"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Cathie Wood's Ark Invest Loads Up on Crypto Stocks CRCL, COIN and BLSH, Pares Stakes in AMZN and PLTR - TradingView",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYjJfckktaU5oYTRlbUw4R3N4Uk9iNWtlVmNZcmJkM2VxX3YydWFqbTViM0ktNWdTckhkbzUtUnRKYWp4bENLcWtSQW9aNzljTDZldE83b1VuYzZqZjhhZjZVeGx6WE1FNjdUTVJHekJveXVvVkUzRG5oMEZ3UURkOGdteXN2bkFpZVBDRWEtM3BaQ1o5QUJSZXRCNjlodGtoa2FFOC11TlpNVmVwSUppU1pURzROLUlUNDdDcjFRVlVIN2tfMk82OEl2SXI0Nmlad2FFRXlERzZVOGgtLUlFWmRFbkpjXzJocHdkQ3NiVQ?oc=5"
-    },
-    {
-      "name": "Jim Cramer",
-      "role": "Host",
-      "org": "CNBC",
-      "cat": "Analyst",
-      "date": "2027-01-01",
-      "published": "Thu, 31 Dec 2026 22:07:14 GMT",
-      "source_name": "Yahoo Finance",
+      "published": "Fri, 01 Jan 2027 14:06:00 GMT",
+      "source_name": "Fortune",
       "signal_type": "source-linked headline",
       "relevance_score": 11,
       "themes": [
@@ -256,11 +211,118 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): SoFi Stock Has Fallen 50% Despite Adding Millions of New Members and Jim Cramer Still Isn’t Buying It - Yahoo Finance",
+          "t": "Headline signal (not a direct quote): From Mark Zuckerberg's Kauai shelter to the family go-bag: 27% of Americans identify as preppers - Fortune",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVExqY3daMjRpVXoxbkl0X3E1S1liS0E1VjgtaHJrQk0waDZPR2xrXzBWeHcxRDZ5akxEaTk4SGItNy1uTWltODNoZXZTVkYxM3k3UEwwMmNUTmpqN3lHcjJ0bm13VzJ3RjBBeDhnZ1VaNGJzeHFWZXVmbERQVmZIY1pkQlpEbVNZU09OLWZrU3RHdGhWQXhCWA?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG95SS1SOVVicXBIQmhqTVdOS2RFeEcyNVo1cnVEaDhtRk1OUl8wQ2lkNjNNZWRQRmNuaUtrd1JyTEJrSUJvaGh2bFpiWmdyM2NnaTZlV1dwM0NMWE1fenl4cnZfTmswc2ZyMVllTjFlTkpiWW55empDdERNNWJnODZWZlNhUQ?oc=5"
+    },
+    {
+      "name": "Lip-Bu Tan",
+      "role": "CEO",
+      "org": "Intel",
+      "cat": "CEO",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 07:56:31 GMT",
+      "source_name": "Stocktwits",
+      "signal_type": "source-linked headline",
+      "relevance_score": 8,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs - Stocktwits",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV0Ribk8xSU1WUDExa2dDdE9JS1hvRTk2dnVXQmhwT1RJMFZHRUVfbFdyUGJ4RkY1WTFrajdZcW1XS2pSZUJ5ZHNEbGpoQ01GZEx4V1I2S3FwZzJKSC1VQWJHRm9yTVhRUHppeGtNS1dTY2F3eDNWUGprR1B1Ukk0NUd6cmhZNWpEODI1cEswRHJ3SFllUmxTQ2Vnc3JHUnFkVnhSUnpBWGVJRENlOVZFOVpMVnNRenpIbkt2bEZsTVBaUkEzRXRQT0U3eGU?oc=5"
+    },
+    {
+      "name": "Larry Ellison",
+      "role": "Chairman and CTO",
+      "org": "Oracle",
+      "cat": "CEO",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 12:35:00 GMT",
+      "source_name": "Fortune",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Larry Ellison bought homes for staff. Now a British billionaire wants cottages for 24/7 workers - Fortune",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODNDckdHVnJYR1pIb21JSENHRW4ySWI5YU16dkQybDhEYmJVUTNaYWxjNFFBclVnbldkYjI0T2pfU3ZRak5BSFZGR2NBZjdOMmY2WnlBSkdIbG9ZSnpNM3ZBY2JleGhLUS01MzJ3UWtfZjBiaHZFSDR5b0xSUlIyMFpOMWVZeWZiNi15ckVyako0emVo?oc=5"
+    },
+    {
+      "name": "Cathie Wood",
+      "role": "CEO and CIO",
+      "org": "ARK Invest",
+      "cat": "Investor",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 15:05:00 GMT",
+      "source_name": "24/7 Wall St.",
+      "signal_type": "source-linked headline",
+      "relevance_score": 15,
+      "themes": [
+        "#AI",
+        "#TSM"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRndDRnBYdFdRaDlodk41ck81T3U1RlpTZUxfMHBkdDlOSk9zLV9XOG8tQWZ2X3RSWHdIc2FURDBzUnBYRnhkaFFVVDczNmlSNHQxUVQydEJyWEdUMzhsM0xKOXhwR2NvUlgxeTVwWVpZcmpXUEgxSk1Hd0tESHp4NmhsVVVFLWhPVzhEN0ZYN09hX3M5R3VYVER0dGNMbzAtX0xDcWJPeUpqOEJrWmgyRDJfT0x3d3ZmZHdXbTZmUVpTcWlFUlFuRllMcE80WXdYZjUtQkl0M1dzcHU3Q2JjSTZ5OUhfLTdtUU4zSERyUWE4LXQtSS1Lb2tBdlI1THc?oc=5"
+    },
+    {
+      "name": "Jim Cramer",
+      "role": "Host",
+      "org": "CNBC",
+      "cat": "Analyst",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 16:35:14 GMT",
+      "source_name": "The Globe and Mail",
+      "signal_type": "source-linked headline",
+      "relevance_score": 9,
+      "themes": [
+        "#AI"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Jim Cramer’s Charitable Trust Bought 245 SpaceX Shares on Dec. 28. The Stock Jumped 10% in December but Ended 2026 Down 5% Since Its June Debut - The Globe and Mail",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNajJJenVyU0oxM1NxcWJaeE00YmJfN29wRmwyMjI2ZlROdFBRMFBTQXdVYTVwSUUxbVptTGkwRVZaT0pCMldONDBZdjNQem1pOXpRQ0U1dE5WaVNvQ2l5RGh4ZmZwMTd1b2tzLXMyVXNqbTlFUnI2bDBDbVo5NTFfYld0RFZDbGltOFlWZWNYdW1VM1VKN0pZU3lzLTBJQV9OR2hfS21YOWZyWlRvQm90YW0zS2FZaVpvMThBcVFzWEZ5UzVLTE9fOEpSR2k1cjExYXBWRkNzaXBIRFpDbWpGZmVleUlPTFY5dXRZSXpwc2V1cnVMZk1qaUJodmhzMlJzVTllazZzSm9BcG1iTzYzc0dVUklQb3JFX3lXMHRUM01VOEM5bjltdkFfanI0UTdGN3JmTm8tS3FoaVRSd1Z2MVZuQQ?oc=5"
+    },
+    {
+      "name": "Gene Munster",
+      "role": "Managing Partner",
+      "org": "Deepwater Asset Management",
+      "cat": "Investor",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 13:11:21 GMT",
+      "source_name": "Stocktwits",
+      "signal_type": "source-linked headline",
+      "relevance_score": 8,
+      "themes": [
+        "#AI",
+        "#TSLA"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Tesla’s New Roadster Can Fly, But Gene Munster Sees ‘No Commercial Value’ Beyond Tesla-SpaceX Hint - Stocktwits",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaEZGQ1Z1akxKdWVsWnAwWDJQUGpUQWs4WmRlcld3Nk51Z0prNkNKcmZ4X2RQX1c5OTlvZVd6N1l0b2hIQzc4TWpDVWtuSWdndVhqaHk1TTNFeEx1VnZ5MmNaWk00WnVXeW1BSmJUcndpbXFlR1BveTlJNWdVMVNsQXBNazJXX3lhc3Jtc1dVRmtrcDJHcnF3NWs1ODA5UTRDUFRya0NGX2xrRnNBOVhIQ29qbDJqd1pRNE1hX1M3TzEzb05GZnprUUIyYnB0ZDZSYmJ4NFBLMkQzc2Y0LXFvSw?oc=5"
     },
     {
       "name": "Beth Kindig",
@@ -285,12 +347,34 @@
       "src": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSExTTFlsSFFnT1hLcno1Q1A1dGdzTVNtaEZFb1VNejBTeXJMTC01WUQxNWtFckFSeFBjUktFb3RESmg4d0daY3EzX2V0RzM0M1B6cnlwNW5WbDF3N0hMTHNhaWE1aGdKZ2NkQmFOdndSZlJFUnE5ZnJfd2VNdzhnNF9SUW1YdGh4S3k5WW5QdUZZTU1NdXZxYjY2dVhKRDJNOU1OQXA3dEZYbFFBUG85b1ZzSDhxYzhjWVJXMGFkd2pPc0hnZ0FfaUtSOUFIRHdORGZpR1BTc0JtWVk?oc=5"
     },
     {
+      "name": "Pierre Ferragu",
+      "role": "Senior Analyst",
+      "org": "New Street Research",
+      "cat": "Analyst",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 00:29:45 GMT",
+      "source_name": "Stocktwits",
+      "signal_type": "source-linked headline",
+      "relevance_score": 8,
+      "themes": [
+        "#AI",
+        "#BE"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Pierre Ferragu Says Tesla FSD Could Be At An 'Inflection Point,' Compares It To The iPhone Playbook — 'Give Us 2 More Quarters' - Stocktwits",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc1VXbFFIak5YSjF2dUZvQ2R4TTd4dFpoMmdhWm81UGFwRnZwSnZ4UkNDeG9ERmpxMjlkQWNFbE8ycmVLVnVxRkZpNmFMMmNRVldEOXVYUTlIX2JBYVAxZ1d6WktMekZfdWNjTTlMZllDcTNLcXE1SXNHVm9tQkZ5aXZiUVRtNjVnZ25NdVM3ZV9TQjlXNUFvSS1kd1NkLTF2ek1aN25FQ0RISHVHVER5R3J3aklKVlNLMHFvNFJB?oc=5"
+    },
+    {
       "name": "Patrick Moorhead",
       "role": "CEO and Chief Analyst",
       "org": "Moor Insights and Strategy",
       "cat": "Analyst",
       "date": "2027-01-01",
-      "published": "Thu, 31 Dec 2026 19:51:54 GMT",
+      "published": "Fri, 01 Jan 2027 02:15:40 GMT",
       "source_name": "Stocktwits",
       "signal_type": "source-linked headline",
       "relevance_score": 8,
@@ -310,29 +394,26 @@
       "role": "Chief Analyst",
       "org": "SemiAnalysis",
       "cat": "Analyst",
-      "date": "2026-12-31",
-      "published": "Thu, 31 Dec 2026 15:11:15 GMT",
-      "source_name": "TIKR.com",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 00:44:25 GMT",
+      "source_name": "Crypto Briefing",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 8,
       "themes": [
         "#AI"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Musk’s Data Centers “Use Less Water Than 3 In-N-Outs,” per SemiAnalysis’s Dylan Patel. That Eases SpaceX’s Local Fights - TIKR.com",
+          "t": "Headline signal (not a direct quote): SemiAnalysis founder Dylan Patel says Grok 5 was not distilled from Anthropic models - Crypto Briefing",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORGhmZ0dZR29tNktJMDN5WEhIWmpIZTVhUnlIanpaSWNCbHkteV9FUGQ4cVFhUzFPa3N2SmFuWWpnTE43M2hEMTVOc2h4bUpKUzdWVEh0TmR0Z2xLb0RjaFJuTzhTQnhnbGVrSkVoS09PUWVTWTFjLWhZakwzOFF4ODBzc1lHTzQzSjlCX2NaWlBvcTVKY1BpLUJOUVBqLXBWdFBrLVJVWFVJQ1l4aXJrTUYySURYc2owam4tZzVVM3l2X3ZHVTBvVnh3SnUzaG5raUtpbQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ua1RfUzJCNlpKLTUzM1FDemhMaDdkekRqdkdEcGRod09meS0zNlVlclZwWE1Rdk5obTJMajA3TWJoYkdhaXBkREZXWTBCcEtlOW1TY2FUUl9IS005WEg5bTE0cGZDdVZkaUxUMmpVQ3Vtd3g5SGtCUGZn?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 15,
+  "fresh_signal_count": 19,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": {
-    "code": "daily_research_limit",
-    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
-  }
+  "provider_error": null
 }
