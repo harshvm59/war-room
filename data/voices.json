@@ -1,92 +1,7 @@
 {
-  "updated_at": "2027-01-02T02:29:05.291234+05:30",
-  "source": "openai+web_search+30-leader-monitor",
+  "updated_at": "2027-01-02T04:21:16.437305+05:30",
+  "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
-    {
-      "name": "Kevin Warsh",
-      "role": "Federal Reserve Chair",
-      "org": "Federal Reserve",
-      "cat": "AI-related financial-system risk",
-      "date": "2027-01-01",
-      "published": "2027-01-01T11:40:06Z",
-      "themes": [
-        "AI risk",
-        "financial-system stability",
-        "cybersecurity"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Warsh warned that malicious actors could use advanced AI to disrupt the U.S. financial system.",
-          "k": true
-        }
-      ],
-      "src": "https://www.axios.com/2027/01/01/ai-economy-2027-outlook",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Jamie Dimon",
-      "role": "Chairman and CEO",
-      "org": "JPMorgan Chase",
-      "cat": "AI-related financial-system risk",
-      "date": "2027-01-01",
-      "published": "2027-01-01T11:40:06Z",
-      "themes": [
-        "AI risk",
-        "critical infrastructure",
-        "financial stability"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Dimon was reported as warning lawmakers about hazards associated with advanced AI.",
-          "k": true
-        }
-      ],
-      "src": "https://www.axios.com/2027/01/01/ai-economy-2027-outlook",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Brad Smith",
-      "role": "President",
-      "org": "Microsoft",
-      "cat": "AI-related financial-system risk",
-      "date": "2027-01-01",
-      "published": "2027-01-01T11:40:06Z",
-      "themes": [
-        "AI risk",
-        "critical infrastructure",
-        "cybersecurity"
-      ],
-      "quotes": [
-        {
-          "t": "Source-linked summary (not a direct quote): Smith was reported as warning lawmakers about potential hazards from advanced AI.",
-          "k": true
-        }
-      ],
-      "src": "https://www.axios.com/2027/01/01/ai-economy-2027-outlook",
-      "signal_type": "source-linked signal"
-    },
-    {
-      "name": "Jensen Huang",
-      "role": "CEO",
-      "org": "Nvidia",
-      "cat": "CEO",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 12:58:00 GMT",
-      "source_name": "Fortune",
-      "signal_type": "source-linked headline",
-      "relevance_score": 17,
-      "themes": [
-        "#AI",
-        "#NVDA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went - Fortune",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHFuYmRHeXNmekxwWE5ibEhvOFpZMWlhNDJBc1BBSG0wX1pabFlyUlVUbXIxdWp2SHg1a2JZYzYxWlM1RVlwN3BxQ2dfMjNMalU5ODJIQ2pOeTloZE1XSFhjbWc1Zko1Nm5SM2ZWNmlhTUdyYXVReXNGT01Nd0VHc2dtbXhMSUM2Q2hGRGFHcDA4YVlEZXA3TlpfSlRBdw?oc=5"
-    },
     {
       "name": "Sam Altman",
       "role": "CEO",
@@ -129,28 +44,6 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWlhZQlVoYl84X3plX3c2WXNIWF9Cd2pKOGQ4WE9MbzF2Z2NZRzJoTjhFZlBpQXpMMEwxN3VpVjZPeXpXdHRQSTVpY1RZWWZuQ3dGWkVOYnBweDg1cWF2TUJqUjMxTVFPS2NCTlptU2NDTkxyNjhzRGg3T1prckt3bERNR3otREppR2ZnSHlvZlVVWE96YlJJY09WZnhMcU5JWF9TcGRkZ1dTUmhQZWxCelNUazc4Vm53Y3AzckxZdjU5dDZHOHpJd1Bva2JPZTJzMzhtd2loYzdlQnRHdE03eXp6d1lQYTBpOU5yckRvTlRQdUpmZm01SjVXSDc4NUx0SDNfeWl3?oc=5"
-    },
-    {
-      "name": "Satya Nadella",
-      "role": "CEO",
-      "org": "Microsoft",
-      "cat": "CEO",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 10:50:00 GMT",
-      "source_name": "The Times of India",
-      "signal_type": "source-linked headline",
-      "relevance_score": 11,
-      "themes": [
-        "#AI",
-        "#MSFT"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella reveals his cybersecurity priority for 2027. ‘Our focus is…’ - The Times of India",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNEdxdXByWXRBaUFpZEFyWUZBdGhWTUVuU1l6RWk1QU1aSDJBd0xyWlgtX3cwdkJHdDlwWWdsd2M3WHRTNFMyeTVFWkppTGlqTVR2T0ROXzR3dUVPbHB1M3RYYzJTMkV5aTZHR3NlYXZIYVNUdVE2N1RGMDZzUlRWMW9CU3RSdzIwclFaeXlNWVp4VEw4N0pPWC1kNEFDd2phRHpMTkZWaDVReloxMjNyTnZzQkV5R2xvbms1ZkhadWdSTmFqZGtzcnp5RENwLUhORlIyMWtNa2Rlek4zUFZYWHdiYVNuWlg3M0diREp6TVppVUc0b0xaYkxpNNIBgAJBVV95cUxOY3ZldllFcGdISVR2d0hYSlc4TVZ1SDBvVkU0N0puQXNWTDk3OVRXLXkzeTRDMkZwb1JBSG5GcktZLVdIdWdKVFBBeXZRLXl4WTdRclBCY3VfOVdaaUhleHNiSy1xZGRJeWdfSXBxaTZPY2VYWEUtT0pzb1NvdkNhUUpGWGFEZkdmcXFZclp5MW1BaEhXR1J3OU1NQlVqSy1kQ3paRkN1SlFUVGhPT0FQRHNlRDVuYVRabGdlcWg1a1JhTTZXZExfcDYzRmNTTjR6d3lMR24zSkxLY1JwT25XRUFQbFp4Rnh3cmp4N3VqOWNZd2dfTmE4VldXdjRvQml2?oc=5"
     },
     {
       "name": "Chamath Palihapitiya",
@@ -287,7 +180,7 @@
       "org": "CNBC",
       "cat": "Analyst",
       "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 16:35:14 GMT",
+      "published": "Fri, 01 Jan 2027 17:27:15 GMT",
       "source_name": "The Globe and Mail",
       "signal_type": "source-linked headline",
       "relevance_score": 9,
@@ -296,11 +189,11 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Jim Cramer’s Charitable Trust Bought 245 SpaceX Shares on Dec. 28. The Stock Jumped 10% in December but Ended 2026 Down 5% Since Its June Debut - The Globe and Mail",
+          "t": "Headline signal (not a direct quote): Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNajJJenVyU0oxM1NxcWJaeE00YmJfN29wRmwyMjI2ZlROdFBRMFBTQXdVYTVwSUUxbVptTGkwRVZaT0pCMldONDBZdjNQem1pOXpRQ0U1dE5WaVNvQ2l5RGh4ZmZwMTd1b2tzLXMyVXNqbTlFUnI2bDBDbVo5NTFfYld0RFZDbGltOFlWZWNYdW1VM1VKN0pZU3lzLTBJQV9OR2hfS21YOWZyWlRvQm90YW0zS2FZaVpvMThBcVFzWEZ5UzVLTE9fOEpSR2k1cjExYXBWRkNzaXBIRFpDbWpGZmVleUlPTFY5dXRZSXpwc2V1cnVMZk1qaUJodmhzMlJzVTllazZzSm9BcG1iTzYzc0dVUklQb3JFX3lXMHRUM01VOEM5bjltdkFfanI0UTdGN3JmTm8tS3FoaVRSd1Z2MVZuQQ?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRnlaMndpYWdyVUIxRi02OTV5SU5jb1ZVc0FST09PTV93WG1KRDZDWnFSWU5VY25LME9COWJERUt5N1laLUViOHRUdTdJWGNLdDJCUW9uQXNGTHZSNk1TYXpyU2tzWTF0ODdRV3JhYjdSU3lhSFhxMGFwX2RYUU1QMUp6NXlBci0yQjdCQktMZ2ZjQnhYcGsyX1o2MUV2djNsSkFCaUhuMmNsY2MzSmFSRjlhSzBSNmhoQmJ0eElPbTRYWmlUaEp3ZWRCZ0RqUEt2b1NCSjdsMmNqem10VHNZYWNLUUdIUlBNbXAwaXdPajA3WFY5QWs3ODdpdDB5bi1lUEtpV19EdGxrM0JhTjBlOUFwX3FjaV9VeV9LZ0d2OFZrZkRENkpQdWh3?oc=5"
     },
     {
       "name": "Gene Munster",
@@ -330,7 +223,7 @@
       "org": "I/O Fund",
       "cat": "Analyst",
       "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 04:13:46 GMT",
+      "published": "Fri, 01 Jan 2027 14:42:05 GMT",
       "source_name": "Stocktwits",
       "signal_type": "source-linked headline",
       "relevance_score": 8,
@@ -413,7 +306,10 @@
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 19,
+  "fresh_signal_count": 14,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
-  "provider_error": null
+  "provider_error": {
+    "code": "daily_research_limit",
+    "message": "Today's paid research attempt for this feed is already reserved or used; the next attempt is on the next IST date."
+  }
 }
