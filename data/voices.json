@@ -1,15 +1,37 @@
 {
-  "updated_at": "2027-01-02T04:21:16.437305+05:30",
+  "updated_at": "2027-01-02T16:13:05.487877+05:30",
   "source": "google-news-rss-fallback+30-leader-monitor",
   "items": [
+    {
+      "name": "Jensen Huang",
+      "role": "CEO",
+      "org": "Nvidia",
+      "cat": "CEO",
+      "date": "2027-01-02",
+      "published": "Sat, 02 Jan 2027 05:00:02 GMT",
+      "source_name": "The Motley Fool",
+      "signal_type": "source-linked headline",
+      "relevance_score": 17,
+      "themes": [
+        "#AI",
+        "#BE"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 - The Motley Fool",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkhQeHQxNmYzd2NnbEhkdHRFaGJWUFpyQkU2V0E0WGFlMTdDVHZ0SnV6ekxka2hHWkZYY3JOR2Mzc2kzWWptclo1dkFiN1Z0Z1lQWTExVUtvcXJkRGI1TURKXzFSYzZTYXh3S0pwN2E3dUZZUFhqSXRKZktrb0VKN0NNQm1BVmFIbG5iaGdpcU55OEtYOVFiWlZKRlYzUTNJQlQwdW1rR2tMbWg3aldqUlJSVWFwd2h1ZzZ3?oc=5"
+    },
     {
       "name": "Sam Altman",
       "role": "CEO",
       "org": "OpenAI",
       "cat": "CEO",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 13:59:47 GMT",
-      "source_name": "NewsBreak: Local News & Alerts",
+      "date": "2027-01-02",
+      "published": "Sat, 02 Jan 2027 04:49:00 GMT",
+      "source_name": "The Times of India",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
       "themes": [
@@ -17,33 +39,55 @@
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman is reportedly spending millions upgrading and fortifying his $30 million Napa Valley estate as part of preparations for a potential doomsday scenario. Recent construction projects include a $1.42 million s... - NewsBreak: Local News & Alerts",
+          "t": "Headline signal (not a direct quote): OpenAI CEO Sam Altman welcomes third child, shares glimpse of Christmas celebrations with family: ‘Feelin - The Times of India",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMilANBVV95cUxQTGpyVC1EakI5SzRuQ0ZtcHBMOWJ5VDFRYkJ5STRHSVpEcXBkSkd1MFRSLWdDaWwtaHFzbzhwMFZIbE9GYXlwak5mTW5Vd3haMXU0ZUxUWTNwd2pZNnVmWXNudUpRTEMxV1c5ejIwUVJiQW0wRWNydy0yNWJFZVAxcks4c1AtdEVLcE1DVFZyZmtZMXNMcXNBUDZYNVZoYkVZeHdDWDZQWHNvYzhUM29qQ0V0dlFOeFEyUm5tcnJyVUx0Yjgwb1F5b0dWTllRT3hhaG1PZjhuQ1FPSE1kSUYwUmxUbzhaVUYxY1VDTlJZYWg1WlVPYTc1NTBIaUt4SUo1UHZfQkJLd0ctNGtreVlzWW96MXFNb3lfOFhhWmY2dGRScFBWeGM5dzFDQ0pUQXc1b25PRnpwdUIyUmlxVWk5VFFlQ3pha3FMSjhWQVlRLXc5Y2c3NFNNcWV0SnZNMm5oU2ozZTVmLTFxaEN4clhnYXgtMklmd0ZPQS1wanRDc2cyZjVKeUNubndRQnBkWWlCYmYtMg?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPOUpRV3NlTkdOeGxwdXl6RFlHN0Vqa2NaUXZpQjVNRmlMZ3BzMkwzT3B6TmVaUnhSVmFZenRET0VSSXRMeGtCTFJrcThIVTUwZGN2R2YtM2ZYeURDbWU2aHJEdGE4X1c5MTJlMmRXa3JKdnhqZUMtME5sd29fdnE2cGJKTm1raEhYbkQzVU96bl9tT2lrX2dOZmhZczJ6dktKWkUwQzZyeGR6Y2c4aHJrdGs1RTlQd2dRLVhvZjROTjFucTVqM3VNNVJuWUtmcC1Md1R6VWlaaDJkTk02UlpQSy0yWWRwZ0VHTW5FazFadXotaUdSMzhjMXMwNXJ4Vy1sRlowYTlIMWFwclNTVGd0bUNtTW1yNW5DUWd2YkxxOWw4T1E5Y0R1YzBCc9IBsAJBVV95cUxPVkZpSjJiZDNkSTJlbnJtajIzOHZXbDFIa0Z3Y3V6WWZyczJJTTdVWVlSdnRQYmItNXZVRHU5SlZtckxZVnVjVzRqZHFZSnQwYU9hYUQ3T1BubzdSV2V4RU85ZlBZSTctUXlocTd5WE1hRWpiclJGRUE1SU1KQjlERVlEOUNrLWVzZWJVZ0N5VExYLXJ0SHhFVVBsR2EtNDU1MHBQeWZjRkxXUGxVOWtYZ2V1LUxvdjVHcUVrMEdYc0gzMGZvUHJQUEh5Mm5NZjc2NVlvV3lnRFBMbUNoOWFzTzhkS2JKRUVCcjRxQThXUmxiUDcwUHc2WGY0QTV4OEI2TnNIYVpaVXdyMmlLVWk5OHRkYWlXeVRQbmd5cDJuQVY3SGYwVVFTN1N1T01XNlM1?oc=5"
     },
     {
       "name": "Dan Ives",
       "role": "Senior Analyst",
       "org": "Wedbush",
       "cat": "Analyst",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 09:00:06 GMT",
-      "source_name": "TradingView",
+      "date": "2027-01-02",
+      "published": "Sat, 02 Jan 2027 06:33:00 GMT",
+      "source_name": "Yahoo Finance",
       "signal_type": "source-linked headline",
-      "relevance_score": 12,
+      "relevance_score": 14,
       "themes": [
         "#AI",
-        "#BE"
+        "#MSFT"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Dan Ives Says AI’s Biggest Battle in 2027 Will Be Over Data Centers — ‘Whoever Owns It Today Is That Much More Valuable’ - TradingView",
+          "t": "Headline signal (not a direct quote): Dan Ives Says Microsoft Is The ‘Most Underrated’ Big Tech Stock, Sees Shares Soaring Over 53% To $700 - Yahoo Finance",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWlhZQlVoYl84X3plX3c2WXNIWF9Cd2pKOGQ4WE9MbzF2Z2NZRzJoTjhFZlBpQXpMMEwxN3VpVjZPeXpXdHRQSTVpY1RZWWZuQ3dGWkVOYnBweDg1cWF2TUJqUjMxTVFPS2NCTlptU2NDTkxyNjhzRGg3T1prckt3bERNR3otREppR2ZnSHlvZlVVWE96YlJJY09WZnhMcU5JWF9TcGRkZ1dTUmhQZWxCelNUazc4Vm53Y3AzckxZdjU5dDZHOHpJd1Bva2JPZTJzMzhtd2loYzdlQnRHdE03eXp6d1lQYTBpOU5yckRvTlRQdUpmZm01SjVXSDc4NUx0SDNfeWl3?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVJvekljVHUyaUdWWlRSVFh0NFM1WEdBLXA3d0VxUjhWQVdwS0JpNFZxMEhBZjlWOE5VZUMxb3huaGJ6RmY1Zm9uY3paSXRsSXU3OVRiVHA5OUItZEx4MDE0dFJzVW5mdUFYUUF5bUp0Q3ZWbV9xV1FPREg3N1Y2THVScDh4WVpLaXRwdlNBal9KZm1uQXA5eg?oc=5"
+    },
+    {
+      "name": "Satya Nadella",
+      "role": "CEO",
+      "org": "Microsoft",
+      "cat": "CEO",
+      "date": "2027-01-01",
+      "published": "Fri, 01 Jan 2027 10:50:00 GMT",
+      "source_name": "The Times of India",
+      "signal_type": "source-linked headline",
+      "relevance_score": 11,
+      "themes": [
+        "#AI",
+        "#MSFT"
+      ],
+      "quotes": [
+        {
+          "t": "Headline signal (not a direct quote): Microsoft CEO Satya Nadella reveals his cybersecurity priority for 2027. ‘Our focus is…’ - The Times of India",
+          "k": true
+        }
+      ],
+      "src": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNEdxdXByWXRBaUFpZEFyWUZBdGhWTUVuU1l6RWk1QU1aSDJBd0xyWlgtX3cwdkJHdDlwWWdsd2M3WHRTNFMyeTVFWkppTGlqTVR2T0ROXzR3dUVPbHB1M3RYYzJTMkV5aTZHR3NlYXZIYVNUdVE2N1RGMDZzUlRWMW9CU3RSdzIwclFaeXlNWVp4VEw4N0pPWC1kNEFDd2phRHpMTkZWaDVReloxMjNyTnZzQkV5R2xvbms1ZkhadWdSTmFqZGtzcnp5RENwLUhORlIyMWtNa2Rlek4zUFZYWHdiYVNuWlg3M0diREp6TVppVUc0b0xaYkxpNNIBgAJBVV95cUxOY3ZldllFcGdISVR2d0hYSlc4TVZ1SDBvVkU0N0puQXNWTDk3OVRXLXkzeTRDMkZwb1JBSG5GcktZLVdIdWdKVFBBeXZRLXl4WTdRclBCY3VfOVdaaUhleHNiSy1xZGRJeWdfSXBxaTZPY2VYWEUtT0pzb1NvdkNhUUpGWGFEZkdmcXFZclp5MW1BaEhXR1J3OU1NQlVqSy1kQ3paRkN1SlFUVGhPT0FQRHNlRDVuYVRabGdlcWg1a1JhTTZXZExfcDYzRmNTTjR6d3lMR24zSkxLY1JwT25XRUFQbFp4Rnh3cmp4N3VqOWNZd2dfTmE4VldXdjRvQml2?oc=5"
     },
     {
       "name": "Chamath Palihapitiya",
@@ -51,7 +95,7 @@
       "org": "Social Capital",
       "cat": "Investor",
       "date": "2027-01-02",
-      "published": "Fri, 01 Jan 2027 18:42:33 GMT",
+      "published": "Fri, 01 Jan 2027 21:22:30 GMT",
       "source_name": "TIKR.com",
       "signal_type": "source-linked headline",
       "relevance_score": 12,
@@ -65,29 +109,7 @@
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTGowdjRqWnpoNVFqOXRNeGdoRjAwYzlXRnFOWG1MVjI1WUhybXoxc1VaMFU2LVVPT3NOZ3ZHNVNPd3p2bXA2eTNzMXhKVTlqWGhnWGlrNFZpQ3JHaGVRczg3cUNMeWRNdHRaMjFqaVJDelRTSi1SVHhDVGZudVdkLWFZOW04eHFJaHdpaGJ4SzkwNVBjUlB6RzNVeXVlX25hVGcyWTZxVkJjSlk5cS03cXRRaGU3cUZ0ZFpNRmxvbklhemF0TDhZeXVUWlhQNHNtUllnRDNkTnowNnk1YTEtOHJndFdJYmFRTUN5X2FSNElGTWRXMkRjaDc0eVktTG9Oejl1bjh5UGxYUUFoWUl3ZHhiSHVyVjZX?oc=5"
-    },
-    {
-      "name": "Elon Musk",
-      "role": "CEO",
-      "org": "Tesla / xAI / SpaceX",
-      "cat": "CEO",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 01:55:00 GMT",
-      "source_name": "BigGo Finance",
-      "signal_type": "source-linked headline",
-      "relevance_score": 10,
-      "themes": [
-        "#AI",
-        "#TSLA"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Musk's Fortune Swells by $400 Billion in a Year, While Tesla Shareholders Lose 13% - BigGo Finance",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VME50bkVPOERNWTQ3ZzB1UnV6ME1Ia3k1UFdnRXAyX0poM3k4VExhd0JSSTdQTktqZkMtU0x2Tmt4c2JUcHh1RFppU0xycUhQN2ZxNnhhdHhFajVod0FZeEs4UDFhMDZxRV84cDk0Y1cwX0ZNZ0E?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVllvS3Eyb0poX0ZqWTFmQVNpbXRwMThBR3AxSzQtLW55SGxnWGNfMVhIM0RFUE5kZXYyT2Z4TzBsZFdKS0lQWGRhZ0xvOC1CR3lEQXhWSkhfTTliT3dkWm84MzE3VEJ4cGpyNkQtLWlfYW5veWQ3YThkc1A0dGJnY3cyeXNkWV9iV1E4WGRTMk9sSm5CSWpqZ1p6b3FVOWU5eW9RZmJJV1BRcmpaNFlNQV9zYjlrU3FiZ0VoUVhuTjVPMUV6ZGNjZTV3T1FRU1VrcDVZczJ5VHdMVURpb21iTGw0YmZ3azZKb3VZRVNadUVDYXc?oc=5"
     },
     {
       "name": "Mark Zuckerberg",
@@ -111,25 +133,26 @@
       "src": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG95SS1SOVVicXBIQmhqTVdOS2RFeEcyNVo1cnVEaDhtRk1OUl8wQ2lkNjNNZWRQRmNuaUtrd1JyTEJrSUJvaGh2bFpiWmdyM2NnaTZlV1dwM0NMWE1fenl4cnZfTmswc2ZyMVllTjFlTkpiWW55empDdERNNWJnODZWZlNhUQ?oc=5"
     },
     {
-      "name": "Lip-Bu Tan",
+      "name": "Sundar Pichai",
       "role": "CEO",
-      "org": "Intel",
+      "org": "Alphabet",
       "cat": "CEO",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 07:56:31 GMT",
-      "source_name": "Stocktwits",
+      "date": "2027-01-02",
+      "published": "Sat, 02 Jan 2027 03:42:58 GMT",
+      "source_name": "The Profile | Polina Pompliano",
       "signal_type": "source-linked headline",
-      "relevance_score": 8,
+      "relevance_score": 12,
       "themes": [
-        "#AI"
+        "#AI",
+        "#GOOGL"
       ],
       "quotes": [
         {
-          "t": "Headline signal (not a direct quote): Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs - Stocktwits",
+          "t": "Headline signal (not a direct quote): Who Is Sundar Pichai? Google Says Attacker Stole Gemini 4 Code - The Profile | Polina Pompliano",
           "k": true
         }
       ],
-      "src": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV0Ribk8xSU1WUDExa2dDdE9JS1hvRTk2dnVXQmhwT1RJMFZHRUVfbFdyUGJ4RkY1WTFrajdZcW1XS2pSZUJ5ZHNEbGpoQ01GZEx4V1I2S3FwZzJKSC1VQWJHRm9yTVhRUHppeGtNS1dTY2F3eDNWUGprR1B1Ukk0NUd6cmhZNWpEODI1cEswRHJ3SFllUmxTQ2Vnc3JHUnFkVnhSUnpBWGVJRENlOVZFOVpMVnNRenpIbkt2bEZsTVBaUkEzRXRQT0U3eGU?oc=5"
+      "src": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3aFRUVGNmWUxTNnVkOGREdC1Vb0hfNnFpNmpQS2V3c1NEenIzTTBrQzFJTmFPYWRubi14WlZqOXJrNHFiLWEtYmQ1NFNyM2NHTC1Dd1hreVlsOTkyNnMySnZ6QQ?oc=5"
     },
     {
       "name": "Larry Ellison",
@@ -223,7 +246,7 @@
       "org": "I/O Fund",
       "cat": "Analyst",
       "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 14:42:05 GMT",
+      "published": "Fri, 01 Jan 2027 17:25:23 GMT",
       "source_name": "Stocktwits",
       "signal_type": "source-linked headline",
       "relevance_score": 8,
@@ -245,7 +268,7 @@
       "org": "New Street Research",
       "cat": "Analyst",
       "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 00:29:45 GMT",
+      "published": "Fri, 01 Jan 2027 14:03:07 GMT",
       "source_name": "Stocktwits",
       "signal_type": "source-linked headline",
       "relevance_score": 8,
@@ -260,53 +283,11 @@
         }
       ],
       "src": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc1VXbFFIak5YSjF2dUZvQ2R4TTd4dFpoMmdhWm81UGFwRnZwSnZ4UkNDeG9ERmpxMjlkQWNFbE8ycmVLVnVxRkZpNmFMMmNRVldEOXVYUTlIX2JBYVAxZ1d6WktMekZfdWNjTTlMZllDcTNLcXE1SXNHVm9tQkZ5aXZiUVRtNjVnZ25NdVM3ZV9TQjlXNUFvSS1kd1NkLTF2ek1aN25FQ0RISHVHVER5R3J3aklKVlNLMHFvNFJB?oc=5"
-    },
-    {
-      "name": "Patrick Moorhead",
-      "role": "CEO and Chief Analyst",
-      "org": "Moor Insights and Strategy",
-      "cat": "Analyst",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 02:15:40 GMT",
-      "source_name": "Stocktwits",
-      "signal_type": "source-linked headline",
-      "relevance_score": 8,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government - Stocktwits",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5"
-    },
-    {
-      "name": "Dylan Patel",
-      "role": "Chief Analyst",
-      "org": "SemiAnalysis",
-      "cat": "Analyst",
-      "date": "2027-01-01",
-      "published": "Fri, 01 Jan 2027 00:44:25 GMT",
-      "source_name": "Crypto Briefing",
-      "signal_type": "source-linked headline",
-      "relevance_score": 8,
-      "themes": [
-        "#AI"
-      ],
-      "quotes": [
-        {
-          "t": "Headline signal (not a direct quote): SemiAnalysis founder Dylan Patel says Grok 5 was not distilled from Anthropic models - Crypto Briefing",
-          "k": true
-        }
-      ],
-      "src": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ua1RfUzJCNlpKLTUzM1FDemhMaDdkekRqdkdEcGRod09meS0zNlVlclZwWE1Rdk5obTJMajA3TWJoYkdhaXBkREZXWTBCcEtlOW1TY2FUUl9IS005WEg5bTE0cGZDdVZkaUxUMmpVQ3Vtd3g5SGtCUGZn?oc=5"
     }
   ],
   "monitored_leaders": 30,
   "fresh_window_hours": 24,
-  "fresh_signal_count": 14,
+  "fresh_signal_count": 13,
   "quality_gate": "24h source-linked + portfolio relevance score >= 7",
   "provider_error": {
     "code": "daily_research_limit",
